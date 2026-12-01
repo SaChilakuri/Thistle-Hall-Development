@@ -11,6 +11,7 @@ var puzzles_left = 5
 var time = 120
 var new_puzzle
 var tutorial_puzzle = GameManager.tutorial_puzzle
+var puzzle_switch = true
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -25,10 +26,9 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
-	if tutorial_puzzle:
-		if Input.is_action_just_pressed("click"):
+	if tutorial_puzzle and Input.is_action_just_pressed("click") and puzzle_switch:
 			tutorial.visible = false
-			tutorial_puzzle = false
+			puzzle_switch = false
 			_next_puzzle()
 	else:
 		timer_label.text = "Time Remaining: " + str(time)
@@ -64,6 +64,8 @@ func _on_puzzle_complete():
 	if puzzles_left <= 0:
 		print('finished!')
 		emit_signal("puzzles_solved")
+		if tutorial_puzzle:
+			tutorial_puzzle = false
 		timer_label.visible = false
 		count_label.visible = false
 		timer.stop()
@@ -85,4 +87,6 @@ func _on_timer_timeout() -> void:
 		emit_signal("puzzles_failed")
 		timer_label.visible = false
 		count_label.visible = false
+		if tutorial_puzzle:
+			print("ok try again lol")
 		timer.stop()

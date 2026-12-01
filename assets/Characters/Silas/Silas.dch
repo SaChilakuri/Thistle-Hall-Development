@@ -53,6 +53,15 @@
 "scale": 1,
 "scene": ""
 },
+"Scared": {
+"export_overrides": {
+"image": "\"res://assets/Characters/Silas/silas_portraits/silas_scared.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
 "Shock": {
 "export_overrides": {
 "image": "\"res://assets/Characters/Silas/silas_portraits/silas_shock.png\""

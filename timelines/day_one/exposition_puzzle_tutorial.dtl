@@ -1,3 +1,4 @@
+audio "res://assets/MusicAndSFX/Waking up.mp3"
 set {vig_enabled} = true
 [background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
 [i]A cold sweat wakes you up. You have a sudden, sinking feeling, that something terrible had just happened.
