@@ -1,8 +1,16 @@
-[gd_scene load_steps=2 format=3 uid="uid://cl6g6ymkhjven"]
+[gd_scene format=3 uid="uid://cl6g6ymkhjven"]
 
 [ext_resource type="Script" uid="uid://ci7s5odxo7543" path="res://addons/dialogic/Modules/Background/DefaultBackgroundScene/default_background.gd" id="1_nkdrp"]
+[ext_resource type="Shader" uid="uid://cul3v12j41cah" path="res://Vignette.gdshader" id="2_m60rt"]
+[ext_resource type="Script" uid="uid://4j42y2ojibwr" path="res://scripts/vignette.gd" id="3_echvh"]
 
-[node name="DefaultBackground" type="Control"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_xadyu"]
+shader = ExtResource("2_m60rt")
+shader_parameter/alpha = 1.0
+shader_parameter/inner_radius = 0.0
+shader_parameter/outer_radius = 1.0
+
+[node name="DefaultBackground" type="Control" unique_id=690669196]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -11,7 +19,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_nkdrp")
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=405802271]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -19,7 +27,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Image" type="TextureRect" parent="."]
+[node name="Image" type="TextureRect" parent="." unique_id=1653076985]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -27,3 +35,14 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 0
+
+[node name="Vig" type="ColorRect" parent="." unique_id=1825677363]
+visible = false
+material = SubResource("ShaderMaterial_xadyu")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_echvh")

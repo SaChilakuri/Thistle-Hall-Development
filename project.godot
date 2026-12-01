@@ -99,7 +99,8 @@ variables={
 "learnt_code": 0,
 "mems_learnt_today": 0,
 "player_name": "Nathan",
-"temp_bool": false
+"temp_bool": false,
+"vig_enabled": false
 }
 layout/style_list=["res://addons/test_style.tres"]
 layout/default_style="res://addons/test_style.tres"
