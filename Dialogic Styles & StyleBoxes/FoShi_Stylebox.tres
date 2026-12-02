@@ -34,7 +34,10 @@ scene = ExtResource("6_a4v7m")
 overrides = {
 "box_animation_in": "0",
 "box_animation_out": "0",
-"box_panel": "\"res://Dialogic Styles & StyleBoxes/FoShiStyleBoxTexture.tres\""
+"box_panel": "\"res://Dialogic Styles & StyleBoxes/FoShiStyleBoxTexture.tres\"",
+"box_size": "Vector2(660, 180)",
+"italics_font": "\"res://assets/Font/monogram-extended-italic.ttf\"",
+"normal_font": "\"res://assets/Font/monogram.ttf\""
 }
 
 [sub_resource type="Resource" id="Resource_wvigk"]
