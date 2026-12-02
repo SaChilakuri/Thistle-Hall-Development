@@ -16,8 +16,8 @@ y_value = 1.04
 
 [sub_resource type="Resource" id="Resource_5guxu"]
 script = ExtResource("3_hywg0")
-x_value = 0.4909911
-y_value = 1.0933334
+x_value = 0.49099106
+y_value = 1.0933335
 
 [sub_resource type="Resource" id="Resource_nwps4"]
 script = ExtResource("3_hywg0")
@@ -128,9 +128,9 @@ color = Color(0, 0, 0, 0.231373)
 anchors_preset = 0
 offset_left = -8.0
 offset_top = 8.000015
-offset_right = 117.00002
+offset_right = 117.000015
 offset_bottom = 164.00002
-size = Vector2(125.00002, 156)
+size = Vector2(125.000015, 156)
 position = Vector2(-8, 8.000015)
 mouse_filter = 2
 script = ExtResource("1_4jxq7")
