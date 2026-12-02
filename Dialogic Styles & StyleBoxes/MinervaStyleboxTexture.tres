@@ -4,7 +4,3 @@
 
 [resource]
 texture = ExtResource("1_vyc11")
-texture_margin_left = 25.0
-texture_margin_top = 25.0
-texture_margin_right = 25.0
-texture_margin_bottom = 20.0

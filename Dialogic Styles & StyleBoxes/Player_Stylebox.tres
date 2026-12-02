@@ -15,10 +15,6 @@
 [sub_resource type="Resource" id="Resource_ua1l4"]
 script = ExtResource("2_sqqfy")
 scene = ExtResource("1_5kwjh")
-overrides = {
-"global_font": "\"res://assets/Font/monogram.ttf\"",
-"global_font_size": "32.0"
-}
 
 [sub_resource type="Resource" id="Resource_sxiu2"]
 script = ExtResource("2_sqqfy")
@@ -40,12 +36,7 @@ overrides = {
 "box_animation_out": "0",
 "box_color_custom": "Color(1, 1, 1, 1)",
 "box_color_use_global": "false",
-"box_panel": "\"res://Dialogic Styles & StyleBoxes/PlayerStyleboxTexture.tres\"",
-"box_size": "Vector2(660, 180)",
-"italics_font": "\"res://assets/Font/monogram-extended-italic.ttf\"",
-"normal_font": "\"res://assets/Font/monogram.ttf\"",
-"text_size": "32.0",
-"text_use_global_size": "false"
+"box_panel": "\"res://Dialogic Styles & StyleBoxes/PlayerStyleboxTexture.tres\""
 }
 
 [sub_resource type="Resource" id="Resource_lt6wg"]
@@ -55,9 +46,6 @@ scene = ExtResource("7_vxapa")
 [sub_resource type="Resource" id="Resource_kh1yu"]
 script = ExtResource("2_sqqfy")
 scene = ExtResource("8_bqdyn")
-overrides = {
-"boxes_offset": "Vector2(0, 0)"
-}
 
 [sub_resource type="Resource" id="Resource_8qhr1"]
 script = ExtResource("2_sqqfy")
@@ -82,4 +70,4 @@ layer_info = {
 "16": SubResource("Resource_8qhr1"),
 "17": SubResource("Resource_t0ykm")
 }
-metadata/_latest_layer = "15"
+metadata/_latest_layer = "13"
