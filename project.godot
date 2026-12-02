@@ -69,6 +69,13 @@ variables={
 "minerva_friendship": 0.0,
 "name": "M??????"
 },
+"OutlineLogic": {
+"foshi_outline": false,
+"minerva_outline": false,
+"nathan_outline": false,
+"player_outline": false,
+"silas_outline": false
+},
 "Silas": {
 "from": "????",
 "hobbies": "????",

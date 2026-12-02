@@ -7,5 +7,5 @@ func _ready() -> void:
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _on_variable_changed(info: Dictionary):
+func _on_variable_changed(_info: Dictionary):
 	visible = Dialogic.VAR.vig_enabled
