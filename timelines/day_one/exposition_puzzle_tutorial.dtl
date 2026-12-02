@@ -1,6 +1,6 @@
-audio "res://assets/MusicAndSFX/Waking up.mp3"
-set {vig_enabled} = true
 [background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
+audio "res://assets/MusicAndSFX/Waking up.mp3"
+audio "res://assets/MusicAndSFX/rain loop indoor.wav" [volume="6.0" bus=""]
 [i]A cold sweat wakes you up. You have a sudden, sinking feeling, that something terrible had just happened.
 [i]But... you can't figure out what...
 [i]Rain pounds on the roof of the building you're in... it's unrelenting
