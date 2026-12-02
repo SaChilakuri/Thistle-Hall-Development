@@ -1,7 +1,0 @@
-[gd_resource type="StyleBoxTexture" format=3 uid="uid://dhroiersaj10v"]
-
-[ext_resource type="Texture2D" uid="uid://bgysd5g65eot" path="res://assets/Dialouge Boxes/minerva_textbox.png" id="1_klacv"]
-
-[resource]
-texture = ExtResource("1_klacv")
-region_rect = Rect2(0, 0, 640, 160)

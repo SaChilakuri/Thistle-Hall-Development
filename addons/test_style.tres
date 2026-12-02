@@ -29,6 +29,7 @@ scene = ExtResource("5_8xu7y")
 overrides = {
 "box_modulate_custom_color": "Color(0, 0, 0, 1)",
 "box_modulate_global_color": "false",
+"box_panel": "\"res://scenes/dialouge_box.tres\"",
 "portrait_position": "1"
 }
 
