@@ -19,7 +19,6 @@ func _ready() -> void:
 	if GameManager.learnt_mem_codes_today == []:
 		num_learnable = 0
 	_update_memories_to_learn_label()
-	print(num_learnable)
 
 func create_journal_button(memory_code: int):
 	# Purpose:
@@ -29,11 +28,10 @@ func create_journal_button(memory_code: int):
 	# Returns:
 	# None
 	var journal_button:Control = journal_button_path.instantiate()
-	journal_button = journal_button_path.instantiate()
+	print(journal_button.theme)
 	journal_button.memory_code = memory_code
 	journal_button.pressed.connect(on_journal_button_pressed)
 	RightPage.add_child(journal_button)
-	print("I am a gamer")
 
 func on_journal_button_pressed(memory_code: int):
 	# Purpose:

@@ -27,6 +27,7 @@ Memory="*uid://c6t63bhvluv75"
 directories/dch_directory={
 "FoShi": "res://assets/Characters/FoShi/FoShi.dch",
 "Minerva": "res://assets/Characters/Minerva/Minerva.dch",
+"Nathan": "res://assets/Characters/Nathan/Nathan.dch",
 "Player": "res://assets/Characters/Player/Player.dch",
 "Silas": "res://assets/Characters/Silas/Silas.dch"
 }
