@@ -27,7 +27,6 @@ Memory="*uid://c6t63bhvluv75"
 directories/dch_directory={
 "FoShi": "res://assets/Characters/FoShi/FoShi.dch",
 "Minerva": "res://assets/Characters/Minerva/Minerva.dch",
-"Nathan": "res://assets/Characters/Nathan/Nathan.dch",
 "Player": "res://assets/Characters/Player/Player.dch",
 "Silas": "res://assets/Characters/Silas/Silas.dch"
 }
@@ -56,12 +55,10 @@ directories/dtl_directory={
 "silas_talk_end1": "res://timelines/day_one/silas_talk_end1.dtl"
 }
 layout/style_directory={
-"": "res://Dialogic Styles & StyleBoxes/Player_Stylebox.tres",
-"FoShi_Stylebox": "res://Dialogic Styles & StyleBoxes/FoShi_Stylebox.tres",
-"Minerva_Stylebox": "res://Dialogic Styles & StyleBoxes/Minerva_Stylebox.tres",
-"Nathan_Stylebox": "res://Dialogic Styles & StyleBoxes/Nathan_Stylebox.tres",
-"Player_Stylebox": "res://Dialogic Styles & StyleBoxes/Player_Stylebox.tres",
-"Silas_Stylebox": "res://Dialogic Styles & StyleBoxes/Silas_Stylebox.tres"
+"": "res://addons/test_style.tres",
+"Minerva_Style": "res://Minerva_Style.tres",
+"Player_Style": "res://Player_Style.tres",
+"test_style": "res://addons/test_style.tres"
 }
 variables={
 "FoShi": {
@@ -112,8 +109,8 @@ variables={
 "temp_bool": false,
 "vig_enabled": false
 }
-layout/style_list=["res://Dialogic Styles & StyleBoxes/Player_Stylebox.tres", "res://Dialogic Styles & StyleBoxes/Silas_Stylebox.tres", "res://Dialogic Styles & StyleBoxes/FoShi_Stylebox.tres", "res://Dialogic Styles & StyleBoxes/Minerva_Stylebox.tres", "res://Dialogic Styles & StyleBoxes/Nathan_Stylebox.tres"]
-layout/default_style="res://Dialogic Styles & StyleBoxes/Player_Stylebox.tres"
+layout/style_list=["res://addons/test_style.tres", "res://Player_Style.tres", "res://Minerva_Style.tres"]
+layout/default_style="res://addons/test_style.tres"
 glossary/default_case_sensitive=true
 text/letter_speed=0.05
 text/initial_text_reveal_skippable=true

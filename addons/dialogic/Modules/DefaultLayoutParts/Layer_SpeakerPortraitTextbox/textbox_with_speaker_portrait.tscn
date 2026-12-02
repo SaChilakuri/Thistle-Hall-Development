@@ -126,12 +126,12 @@ color = Color(0, 0, 0, 0.231373)
 
 [node name="DialogicNode_PortraitContainer" type="Control" parent="PortraitPanel" unique_id=26229883]
 anchors_preset = 0
-offset_left = -8.000004
-offset_top = 8.0000305
+offset_left = -8.0
+offset_top = 8.000015
 offset_right = 117.000015
-offset_bottom = 164.00003
+offset_bottom = 164.00002
 size = Vector2(125.000015, 156)
-position = Vector2(-8.000004, 8.0000305)
+position = Vector2(-8, 8.000015)
 mouse_filter = 2
 script = ExtResource("1_4jxq7")
 mode = 1
