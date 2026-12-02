@@ -1,0 +1,6 @@
+[gd_resource type="StyleBoxTexture" format=3 uid="uid://db8shgjw8wdl6"]
+
+[ext_resource type="Texture2D" uid="uid://bx72so7pq155x" path="res://assets/Dialouge Boxes/player_textbox.png" id="1_5omsf"]
+
+[resource]
+texture = ExtResource("1_5omsf")
