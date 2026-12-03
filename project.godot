@@ -183,6 +183,7 @@ animations/cross_fade_default="Fade Cross"
 window/size/borderless=true
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+mouse_cursor/custom_image="uid://ccgpvwdqueyvj"
 
 [dotnet]
 

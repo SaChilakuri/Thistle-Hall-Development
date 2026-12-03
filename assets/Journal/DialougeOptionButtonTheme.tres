@@ -1,11 +1,11 @@
 [gd_resource type="Theme" format=3 uid="uid://dq2h44y5m5fxq"]
 
-[ext_resource type="FontFile" uid="uid://cwo5ru6lpnykf" path="res://assets/font/monogram-extended-italic.ttf" id="1_p4a8e"]
-[ext_resource type="FontFile" uid="uid://dc17sxwwesuaq" path="res://assets/font/monogram.ttf" id="1_vqpu3"]
-[ext_resource type="Texture2D" uid="uid://cndgv4vriljsb" path="res://assets/DialougeGUI/Dialouge Options and Input/DialougeOptionButtons.png" id="2_p4a8e"]
+[ext_resource type="FontFile" uid="uid://cwo5ru6lpnykf" path="res://assets/font/monogram-extended-italic.ttf" id="1_mubys"]
+[ext_resource type="Texture2D" uid="uid://cndgv4vriljsb" path="res://assets/DialougeGUI/Dialouge Options and Input/DialougeOptionButtons.png" id="2_pqi5o"]
+[ext_resource type="FontFile" uid="uid://dc17sxwwesuaq" path="res://assets/font/monogram.ttf" id="3_qrb0e"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dides"]
-texture = ExtResource("2_p4a8e")
+texture = ExtResource("2_pqi5o")
 texture_margin_left = 30.0
 texture_margin_top = 20.0
 texture_margin_right = 30.0
@@ -36,7 +36,7 @@ expand_margin_right = 2.0
 expand_margin_bottom = 2.0
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_88vba"]
-texture = ExtResource("2_p4a8e")
+texture = ExtResource("2_pqi5o")
 texture_margin_left = 30.0
 texture_margin_top = 20.0
 texture_margin_right = 30.0
@@ -47,7 +47,7 @@ region_rect = Rect2(240, 0, 240, 80)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vqpu3"]
 content_margin_bottom = 24.0
-texture = ExtResource("2_p4a8e")
+texture = ExtResource("2_pqi5o")
 texture_margin_left = 30.0
 texture_margin_top = 20.0
 texture_margin_right = 30.0
@@ -56,28 +56,26 @@ expand_margin_left = 10.0
 axis_stretch_vertical = 1
 region_rect = Rect2(0, 0, 240, 80)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_r84r7"]
-content_margin_left = 4.0
-content_margin_top = 4.0
-content_margin_right = 4.0
-content_margin_bottom = 4.0
-bg_color = Color(0, 0, 0, 0.6)
-corner_radius_top_left = 3
-corner_radius_top_right = 3
-corner_radius_bottom_right = 3
-corner_radius_bottom_left = 3
-corner_detail = 5
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ll4rq"]
+texture = ExtResource("2_pqi5o")
+texture_margin_left = 30.0
+texture_margin_top = 20.0
+texture_margin_right = 30.0
+texture_margin_bottom = 15.0
+expand_margin_left = 10.0
+axis_stretch_vertical = 1
+region_rect = Rect2(240, 0, 240, 80)
 
 [resource]
-default_font = ExtResource("1_vqpu3")
+default_font = ExtResource("3_qrb0e")
 default_font_size = 24
 Button/colors/font_color = Color(0.875, 0.875, 0.875, 1)
 Button/colors/font_disabled_color = Color(0.875, 0.875, 0.875, 0.5)
 Button/colors/font_focus_color = Color(0.95, 0.95, 0.95, 1)
-Button/colors/font_hover_color = Color(0.95, 0.95, 0.95, 1)
-Button/colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+Button/colors/font_hover_color = Color(0.9538054, 0.87419266, 0.39199954, 1)
+Button/colors/font_hover_pressed_color = Color(0.9529412, 0.8745098, 0.39215687, 1)
 Button/colors/font_outline_color = Color(0, 0, 0, 1)
-Button/colors/font_pressed_color = Color(1, 1, 1, 1)
+Button/colors/font_pressed_color = Color(0.9529412, 0.8745098, 0.39215687, 1)
 Button/colors/icon_disabled_color = Color(1, 1, 1, 0.4)
 Button/colors/icon_focus_color = Color(1, 1, 1, 1)
 Button/colors/icon_hover_color = Color(1, 1, 1, 1)
@@ -89,9 +87,9 @@ Button/constants/h_separation = 4
 Button/constants/icon_max_width = 0
 Button/constants/outline_size = 0
 Button/font_sizes/font_size = 32
-Button/fonts/font = ExtResource("1_p4a8e")
+Button/fonts/font = ExtResource("1_mubys")
 Button/styles/disabled = SubResource("StyleBoxTexture_dides")
 Button/styles/focus = SubResource("StyleBoxFlat_ulnmv")
 Button/styles/hover = SubResource("StyleBoxTexture_88vba")
 Button/styles/normal = SubResource("StyleBoxTexture_vqpu3")
-Button/styles/pressed = SubResource("StyleBoxFlat_r84r7")
+Button/styles/pressed = SubResource("StyleBoxTexture_ll4rq")
