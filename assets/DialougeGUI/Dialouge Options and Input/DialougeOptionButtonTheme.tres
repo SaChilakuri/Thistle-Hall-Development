@@ -1,9 +1,6 @@
 [gd_resource type="Theme" format=4 uid="uid://dq2h44y5m5fxq"]
 
 [ext_resource type="FontFile" uid="uid://cwo5ru6lpnykf" path="res://assets/font/monogram-extended-italic.ttf" id="1_n1w5l"]
-[ext_resource type="StyleBox" uid="uid://jorx4blmrvla" path="res://assets/DialougeGUI/Dialouge Options and Input/DisabledButton.tres" id="2_x8hro"]
-[ext_resource type="StyleBox" uid="uid://746383ej1lfg" path="res://assets/DialougeGUI/Dialouge Options and Input/HoverButton.tres" id="3_77ni3"]
-[ext_resource type="StyleBox" uid="uid://dktcagx06w25y" path="res://assets/DialougeGUI/Dialouge Options and Input/NormalButton.tres" id="4_y7dki"]
 [ext_resource type="StyleBox" uid="uid://r66ftjxpsqcm" path="res://assets/DialougeGUI/Dialouge Options and Input/PurpleHoverButton.tres" id="6_iswjc"]
 [ext_resource type="StyleBox" uid="uid://do344k5tmr21n" path="res://assets/DialougeGUI/Dialouge Options and Input/PurpleNormalButton.tres" id="6_x8hro"]
 
@@ -557,11 +554,11 @@ Button/constants/icon_max_width = 0
 Button/constants/outline_size = 0
 Button/font_sizes/font_size = 32
 Button/fonts/font = ExtResource("1_n1w5l")
-Button/styles/disabled = ExtResource("2_x8hro")
+Button/styles/disabled = null
 Button/styles/focus = SubResource("StyleBoxEmpty_pqi5o")
-Button/styles/hover = ExtResource("3_77ni3")
-Button/styles/normal = ExtResource("4_y7dki")
-Button/styles/pressed = ExtResource("3_77ni3")
+Button/styles/hover = null
+Button/styles/normal = null
+Button/styles/pressed = null
 MemoryButton/styles/focus = ExtResource("6_iswjc")
 MemoryButton/styles/hover = ExtResource("6_iswjc")
 MemoryButton/styles/normal = ExtResource("6_x8hro")
