@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://yavsajqmxf6e"
-path="res://.godot/imported/foshi_textbox.png-2980aa8a880c69514af5be1c7e9b7998.ctex"
+uid="uid://bgysd5g65eot"
+path="res://.godot/imported/minerva_textbox.png-f29d478d416e89b68e9f9c708f762065.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Dialouge Boxes/foshi_textbox.png"
-dest_files=["res://.godot/imported/foshi_textbox.png-2980aa8a880c69514af5be1c7e9b7998.ctex"]
+source_file="res://assets/DialougeGUI/Dialouge Boxes/minerva_textbox.png"
+dest_files=["res://.godot/imported/minerva_textbox.png-f29d478d416e89b68e9f9c708f762065.ctex"]
 
 [params]
 

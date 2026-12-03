@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ilhohlmhlmgn"
-path="res://.godot/imported/nathan_textbox.png-07ec8673b68d2196ef5833877b43a20d.ctex"
+uid="uid://cul8sr2tu110p"
+path="res://.godot/imported/silas_textbox.png-e5fe010eddd6c7c32d6aa11c8dfe44e2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Dialouge Boxes/nathan_textbox.png"
-dest_files=["res://.godot/imported/nathan_textbox.png-07ec8673b68d2196ef5833877b43a20d.ctex"]
+source_file="res://assets/DialougeGUI/Dialouge Boxes/silas_textbox.png"
+dest_files=["res://.godot/imported/silas_textbox.png-e5fe010eddd6c7c32d6aa11c8dfe44e2.ctex"]
 
 [params]
 

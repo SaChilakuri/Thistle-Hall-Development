@@ -14,7 +14,7 @@ config/name="Thistle Hall"
 config/description="THE GAME"
 run/main_scene="uid://bc1mviy55mitb"
 config/features=PackedStringArray("4.7", "Forward Plus")
-config/icon="uid://cqwjoxnhy3n2k"
+config/icon="uid://or1tc5q836bf"
 
 [autoload]
 
@@ -180,6 +180,7 @@ animations/cross_fade_default="Fade Cross"
 
 [display]
 
+window/size/borderless=true
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 

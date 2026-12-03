@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cul8sr2tu110p"
-path="res://.godot/imported/silas_textbox.png-3ed9bd0c622730d9e0005f25b3b371c7.ctex"
+uid="uid://yavsajqmxf6e"
+path="res://.godot/imported/foshi_textbox.png-013b47d7471e6cfb47f35a4e8c417235.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Dialouge Boxes/silas_textbox.png"
-dest_files=["res://.godot/imported/silas_textbox.png-3ed9bd0c622730d9e0005f25b3b371c7.ctex"]
+source_file="res://assets/DialougeGUI/Dialouge Boxes/foshi_textbox.png"
+dest_files=["res://.godot/imported/foshi_textbox.png-013b47d7471e6cfb47f35a4e8c417235.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bgysd5g65eot"
-path="res://.godot/imported/minerva_textbox.png-48669e552896eaa3b0041d235cf7553e.ctex"
+uid="uid://bx72so7pq155x"
+path="res://.godot/imported/player_textbox.png-bafe5417801aebd77d01abeb417aea96.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Dialouge Boxes/minerva_textbox.png"
-dest_files=["res://.godot/imported/minerva_textbox.png-48669e552896eaa3b0041d235cf7553e.ctex"]
+source_file="res://assets/DialougeGUI/Dialouge Boxes/player_textbox.png"
+dest_files=["res://.godot/imported/player_textbox.png-bafe5417801aebd77d01abeb417aea96.ctex"]
 
 [params]
 
