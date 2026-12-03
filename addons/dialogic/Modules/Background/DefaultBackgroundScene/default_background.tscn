@@ -4,16 +4,16 @@
 [ext_resource type="Shader" uid="uid://cul3v12j41cah" path="res://shaders/Vignette.gdshader" id="2_m60rt"]
 [ext_resource type="Script" uid="uid://4j42y2ojibwr" path="res://scripts/vignette.gd" id="3_echvh"]
 [ext_resource type="Script" uid="uid://bevgmwe4bw3cr" path="res://addons/dialogic/Modules/Background/DefaultBackgroundScene/OutlineControl.gd" id="4_6a5v7"]
-[ext_resource type="Texture2D" uid="uid://c822so748j5cu" path="res://assets/Characters/Player/player_normal.png" id="4_70s8o"]
 [ext_resource type="Shader" uid="uid://bng7461dfmscg" path="res://shaders/PlayerOutlineShader.gdshader" id="5_6a5v7"]
+[ext_resource type="Texture2D" uid="uid://ckguvj6kyakk7" path="res://assets/Characters/Player/player_fullbody.png" id="6_orm16"]
 [ext_resource type="Shader" uid="uid://75qkel2o7r7m" path="res://shaders/MinervaOutLineShader.gdshader" id="7_7qvf1"]
-[ext_resource type="Texture2D" uid="uid://crbtycravidqs" path="res://assets/Characters/Minerva/minerva_portraits/minerva_normal.png" id="7_ymeeo"]
-[ext_resource type="Texture2D" uid="uid://cad2c3v70dauk" path="res://assets/Characters/Nathan/nathan_portraits/nathan_happy.png" id="8_gwe2y"]
+[ext_resource type="Texture2D" uid="uid://bmc6cg1c66vru" path="res://assets/Characters/Minerva/minerva_portraits/minerva_fullbody.png" id="8_aht4q"]
 [ext_resource type="Shader" uid="uid://dn6ctpdoni87m" path="res://shaders/NathanOutlineShader.gdshader" id="9_aht4q"]
-[ext_resource type="Texture2D" uid="uid://ctci2jwkgc4je" path="res://assets/Characters/Silas/silas_portraits/silas_normal.png" id="9_orm16"]
-[ext_resource type="Texture2D" uid="uid://c27cna527ll0w" path="res://assets/Characters/FoShi/foshi_portraits/fo'shi_normal.png" id="10_aht4q"]
+[ext_resource type="Texture2D" uid="uid://ooag1ymrv5vr" path="res://assets/Characters/Nathan/nathan_portraits/nathan_fullbody.png" id="10_5278r"]
 [ext_resource type="Shader" uid="uid://b3umsxm3swxac" path="res://shaders/SilasOutlineShader.gdshader" id="11_5278r"]
+[ext_resource type="Texture2D" uid="uid://cgnvuqrohbw84" path="res://assets/Characters/Silas/silas_portraits/silas_fullbody.png" id="12_q1x1y"]
 [ext_resource type="Shader" uid="uid://btjt40sceknpi" path="res://shaders/FoShiOutlineShader.gdshader" id="13_q1x1y"]
+[ext_resource type="Texture2D" uid="uid://bck5k5ay2nt5p" path="res://assets/Characters/FoShi/foshi_portraits/fo'shi_fullbody.png" id="14_vkj3n"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_xadyu"]
 shader = ExtResource("2_m60rt")
@@ -23,31 +23,31 @@ shader_parameter/outer_radius = 1.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_mnabm"]
 shader = ExtResource("5_6a5v7")
-shader_parameter/line_color = Color(0.87340045, 0.4407466, 0.52792925, 1)
+shader_parameter/line_color = Color(1, 1, 1, 1)
 shader_parameter/line_thickness = 1.0000000475
 shader_parameter/on_off = 0.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ymeeo"]
 shader = ExtResource("7_7qvf1")
-shader_parameter/line_color = Color(1, 1, 1, 1)
+shader_parameter/line_color = Color(0.12123052, 0.17431754, 0.49875826, 1)
 shader_parameter/line_thickness = 1.0
 shader_parameter/on_off = 0.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_7qvf1"]
 shader = ExtResource("9_aht4q")
-shader_parameter/line_color = Color(1, 1, 1, 1)
+shader_parameter/line_color = Color(0.9999997, 0.124572285, 0.086494304, 1)
 shader_parameter/line_thickness = 1.0
 shader_parameter/on_off = 0.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_gwe2y"]
 shader = ExtResource("11_5278r")
-shader_parameter/line_color = Color(1, 1, 1, 1)
+shader_parameter/line_color = Color(0.30610934, 0.515417, 0.32270548, 1)
 shader_parameter/line_thickness = 1.0
 shader_parameter/on_off = 0.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_aht4q"]
 shader = ExtResource("13_q1x1y")
-shader_parameter/line_color = Color(1, 1, 1, 1)
+shader_parameter/line_color = Color(0.90153414, 0.546072, 0.2656089, 1)
 shader_parameter/line_thickness = 1.0
 shader_parameter/on_off = 0.0
 
@@ -93,30 +93,32 @@ script = ExtResource("4_6a5v7")
 
 [node name="Player" type="Sprite2D" parent="Characters" unique_id=713976036]
 material = SubResource("ShaderMaterial_mnabm")
-position = Vector2(170, 152.00002)
-scale = Vector2(2.6900022, 2.6900022)
-texture = ExtResource("4_70s8o")
+position = Vector2(565, 368)
+scale = Vector2(1.9, 1.9)
+texture = ExtResource("6_orm16")
 
 [node name="Minerva" type="Sprite2D" parent="Characters" unique_id=1414956503]
 material = SubResource("ShaderMaterial_ymeeo")
-position = Vector2(966, 153.00002)
-scale = Vector2(2.6900022, 2.6900022)
-texture = ExtResource("7_ymeeo")
+position = Vector2(430, 377.625)
+scale = Vector2(2.25, 2.25)
+texture = ExtResource("8_aht4q")
 
 [node name="Nathan" type="Sprite2D" parent="Characters" unique_id=925857757]
 material = SubResource("ShaderMaterial_7qvf1")
-position = Vector2(674, 154)
-scale = Vector2(2.6900022, 2.6900022)
-texture = ExtResource("8_gwe2y")
+position = Vector2(886.875, 357.625)
+scale = Vector2(2.1, 2.1)
+texture = ExtResource("10_5278r")
+flip_h = true
 
 [node name="Silas" type="Sprite2D" parent="Characters" unique_id=1768626904]
 material = SubResource("ShaderMaterial_gwe2y")
-position = Vector2(420, 155)
-scale = Vector2(2.6900022, 2.6900022)
-texture = ExtResource("9_orm16")
+position = Vector2(1041.875, 364.625)
+scale = Vector2(2.25, 2.25)
+texture = ExtResource("12_q1x1y")
+flip_h = true
 
 [node name="FoShi" type="Sprite2D" parent="Characters" unique_id=446294960]
 material = SubResource("ShaderMaterial_aht4q")
-position = Vector2(971.00006, 430.00003)
-scale = Vector2(2.6900022, 2.6900022)
-texture = ExtResource("10_aht4q")
+position = Vector2(690, 355)
+scale = Vector2(1.9, 1.9)
+texture = ExtResource("14_vkj3n")
