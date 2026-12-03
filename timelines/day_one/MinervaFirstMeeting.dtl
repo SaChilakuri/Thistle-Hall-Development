@@ -1,11 +1,17 @@
 [background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
+audio "res://assets/MusicAndSFX/rain loop indoor.wav"
+audio "res://assets/MusicAndSFX/ambience1.wav"
 [i]You look through the peephole of the front door to see a girl standing in the pouring rain.[/i]
-Minerva: "Hey, let me in! I know there's someone here, I can see that lamp in the window!"
+set {minerva_outline} = true
+Minerva (Angry): "Hey, let me in! I know there's someone here, I can see that lamp in the window!"
+set {minerva_outline} = false
 [i]You look over to the left and sure enough, a bright lamp sits on the windowsill. You don't remember putting it there, however. Strange.[/i]
 [i]The girl continues pounding on the door.[/i]
 - She can stay as long as she needs to.
 	[i]You open the door.[/i]
+	set {minerva_outline} = true
 	Minerva (Happy): "Oh thank God, somebody else. Do you know how long I've been alone out there? Regardless, thank you for letting me in."
+	set {player_outline} = true
 	Player (Happy): "Of course! It's the least I can do, given that it's pouring. Stay as long as you need to. I could use the company."
 	set {Timeline_Managment.MinervaInt1_1Leave} = 0.0
 - It's pouring. It would be polite to let her stay until it lets up.

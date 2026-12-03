@@ -1,0 +1,44 @@
+You approach {FoShi.name}. He sits on the floor, facing a wall, lost in thought.
+His eyes are closed, and his eyebrows are furrowed. As you approach, he opens his eyes to look at you.
+label Questions
+- Do you think Silas actually saw a monster? | [if {Timeline_Managment.foshi_silas_monster2} == false]
+ {FoShi.name} rubs his chin, recalling the day.
+ FoShi (Default): I found him shivering in an empty alley of the convenience store.
+ FoShi (Default): It wasn’t cold outside, so I can only imagine he was shaking from fear. However…
+ {FoShi.name} sighs.
+ FoShi (Default): I didn’t see a monster, even after checking the convenience store and the surroundings.
+ Player (Default): Did you hear anything unusual?
+ {FoShi.name} shakes his head.
+ FoShi (Default): No, nothing. The night is usually pretty loud, especially in uninhabited city areas, with rodents and critters scuttling around.
+ FoShi (Default): I might have missed something, but… I believe it is unlikely.
+ Player (Default): What do you think? Did Silas see a monster?
+ FoShi (Happy): For now, until we learn more, I will believe Silas.
+ set {Timeline_Managment.foshi_silas_monster2} = true
+ jump Questions
+- Find anything interesting outside? | [if {Timeline_Managment.foshi_finding_outside2} == false]
+ {FoShi.name}’s eyes light up. He grins.
+ FoShi (Happy): Indeed I did, friend.
+ {FoShi.name} reaches into his robes and pulls out a bottle of mulberry wine. He brandishes it proudly.
+ FoShi (Happy): Mulberry wine!
+ He sighs, rubbing the wine with his cheek.
+ FoShi (Happy): My period of unwilling abstinence has been far too lengthy.
+ {FoShi.name} looks out the window.
+ FoShi (Default): Tonight, I shall drink to frogs in wells, flowers in gardens, and hermits on mountains.
+ FoShi (Happy): Across moonlight, our hearts will beat as one. Do you care to join me, friend?
+ Player (Default): Aren’t monks not supposed to drink?
+ FoShi (Default): Indeed, alcohol clouds judgement and leads to negative karma acquisition.
+ FoShi (Happy): However, all nearby are friends to whom I bear only praise; no malice should arise from goodwill.
+ FoShi (Happy): Moreover, no toast is made complete without wine. So? Care to join?
+ - Yeah, sure.
+  FoShi (Happy): Perfect! I shall prepare a bowl for you, my friend.
+  set {FoShi.moonlight_drinking_accepted} = true
+ - Nah, I don't drink.
+  FoShi (Default): I understand. Indeed, you have the makings of a monk. Are you interested in a bald cap?
+  You ignore his question.
+  set {FoShi.moonlight_drinking_accepted} = false
+ set {Timeline_Managment.foshi_finding_outside2} = true
+ jump Questions
+- Goodbye.
+ Player (Default): I have some things to do. I’ll catch you later.
+ {FoShi.name} nods, giving you a smile.
+ FoShi (Happy): Very well. I shall be out front, sitting on the welcome rock.

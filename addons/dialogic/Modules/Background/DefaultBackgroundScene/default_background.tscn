@@ -93,30 +93,30 @@ script = ExtResource("4_6a5v7")
 
 [node name="Player" type="Sprite2D" parent="Characters" unique_id=713976036]
 material = SubResource("ShaderMaterial_mnabm")
-position = Vector2(275.00003, 197)
-scale = Vector2(4.21, 4.21)
+position = Vector2(170, 152.00002)
+scale = Vector2(2.6900022, 2.6900022)
 texture = ExtResource("4_70s8o")
 
 [node name="Minerva" type="Sprite2D" parent="Characters" unique_id=1414956503]
 material = SubResource("ShaderMaterial_ymeeo")
-position = Vector2(944.00006, 220.00002)
-scale = Vector2(4.21, 4.21)
+position = Vector2(966, 153.00002)
+scale = Vector2(2.6900022, 2.6900022)
 texture = ExtResource("7_ymeeo")
 
 [node name="Nathan" type="Sprite2D" parent="Characters" unique_id=925857757]
 material = SubResource("ShaderMaterial_7qvf1")
-position = Vector2(588, 437.00003)
-scale = Vector2(4.21, 4.21)
+position = Vector2(674, 154)
+scale = Vector2(2.6900022, 2.6900022)
 texture = ExtResource("8_gwe2y")
 
 [node name="Silas" type="Sprite2D" parent="Characters" unique_id=1768626904]
 material = SubResource("ShaderMaterial_gwe2y")
-position = Vector2(214.00003, 426.00003)
-scale = Vector2(4.21, 4.21)
+position = Vector2(420, 155)
+scale = Vector2(2.6900022, 2.6900022)
 texture = ExtResource("9_orm16")
 
 [node name="FoShi" type="Sprite2D" parent="Characters" unique_id=446294960]
 material = SubResource("ShaderMaterial_aht4q")
-position = Vector2(947.00006, 428.00003)
-scale = Vector2(4.21, 4.21)
+position = Vector2(971.00006, 430.00003)
+scale = Vector2(2.6900022, 2.6900022)
 texture = ExtResource("10_aht4q")
