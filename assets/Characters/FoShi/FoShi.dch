@@ -35,15 +35,6 @@
 "scale": 1,
 "scene": ""
 },
-"Frustrated": {
-"export_overrides": {
-"image": "\"res://assets/Characters/FoShi/foshi_portraits/foshi_frustrated.png\""
-},
-"mirror": false,
-"offset": Vector2(0, 0),
-"scale": 1,
-"scene": ""
-},
 "Happy": {
 "export_overrides": {
 "image": "\"res://assets/Characters/FoShi/foshi_portraits/fo'shi_happy.png\""
@@ -56,24 +47,6 @@
 "Sad": {
 "export_overrides": {
 "image": "\"res://assets/Characters/FoShi/foshi_portraits/fo'shi_sad.png\""
-},
-"mirror": false,
-"offset": Vector2(0, 0),
-"scale": 1,
-"scene": ""
-},
-"Scared": {
-"export_overrides": {
-"image": "\"res://assets/Characters/FoShi/foshi_portraits/fo'shi_scared.png\""
-},
-"mirror": false,
-"offset": Vector2(0, 0),
-"scale": 1,
-"scene": ""
-},
-"Scared": {
-"export_overrides": {
-"image": "\"res://assets/Characters/FoShi/foshi_portraits/fo'shi_scared.png\""
 },
 "mirror": false,
 "offset": Vector2(0, 0),
