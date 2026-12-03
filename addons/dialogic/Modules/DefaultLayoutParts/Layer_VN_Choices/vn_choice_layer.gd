@@ -44,6 +44,36 @@ extends DialogicLayoutLayer
 @export var maximum_choices: int = 10
 @export_file('*.tscn') var choices_custom_button: String = ""
 
+# Drag your purple StyleBox .tres file into this slot in the Inspector!
+@export var purple_stylebox: StyleBox
+@export var purple_hoverbox: StyleBox
+
+func _ready() -> void:
+	Dialogic.Choices.question_shown.connect(_on_question_shown)
+
+func _on_question_shown(_info: Dictionary) -> void:
+	await get_tree().process_frame
+	
+	var buttons := $Choices.get_children().filter(func(node): return node is Button and node.visible)
+	if buttons.is_empty():
+		return
+		
+	var top_button: Button = buttons[0]
+	
+	if Dialogic.VAR.get_variable("memory_option") == true and purple_stylebox != null:
+		top_button.add_theme_stylebox_override("normal", purple_stylebox)
+		top_button.add_theme_stylebox_override("hover", purple_hoverbox)
+		top_button.add_theme_stylebox_override("pressed", purple_hoverbox)
+		top_button.add_theme_stylebox_override("focus", purple_hoverbox)
+	else:
+		top_button.remove_theme_stylebox_override("normal")
+		top_button.remove_theme_stylebox_override("hover")
+		top_button.remove_theme_stylebox_override("pressed")
+		top_button.remove_theme_stylebox_override("focus")
+
+
+
+
 func get_choices() -> VBoxContainer:
 	return $Choices
 
