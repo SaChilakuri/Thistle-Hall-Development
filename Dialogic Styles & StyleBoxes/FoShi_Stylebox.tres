@@ -1,0 +1,10 @@
+[gd_resource type="StyleBoxTexture" format=3 uid="uid://dqp1fgssv7nr3"]
+
+[ext_resource type="Texture2D" uid="uid://yavsajqmxf6e" path="res://assets/Dialouge Boxes/foshi_textbox.png" id="1_q1hun"]
+
+[resource]
+texture = ExtResource("1_q1hun")
+texture_margin_left = 40.0
+texture_margin_top = 25.0
+texture_margin_right = 40.0
+texture_margin_bottom = 29.0

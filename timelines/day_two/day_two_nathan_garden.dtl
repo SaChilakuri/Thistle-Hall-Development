@@ -30,3 +30,19 @@ label Soil Question
 	jump Soil Question
 {Nathan.name} returns to his spot by the plot. He glances at his pile of seed packets.
 Extending his pointer finger and thumb, he rests his chin in the nook between the two fingers. He appears to be in contemplation.
+Nathan (Default): Now, the only question is… what do I plant in them? Hm…
+{Nathan.name} turns to you with expectant eyes.
+Nathan (Default): What do you think? What should I plant?
+- Onions
+	set {Nathan.crop_planted} = "Onions"
+- Tomatoes
+	set {Nathan.crop_planted} = "Tomatoes"
+- Carrots
+	set {Nathan.crop_planted} = "Carrots"
+- Potatoes
+	set {Nathan.crop_planted} = "Potatoes"
+- Eggplants
+	set {Nathan.crop_planted} = "Eggplants"
+Nathan (Happy): Alright! Thanks for your help. I’ll get to planting those {Nathan.crop_planted} right away!
+{Nathan.name} turns back to the plot, picking up a seed bag and the trowel. He begins digging at the dirt. Once a large enough hole has been dug, he gingerly places one seed into the hole then carefully covers it.
+He gives the spot one final pat before beginning to dig the next hole. You leave.

@@ -1,8 +1,57 @@
-[gd_scene load_steps=2 format=3 uid="uid://cl6g6ymkhjven"]
+[gd_scene format=3 uid="uid://cl6g6ymkhjven"]
 
 [ext_resource type="Script" uid="uid://ci7s5odxo7543" path="res://addons/dialogic/Modules/Background/DefaultBackgroundScene/default_background.gd" id="1_nkdrp"]
+[ext_resource type="Shader" uid="uid://cul3v12j41cah" path="res://shaders/Vignette.gdshader" id="2_m60rt"]
+[ext_resource type="Script" uid="uid://4j42y2ojibwr" path="res://scripts/vignette.gd" id="3_echvh"]
+[ext_resource type="Script" uid="uid://bevgmwe4bw3cr" path="res://addons/dialogic/Modules/Background/DefaultBackgroundScene/OutlineControl.gd" id="4_6a5v7"]
+[ext_resource type="Texture2D" uid="uid://c822so748j5cu" path="res://assets/Characters/Player/player_normal.png" id="4_70s8o"]
+[ext_resource type="Shader" uid="uid://bng7461dfmscg" path="res://shaders/PlayerOutlineShader.gdshader" id="5_6a5v7"]
+[ext_resource type="Shader" uid="uid://75qkel2o7r7m" path="res://shaders/MinervaOutLineShader.gdshader" id="7_7qvf1"]
+[ext_resource type="Texture2D" uid="uid://crbtycravidqs" path="res://assets/Characters/Minerva/minerva_portraits/minerva_normal.png" id="7_ymeeo"]
+[ext_resource type="Texture2D" uid="uid://cad2c3v70dauk" path="res://assets/Characters/Nathan/nathan_portraits/nathan_happy.png" id="8_gwe2y"]
+[ext_resource type="Shader" uid="uid://dn6ctpdoni87m" path="res://shaders/NathanOutlineShader.gdshader" id="9_aht4q"]
+[ext_resource type="Texture2D" uid="uid://ctci2jwkgc4je" path="res://assets/Characters/Silas/silas_portraits/silas_normal.png" id="9_orm16"]
+[ext_resource type="Texture2D" uid="uid://c27cna527ll0w" path="res://assets/Characters/FoShi/foshi_portraits/fo'shi_normal.png" id="10_aht4q"]
+[ext_resource type="Shader" uid="uid://b3umsxm3swxac" path="res://shaders/SilasOutlineShader.gdshader" id="11_5278r"]
+[ext_resource type="Shader" uid="uid://btjt40sceknpi" path="res://shaders/FoShiOutlineShader.gdshader" id="13_q1x1y"]
 
-[node name="DefaultBackground" type="Control"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_xadyu"]
+shader = ExtResource("2_m60rt")
+shader_parameter/alpha = 1.0
+shader_parameter/inner_radius = 0.0
+shader_parameter/outer_radius = 1.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_mnabm"]
+shader = ExtResource("5_6a5v7")
+shader_parameter/line_color = Color(0.87340045, 0.4407466, 0.52792925, 1)
+shader_parameter/line_thickness = 1.0000000475
+shader_parameter/on_off = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ymeeo"]
+shader = ExtResource("7_7qvf1")
+shader_parameter/line_color = Color(1, 1, 1, 1)
+shader_parameter/line_thickness = 1.0
+shader_parameter/on_off = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7qvf1"]
+shader = ExtResource("9_aht4q")
+shader_parameter/line_color = Color(1, 1, 1, 1)
+shader_parameter/line_thickness = 1.0
+shader_parameter/on_off = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_gwe2y"]
+shader = ExtResource("11_5278r")
+shader_parameter/line_color = Color(1, 1, 1, 1)
+shader_parameter/line_thickness = 1.0
+shader_parameter/on_off = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_aht4q"]
+shader = ExtResource("13_q1x1y")
+shader_parameter/line_color = Color(1, 1, 1, 1)
+shader_parameter/line_thickness = 1.0
+shader_parameter/on_off = 0.0
+
+[node name="DefaultBackground" type="Control" unique_id=690669196]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -11,7 +60,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_nkdrp")
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=405802271]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -19,7 +68,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Image" type="TextureRect" parent="."]
+[node name="Image" type="TextureRect" parent="." unique_id=1653076985]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -27,3 +76,47 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 0
+
+[node name="Vig" type="ColorRect" parent="." unique_id=1825677363]
+visible = false
+material = SubResource("ShaderMaterial_xadyu")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_echvh")
+
+[node name="Characters" type="Node" parent="." unique_id=282270613]
+script = ExtResource("4_6a5v7")
+
+[node name="Player" type="Sprite2D" parent="Characters" unique_id=713976036]
+material = SubResource("ShaderMaterial_mnabm")
+position = Vector2(170, 152.00002)
+scale = Vector2(2.6900022, 2.6900022)
+texture = ExtResource("4_70s8o")
+
+[node name="Minerva" type="Sprite2D" parent="Characters" unique_id=1414956503]
+material = SubResource("ShaderMaterial_ymeeo")
+position = Vector2(966, 153.00002)
+scale = Vector2(2.6900022, 2.6900022)
+texture = ExtResource("7_ymeeo")
+
+[node name="Nathan" type="Sprite2D" parent="Characters" unique_id=925857757]
+material = SubResource("ShaderMaterial_7qvf1")
+position = Vector2(674, 154)
+scale = Vector2(2.6900022, 2.6900022)
+texture = ExtResource("8_gwe2y")
+
+[node name="Silas" type="Sprite2D" parent="Characters" unique_id=1768626904]
+material = SubResource("ShaderMaterial_gwe2y")
+position = Vector2(420, 155)
+scale = Vector2(2.6900022, 2.6900022)
+texture = ExtResource("9_orm16")
+
+[node name="FoShi" type="Sprite2D" parent="Characters" unique_id=446294960]
+material = SubResource("ShaderMaterial_aht4q")
+position = Vector2(971.00006, 430.00003)
+scale = Vector2(2.6900022, 2.6900022)
+texture = ExtResource("10_aht4q")

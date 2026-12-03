@@ -103,3 +103,4 @@ if {Nathan.turned_away} == false:
 		set {Timeline_Managment.Nathan_doing_before_asked} = true
 		jump Welcome Questions
 	- Welcome in.
+		IF MINERVA IS HERE, JUMP TO MINERVA+NATHAN MEETING. OTHERWISE, IDK, DO SOMETHING.
