@@ -19,6 +19,7 @@ const Memory = preload("res://scripts/memory.gd")
 # 1xxx - Minerva
 # 2xxx - Silas
 # 3xxx - Fo'Shi
+# 4xxx - Nathan
 # THIS STRUCTURE MUST BE FOLLOWED!!!!!!!!
 var memory_log : Dictionary[int, Memory]= {
 	1000 : Memory.new("The girl with an afro's name", "Minerva", "Minerva.name"),
@@ -28,7 +29,9 @@ var memory_log : Dictionary[int, Memory]= {
 	2001 : Memory.new("Where the guy with glasses is from", "Rural Wisconsin", "Silas.from"),
 	2002 : Memory.new("Glasses guy's hobbies", "Hiking and camping", "Silas.hobbies"),
 	3000 : Memory.new("The monk's name", "Fo'Shi", "FoShi.name"),
-	3001 : Memory.new("Where the monk's from", "China", "FoShi.from")
+	3001 : Memory.new("Where the monk's from", "China", "FoShi.from"),
+	4000: Memory.new("The asshole's name", "Nathan", "Nathan.name"),
+	4001: Memory.new("The asshole's favorite book", "The Spectre of the Theatre", "Nathan.fav_book")
 }
 
 var journal_after_timeline = false

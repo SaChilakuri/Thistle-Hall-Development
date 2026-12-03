@@ -27,6 +27,7 @@ Memory="*uid://c6t63bhvluv75"
 directories/dch_directory={
 "FoShi": "res://assets/Characters/FoShi/FoShi.dch",
 "Minerva": "res://assets/Characters/Minerva/Minerva.dch",
+"Nathan": "res://assets/Characters/Nathan/Nathan.dch",
 "Player": "res://assets/Characters/Player/Player.dch",
 "Silas": "res://assets/Characters/Silas/Silas.dch"
 }
@@ -37,15 +38,22 @@ directories/dtl_directory={
 "big_fight_day_1": "res://timelines/day_one/big_fight_day_1.dtl",
 "day_two_beginning_group_convo_foshi_gone": "res://timelines/day_two/day_two_beginning_group_convo_foshi_gone.dtl",
 "day_two_beginning_group_convo_silas_gone": "res://timelines/day_two/day_two_beginning_group_convo_silas_gone.dtl",
+"day_two_foshi_after_group_foshi_gone": "res://timelines/day_two/day_two_foshi_after_group_foshi_gone.dtl",
+"day_two_foshi_after_group_silas_gone": "res://timelines/day_two/day_two_foshi_after_group_silas_gone.dtl",
 "day_two_foshi_back_again_end": "res://timelines/day_two/two_gets_back/day_two_foshi_back_again_end.dtl",
 "day_two_foshi_back_again_end_no_minerva": "res://timelines/day_two/two_gets_back/day_two_foshi_back_again_end_no_minerva.dtl",
 "day_two_foshi_back_again_end_no_nathan": "res://timelines/day_two/two_gets_back/day_two_foshi_back_again_end_no_nathan.dtl",
 "day_two_foshi_back_again_end_no_nathan_minerva": "res://timelines/day_two/two_gets_back/day_two_foshi_back_again_end_no_nathan_minerva.dtl",
 "day_two_minerva_after_monster_encounter": "res://timelines/day_two/day_two_minerva_after_monster_encounter.dtl",
+"day_two_minerva_and_nathan_first_meeting": "res://timelines/day_two/day_two_minerva_and_nathan_first_meeting.dtl",
 "day_two_minerva_post_group_foshi_gone": "res://timelines/day_two/day_two_minerva_post_group_foshi_gone.dtl",
 "day_two_minerva_post_group_silas_gone": "res://timelines/day_two/day_two_minerva_post_group_silas_gone.dtl",
 "day_two_minerva_rain_midday_foshi_gone": "res://timelines/day_two/day_two_minerva_rain_midday_foshi_gone.dtl",
 "day_two_minerva_rain_midday_silas_gone": "res://timelines/day_two/day_two_minerva_rain_midday_silas_gone.dtl",
+"day_two_moonlight_drinking": "res://timelines/day_two/day_two_moonlight_drinking.dtl",
+"day_two_nathan_garden": "res://timelines/day_two/day_two_nathan_garden.dtl",
+"day_two_nathan_welcome": "res://timelines/day_two/day_two_nathan_welcome.dtl",
+"day_two_pre_departure_foshi": "res://timelines/day_two/day_two_pre_departure_foshi.dtl",
 "day_two_silas_back_is_number_one": "res://timelines/day_two/day_two_silas_back_is_number_one.dtl",
 "day_two_silas_back_is_number_two": "res://timelines/day_two/day_two_silas_back_is_number_two.dtl",
 "day_two_silas_post_group": "res://timelines/day_two/day_two_silas_post_group.dtl",
@@ -61,6 +69,7 @@ layout/style_directory={
 variables={
 "FoShi": {
 "from": "?????",
+"moonlight_drinking_accepted": false,
 "name": "F?????"
 },
 "Minerva": {
@@ -68,6 +77,12 @@ variables={
 "hobbies": "????",
 "minerva_friendship": 0.0,
 "name": "M??????"
+},
+"Nathan": {
+"crop_planted": "????",
+"fav_book": "?????????????",
+"name": "N?????",
+"turned_away": false
 },
 "Silas": {
 "from": "????",
@@ -82,6 +97,13 @@ variables={
 "MinervaInt1_1WhereFrom": 0.0,
 "MinervaInt1_1Who": 0.0,
 "MinervaInt1_1_MemCodesLearnt": 0.0,
+"Nathan_acting_believed": false,
+"Nathan_doing_before_asked": false,
+"Nathan_doing_since_asked": false,
+"Nathan_hobbies_asked": false,
+"Nathan_play_asked": false,
+"Nathan_where_from_asked": false,
+"Nathan_who_asked": false,
 "SilasInt1_1BookReading": 0.0,
 "SilasInt1_1Hobbies": 0.0,
 "SilasInt1_1Leave": 0.0,
@@ -91,7 +113,17 @@ variables={
 "SilasInt1_1Who": 0.0,
 "foshi_bald1_1": 0.0,
 "foshi_current_doing1_1": 0.0,
+"foshi_drink_often": false,
+"foshi_finding_outside2": false,
+"foshi_firecracker_patterns2": false,
+"foshi_first_search_option": false,
+"foshi_gunpowder_n_fuses2": false,
+"foshi_outside_like": false,
+"foshi_outside_like2": false,
 "foshi_past_doing1_1": 0.0,
+"foshi_poetry_knowledge": false,
+"foshi_see_outside2": false,
+"foshi_silas_monster2": false,
 "foshi_where_from1_1": 0.0,
 "foshi_who1_1": 0.0,
 "player_kick_out_opinion1_2": 0.0

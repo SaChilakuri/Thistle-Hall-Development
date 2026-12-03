@@ -17,9 +17,18 @@
 &"nicknames": [""],
 &"offset": Vector2(0, 0),
 &"portraits": {
+"Angry": {
+"export_overrides": {
+"image": "\"res://assets/Characters/FoShi/foshi_portraits/fo'shi_angry.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
 "Default": {
 "export_overrides": {
-"image": "\"res://assets/Characters/FoShi/foshi_portraits/foshi_normal.png\""
+"image": "\"res://assets/Characters/FoShi/foshi_portraits/fo'shi_normal.png\""
 },
 "mirror": false,
 "offset": Vector2(0, 0),
@@ -37,7 +46,7 @@
 },
 "Happy": {
 "export_overrides": {
-"image": "\"res://assets/Characters/FoShi/foshi_portraits/foshi_happy.png\""
+"image": "\"res://assets/Characters/FoShi/foshi_portraits/fo'shi_happy.png\""
 },
 "mirror": false,
 "offset": Vector2(0, 0),
@@ -46,7 +55,16 @@
 },
 "Sad": {
 "export_overrides": {
-"image": "\"res://assets/Characters/FoShi/foshi_portraits/foshi_sad.png\""
+"image": "\"res://assets/Characters/FoShi/foshi_portraits/fo'shi_sad.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Scared": {
+"export_overrides": {
+"image": "\"res://assets/Characters/FoShi/foshi_portraits/fo'shi_scared.png\""
 },
 "mirror": false,
 "offset": Vector2(0, 0),
@@ -55,7 +73,7 @@
 },
 "Shock": {
 "export_overrides": {
-"image": "\"res://assets/Characters/FoShi/foshi_portraits/foshi_shock.png\""
+"image": "\"res://assets/Characters/FoShi/foshi_portraits/fo'shi_shock.png\""
 },
 "mirror": false,
 "offset": Vector2(0, 0),
