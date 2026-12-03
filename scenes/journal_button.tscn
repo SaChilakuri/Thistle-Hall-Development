@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://be3gi0vgs81x1"]
 
-[ext_resource type="Theme" uid="uid://cniymjgj2wlak" path="res://ButtonTheme.tres" id="1_el48w"]
+[ext_resource type="Theme" uid="uid://cniymjgj2wlak" path="res://assets/Journal/ButtonTheme.tres" id="1_el48w"]
 [ext_resource type="Script" uid="uid://d2dixutvet0mm" path="res://scripts/journal scripts/journal_button.gd" id="1_mbmp7"]
 
 [node name="JournalButton" type="Control" unique_id=2126876549]

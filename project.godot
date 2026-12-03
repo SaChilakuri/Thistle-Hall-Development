@@ -130,6 +130,7 @@ variables={
 },
 "foshi_outline": false,
 "learnt_code": 0,
+"memory_option": false,
 "mems_learnt_today": 0,
 "minerva_outline": false,
 "nathan_outline": false,
