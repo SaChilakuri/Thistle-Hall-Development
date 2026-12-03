@@ -1,8 +1,8 @@
 [gd_resource type="Theme" format=3 uid="uid://cniymjgj2wlak"]
 
-[ext_resource type="FontFile" uid="uid://dc17sxwwesuaq" path="res://assets/font/monogram.ttf" id="1_vvmgv"]
 [ext_resource type="StyleBox" uid="uid://1cmf6shnxxim" path="res://JournalBoxButtonPressed.tres" id="1_xolbr"]
 [ext_resource type="StyleBox" uid="uid://dwtug36mg1raa" path="res://JournalBoxButtonUnpressed.tres" id="2_dd0vc"]
+[ext_resource type="FontFile" uid="uid://cwo5ru6lpnykf" path="res://assets/font/monogram-extended-italic.ttf" id="3_xolbr"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gjktd"]
 content_margin_left = 4.0
@@ -26,7 +26,7 @@ expand_margin_right = 2.0
 expand_margin_bottom = 2.0
 
 [resource]
-default_font = ExtResource("1_vvmgv")
+default_font = ExtResource("3_xolbr")
 default_font_size = 24
 Button/colors/font_color = Color(0, 0, 0, 1)
 Button/colors/font_disabled_color = Color(0.8117647, 0, 0.1254902, 1)

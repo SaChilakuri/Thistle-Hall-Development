@@ -5,8 +5,8 @@
 [ext_resource type="PackedScene" uid="uid://c1k5m0w3r40xf" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_FullBackground/full_background_layer.tscn" id="3_x4xgc"]
 [ext_resource type="PackedScene" uid="uid://cn674foxwedqu" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Input/full_advance_input_layer.tscn" id="4_8clu0"]
 [ext_resource type="PackedScene" uid="uid://bauvv0wvbe5r0" path="res://Dialogic Styles & StyleBoxes/TextboxWithPortrait/custom_textbox_with_portrait_.tscn" id="5_j3yqd"]
-[ext_resource type="PackedScene" uid="uid://dhk6j6eb6e3q" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_VN_Choices/vn_choice_layer.tscn" id="7_5n806"]
-[ext_resource type="PackedScene" path="res://Dialogic Styles & StyleBoxes/SimpleTextInputBox/custom_simple_text_input_box.tscn" id="7_v2xc1"]
+[ext_resource type="PackedScene" path="res://Dialogic Styles & StyleBoxes/CenteredChoices/custom_centered_choices.tscn" id="6_v2xc1"]
+[ext_resource type="PackedScene" uid="uid://b8ufb7nufnopg" path="res://Dialogic Styles & StyleBoxes/SimpleTextInputBox/custom_simple_text_input_box.tscn" id="7_v2xc1"]
 [ext_resource type="PackedScene" uid="uid://lx24i8fl6uo" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_History/history_layer.tscn" id="9_4thrl"]
 [ext_resource type="Script" uid="uid://dv08k6ljua6fm" path="res://addons/dialogic/Resources/dialogic_style.gd" id="10_7dieq"]
 
@@ -42,7 +42,7 @@ overrides = {
 
 [sub_resource type="Resource" id="Resource_sfsca"]
 script = ExtResource("2_623v0")
-scene = ExtResource("7_5n806")
+scene = ExtResource("6_v2xc1")
 overrides = {
 "boxes_min_size": "Vector2(50, 0)",
 "boxes_offset": "Vector2(0, 0)",
@@ -72,4 +72,4 @@ layer_info = {
 "15": SubResource("Resource_vv4jl"),
 "16": SubResource("Resource_w2xxu")
 }
-metadata/_latest_layer = "15"
+metadata/_latest_layer = "14"
