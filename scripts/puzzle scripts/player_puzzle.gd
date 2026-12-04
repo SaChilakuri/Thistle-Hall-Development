@@ -22,9 +22,9 @@ func _physics_process(_delta: float) -> void:
 		
 		var y_direction := Input.get_axis("player_up", "player_down")
 		if y_direction == 1:
-			player_sprite.z_index = -1
+			pass
 		elif y_direction == -1:
-			player_sprite.z_index = 1
+			pass
 		if y_direction:
 			velocity.y = y_direction * SPEED
 		else:

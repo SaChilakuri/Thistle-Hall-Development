@@ -12,14 +12,14 @@ config_version=5
 
 config/name="Thistle Hall"
 config/description="THE GAME"
-run/main_scene="uid://bc1mviy55mitb"
+run/main_scene="res://main.tscn"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="uid://or1tc5q836bf"
 
 [autoload]
 
-GameManager="*uid://cosvkj6pnmx3f"
 Dialogic="*uid://ds2q0uclmolvu"
+GameManager="*uid://cosvkj6pnmx3f"
 Memory="*uid://c6t63bhvluv75"
 
 [dialogic]

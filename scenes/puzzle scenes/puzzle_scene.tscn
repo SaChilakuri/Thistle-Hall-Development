@@ -2,8 +2,9 @@
 
 [ext_resource type="Script" uid="uid://24ag0cw3gaug" path="res://scripts/puzzle scripts/puzzle_scene.gd" id="1_qrhv5"]
 [ext_resource type="Texture2D" uid="uid://b0vhr8jwhox40" path="res://assets/Puzzle/puzzle_board.png" id="2_rcusg"]
-[ext_resource type="Texture2D" uid="uid://6b0vu8qh7ciy" path="res://assets/Puzzle/puzzle_board_side_wall.png" id="3_qrhv5"]
+[ext_resource type="Texture2D" uid="uid://cx2msqf3mrx0b" path="res://assets/Puzzle/puzzle_board_side_walls.png" id="3_h8yee"]
 [ext_resource type="Texture2D" uid="uid://t0rj2q1u6t6e" path="res://assets/Puzzle/puzzle_board_top_wall.png" id="4_h8yee"]
+[ext_resource type="Texture2D" uid="uid://b2qiyv1gh15rq" path="res://assets/Puzzle/puzzle_board_bottom_wall.png" id="5_d0a8b"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xadyu"]
 size = Vector2(660, 20)
@@ -12,6 +13,7 @@ size = Vector2(660, 20)
 size = Vector2(21.25, 340)
 
 [node name="puzzle_scene" type="Node2D" unique_id=326021952]
+y_sort_enabled = true
 script = ExtResource("1_qrhv5")
 
 [node name="board" type="StaticBody2D" parent="." unique_id=1626904406]
@@ -38,101 +40,134 @@ position = Vector2(340.75, -15)
 shape = SubResource("RectangleShape2D_dxr5g")
 
 [node name="Sprite2D" type="Sprite2D" parent="board" unique_id=44746795]
-z_index = 999
-position = Vector2(0, 20)
-texture = ExtResource("3_qrhv5")
+z_index = 7
+position = Vector2(0, -10)
+texture = ExtResource("3_h8yee")
 
 [node name="Sprite2D2" type="Sprite2D" parent="board" unique_id=350257407]
-z_index = 3
+z_index = 1
 position = Vector2(0, -205)
 texture = ExtResource("4_h8yee")
+
+[node name="Sprite2D3" type="Sprite2D" parent="board" unique_id=1168511319]
+z_index = 9
+position = Vector2(0, 170)
+texture = ExtResource("5_d0a8b")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=695517616]
 
 [node name="v_wall_markers" type="Node" parent="." unique_id=240261106]
 
 [node name="Marker2D6" type="Marker2D" parent="v_wall_markers" unique_id=1926093354]
+visible = false
 position = Vector2(-160, -56)
 
 [node name="Marker2D5" type="Marker2D" parent="v_wall_markers" unique_id=1049379244]
+visible = false
 position = Vector2(-160, -136)
 
 [node name="Marker2D" type="Marker2D" parent="v_wall_markers" unique_id=509392114]
+visible = false
 position = Vector2(-160, 24)
 
 [node name="Marker2D2" type="Marker2D" parent="v_wall_markers" unique_id=1806220698]
+visible = false
 position = Vector2(-160, 104)
 
 [node name="Marker2D8" type="Marker2D" parent="v_wall_markers" unique_id=660800971]
+visible = false
 position = Vector2(-80, 104)
 
 [node name="Marker2D9" type="Marker2D" parent="v_wall_markers" unique_id=1902894770]
+visible = false
 position = Vector2(-80, 24)
 
 [node name="Marker2D11" type="Marker2D" parent="v_wall_markers" unique_id=347875808]
+visible = false
 position = Vector2(-80, -136)
 
 [node name="Marker2D12" type="Marker2D" parent="v_wall_markers" unique_id=826981244]
+visible = false
 position = Vector2(-80, -56)
 
 [node name="Marker2D18" type="Marker2D" parent="v_wall_markers" unique_id=1791633204]
+visible = false
 position = Vector2(160, -56)
 
 [node name="Marker2D17" type="Marker2D" parent="v_wall_markers" unique_id=2089103586]
+visible = false
 position = Vector2(160, -136)
 
 [node name="Marker2D15" type="Marker2D" parent="v_wall_markers" unique_id=1187396522]
+visible = false
 position = Vector2(160, 24)
 
 [node name="Marker2D14" type="Marker2D" parent="v_wall_markers" unique_id=708019967]
+visible = false
 position = Vector2(160, 104)
 
 [node name="Marker2D20" type="Marker2D" parent="v_wall_markers" unique_id=1961039621]
+visible = false
 position = Vector2(80, 104)
 
 [node name="Marker2D21" type="Marker2D" parent="v_wall_markers" unique_id=804721153]
+visible = false
 position = Vector2(80, 24)
 
 [node name="Marker2D23" type="Marker2D" parent="v_wall_markers" unique_id=1552336135]
+visible = false
 position = Vector2(80, -136)
 
 [node name="Marker2D24" type="Marker2D" parent="v_wall_markers" unique_id=901415148]
+visible = false
 position = Vector2(80, -56)
 
 [node name="Marker2D25" type="Marker2D" parent="v_wall_markers" unique_id=1436265115]
+visible = false
 position = Vector2(0, -56)
 
 [node name="Marker2D26" type="Marker2D" parent="v_wall_markers" unique_id=1479649667]
+visible = false
 position = Vector2(0, -136)
 
 [node name="Marker2D28" type="Marker2D" parent="v_wall_markers" unique_id=890377331]
+visible = false
 position = Vector2(0, 24)
 
 [node name="Marker2D29" type="Marker2D" parent="v_wall_markers" unique_id=85807373]
+visible = false
 position = Vector2(0, 104)
 
 [node name="Marker2D19" type="Marker2D" parent="v_wall_markers" unique_id=436645428]
+visible = false
 position = Vector2(240, -56)
 
 [node name="Marker2D22" type="Marker2D" parent="v_wall_markers" unique_id=1161049710]
+visible = false
 position = Vector2(240, -136)
 
 [node name="Marker2D16" type="Marker2D" parent="v_wall_markers" unique_id=1457886236]
+visible = false
 position = Vector2(240, 24)
 
 [node name="Marker2D27" type="Marker2D" parent="v_wall_markers" unique_id=936442952]
+visible = false
 position = Vector2(240, 104)
 
 [node name="Marker2D30" type="Marker2D" parent="v_wall_markers" unique_id=175670139]
+visible = false
 position = Vector2(-240, -56)
 
 [node name="Marker2D31" type="Marker2D" parent="v_wall_markers" unique_id=1438970799]
+visible = false
 position = Vector2(-240, -136)
 
 [node name="Marker2D32" type="Marker2D" parent="v_wall_markers" unique_id=2105358749]
+visible = false
 position = Vector2(-240, 24)
 
 [node name="Marker2D33" type="Marker2D" parent="v_wall_markers" unique_id=1625907270]
+visible = false
 position = Vector2(-240, 104)
 
 [node name="puzzle_spot_markers" type="Node" parent="." unique_id=699578709]
@@ -268,97 +303,73 @@ position = Vector2(280, 105)
 [node name="h_wall_markers" type="Node" parent="." unique_id=381876908]
 
 [node name="Marker2D30" type="Marker2D" parent="h_wall_markers" unique_id=1218431025]
-visible = false
 position = Vector2(118, -15)
 
 [node name="Marker2D32" type="Marker2D" parent="h_wall_markers" unique_id=1997147346]
-visible = false
 position = Vector2(118, 65)
 
 [node name="Marker2D33" type="Marker2D" parent="h_wall_markers" unique_id=1862936410]
-visible = false
 position = Vector2(118, -95)
 
 [node name="Marker2D22" type="Marker2D" parent="h_wall_markers" unique_id=478365008]
-visible = false
 position = Vector2(-42, -15)
 
 [node name="Marker2D18" type="Marker2D" parent="h_wall_markers" unique_id=778553317]
-visible = false
 position = Vector2(-42, 65)
 
 [node name="Marker2D23" type="Marker2D" parent="h_wall_markers" unique_id=1717945593]
-visible = false
 position = Vector2(-42, -95)
 
 [node name="Marker2D20" type="Marker2D" parent="h_wall_markers" unique_id=385724459]
-visible = false
 position = Vector2(-122, -15)
 
 [node name="Marker2D9" type="Marker2D" parent="h_wall_markers" unique_id=418035101]
-visible = false
 position = Vector2(-122, 65)
 
 [node name="Marker2D10" type="Marker2D" parent="h_wall_markers" unique_id=1614793209]
-visible = false
 position = Vector2(-122, -95)
 
 [node name="Marker2D8" type="Marker2D" parent="h_wall_markers" unique_id=752795301]
-visible = false
 position = Vector2(-202, -95)
 
 [node name="Marker2D7" type="Marker2D" parent="h_wall_markers" unique_id=438028229]
-visible = false
 position = Vector2(-202, 65)
 
 [node name="Marker2D19" type="Marker2D" parent="h_wall_markers" unique_id=580573428]
-visible = false
 position = Vector2(-202, -15)
 
 [node name="Marker2D21" type="Marker2D" parent="h_wall_markers" unique_id=2078610528]
-visible = false
 position = Vector2(-282, -15)
 
 [node name="Marker2D11" type="Marker2D" parent="h_wall_markers" unique_id=390411505]
-visible = false
 position = Vector2(-282, 65)
 
 [node name="Marker2D12" type="Marker2D" parent="h_wall_markers" unique_id=555564872]
-visible = false
 position = Vector2(-282, -95)
 
 [node name="Marker2D25" type="Marker2D" parent="h_wall_markers" unique_id=1127459636]
-visible = false
 position = Vector2(38, -15)
 
 [node name="Marker2D27" type="Marker2D" parent="h_wall_markers" unique_id=540562432]
-visible = false
 position = Vector2(38, 65)
 
 [node name="Marker2D28" type="Marker2D" parent="h_wall_markers" unique_id=1389978163]
-visible = false
 position = Vector2(38, -95)
 
 [node name="Marker2D34" type="Marker2D" parent="h_wall_markers" unique_id=1096956456]
-visible = false
-position = Vector2(200, -95)
+position = Vector2(198, -95)
 
 [node name="Marker2D35" type="Marker2D" parent="h_wall_markers" unique_id=552215819]
-visible = false
-position = Vector2(200, 65)
+position = Vector2(198, 65)
 
 [node name="Marker2D31" type="Marker2D" parent="h_wall_markers" unique_id=1676929838]
-visible = false
-position = Vector2(200, -15)
+position = Vector2(198, -15)
 
 [node name="Marker2D36" type="Marker2D" parent="h_wall_markers" unique_id=339701919]
-visible = false
-position = Vector2(281, -95)
+position = Vector2(279, -95)
 
 [node name="Marker2D37" type="Marker2D" parent="h_wall_markers" unique_id=1084575669]
-visible = false
-position = Vector2(281, 65)
+position = Vector2(279, 65)
 
 [node name="Marker2D38" type="Marker2D" parent="h_wall_markers" unique_id=456861852]
-visible = false
-position = Vector2(281, -15)
+position = Vector2(279, -15)

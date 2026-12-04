@@ -33,18 +33,20 @@ func _create_board():
 		instance = PUZZLE_V_WALL.instantiate()
 		v_wall_positions.erase(rand_pos)
 		instance.position = rand_pos
-		instance.z_index = 1
+		instance.z_index = 7
 		walls.append(instance)
 		add_child(instance)
 		rand_pos = h_wall_positions.pick_random()
 		instance = PUZZLE_H_WALL.instantiate()
 		instance.position = rand_pos
+		instance.z_index = 6
 		walls.append(instance)
 		add_child(instance)
 	
 	player = PUZZLE_PLAYER.instantiate()
 	player.position = board_spots.pick_random()
 	player.board_spots = board_spots.duplicate()
+	player.z_index = 5
 	board_spots.erase(player.position)
 	add_child(player)
 	
@@ -52,7 +54,7 @@ func _create_board():
 		var rand_pos = board_spots.pick_random()
 		instance = PUZZLE_PIECE.instantiate()
 		instance.position = rand_pos
-		instance.z_index = 0
+		instance.z_index = 1
 		board_spots.erase(rand_pos)
 		instance.connect("piece_collected", _on_piece_picked_up)
 		add_child(instance)
