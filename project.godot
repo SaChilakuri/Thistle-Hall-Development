@@ -68,6 +68,7 @@ layout/style_directory={
 }
 variables={
 "FoShi": {
+"foshi_outline": false,
 "from": "?????",
 "moonlight_drinking_accepted": false,
 "name": "F?????"
@@ -76,19 +77,22 @@ variables={
 "from": "???????",
 "hobbies": "????",
 "minerva_friendship": 0.0,
+"minerva_outline": false,
 "name": "M??????"
 },
 "Nathan": {
 "crop_planted": "????",
 "fav_book": "?????????????",
 "name": "N?????",
+"nathan_outline": false,
 "turned_away": false
 },
 "Silas": {
 "from": "????",
 "hobbies": "????",
 "name": "S????",
-"silas_friendship": 0.0
+"silas_friendship": 0.0,
+"silas_outline": false
 },
 "Timeline_Managment": {
 "MinervaInt1_1Hobbies": 0.0,
@@ -128,15 +132,11 @@ variables={
 "foshi_who1_1": 0.0,
 "player_kick_out_opinion1_2": 0.0
 },
-"foshi_outline": false,
 "learnt_code": 0,
-"memory_option": true,
+"memory_option": false,
 "mems_learnt_today": 0,
-"minerva_outline": false,
-"nathan_outline": false,
-"player_name": "Nathan",
+"player_name": "Ash",
 "player_outline": false,
-"silas_outline": false,
 "temp_bool": false,
 "vig_enabled": false
 }
