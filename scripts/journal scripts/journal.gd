@@ -42,15 +42,11 @@ func on_journal_button_pressed(memory_code: int):
 	# None
 	var _learnt_memory = GameManager.memory_log[memory_code]
 	if num_learnable != 0:
-		print("GameManager.memory_log[memory_code].get_value()")
-		print(GameManager.memory_log[memory_code].get_value())
 		num_learnable -= 1
 		_update_memories_to_learn_label()
 		display_learnt_info(memory_code)
 		GameManager.update_dialogic(memory_code)
 		GameManager._set_memory_learnt(memory_code, true)
-	else:
-		print("no more learning for u pal")
 
 func display_learnt_info(memory_code: int):
 	# Purpose:
@@ -92,6 +88,5 @@ func slide_label_up():
 		learnt_label.position.y -= 1
 
 func slide_label_down():
-	print(learnt_label.position.y)
 	while learnt_label.position.y < 700:
 		learnt_label.position.y += 1
