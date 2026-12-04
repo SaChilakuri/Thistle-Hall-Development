@@ -1,14 +1,16 @@
 [gd_scene format=3 uid="uid://cmcl0tnjkgtbs"]
 
-[ext_resource type="Texture2D" uid="uid://cnhnl6nxo1gtr" path="res://assets/Puzzle/len1_v_wall.png" id="1_j1yxw"]
+[ext_resource type="Texture2D" uid="uid://bi4yw7atiq05d" path="res://assets/Puzzle/new_puzzle_vwall.png" id="1_x1lsw"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tuu34"]
-size = Vector2(10, 90)
+size = Vector2(20, 90)
 
 [node name="StaticBody2D" type="StaticBody2D" unique_id=1227712785]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1625517636]
-shape = SubResource("RectangleShape2D_tuu34")
-
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=442544465]
-texture = ExtResource("1_j1yxw")
+position = Vector2(0, 1.0000029)
+texture = ExtResource("1_x1lsw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1625517636]
+position = Vector2(0, -4)
+shape = SubResource("RectangleShape2D_tuu34")

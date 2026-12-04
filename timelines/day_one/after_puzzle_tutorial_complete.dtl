@@ -1,3 +1,5 @@
+[background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
+audio "res://assets/MusicAndSFX/rain loop indoor.wav"
 [i]The journals... you remember now!
 [i]Journals... they must hold onto the information you can't seem to remember
 [i]It seems... because of the journal, you can remember your name!
