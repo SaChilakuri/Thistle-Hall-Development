@@ -1,34 +1,5 @@
 [background arg="res://assets/Unsorted/rainy_night_lobbyfirstperson.png" fade="0.0"]
 audio "res://assets/MusicAndSFX/ambience1.wav"
-audio "res://assets/MusicAndSFX/rain loop indoor.wav"
-[i]It's evening now. You, {Minerva.name}, and {FoShi.name} are sitting at one of the tables in the lobby, eating dininer.[/i]
-[i]{Silas.name} comes out from his room and walks into the main lobby. He yawns; he probably just woke up from a nap.[/i]
-[i]{Silas.name} stops when he sees {FoShi.name}. He stays silent for a bit, just observing, though he does seem to be very focused on {FoShi.name} in specific. Neither he nor {Minerva.name} notice {Silas.name}.[/i]
-- Invite him over to eat
-	set {player_outline} = true
-	Player (Happy): "Come over and eat with us!"
-	set {player_outline} = false
-	set {Silas.silas_outline} = true
-	Silas (Angry): "Yeah, in a second."
-	Silas (Angry): [i]He stares at {FoShi.name}[/i]
-	set {Silas.silas_outline} = false
-	set {FoShi.foshi_outline}= true
-	FoShi (Happy): "My friend! Come eat with us!"
-	set {FoShi.foshi_outline}= false
-- Greet him
-	set {player_outline} = true
-	Player (Default): "Good evening. Did you sleep well?"
-	set {player_outline} = false
-	set {Silas.silas_outline} = true
-	Silas (Sad): "Yeah, I slept fine."
-	set {Silas.silas_outline} = false
-	set {FoShi.foshi_outline}= true
-	FoShi (Happy): "My friend! Come eat with us!"
-	set {FoShi.foshi_outline}= false
-- Stay quiet
-	[i]You see him but don't say anything and continue to eat your dinner.[/i]
-	[i]{FoShi.name} eventually speaks in the conversation between him, you, and {Minerva.name}.[/i]
-[i]{Silas.name} stiffens in response to {FoShi.name}. His voice seems to have made him mad for some reason.[/i]
 set {Silas.silas_outline} = true
 Silas (Angry): “Who let him in here? He needs to leave.”
 set {Silas.silas_outline} = false
