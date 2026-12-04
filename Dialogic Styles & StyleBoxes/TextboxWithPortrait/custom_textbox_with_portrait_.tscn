@@ -11,13 +11,13 @@
 
 [sub_resource type="Resource" id="Resource_liigb"]
 script = ExtResource("3_hywg0")
-x_value = 1.1261263
+x_value = 1.1261265
 y_value = 1.04
 
 [sub_resource type="Resource" id="Resource_5guxu"]
 script = ExtResource("3_hywg0")
-x_value = -2.1926339
-y_value = 1.0203923
+x_value = 0.7684157
+y_value = 0.8684315
 
 [sub_resource type="Resource" id="Resource_nwps4"]
 script = ExtResource("3_hywg0")
@@ -128,12 +128,12 @@ color = Color(0, 0, 0, 0.231373)
 
 [node name="DialogicNode_PortraitContainer" type="Control" parent="PortraitPanel" unique_id=26229883]
 anchors_preset = 0
-offset_left = -305.88235
-offset_top = -2.941162
-offset_right = -180.88234
-offset_bottom = 153.05885
-size = Vector2(125.000015, 156.00002)
-position = Vector2(-305.88235, -2.941162)
+offset_left = 22.79412
+offset_top = -25.735275
+offset_right = 147.79416
+offset_bottom = 130.26474
+size = Vector2(125.00004, 156.00002)
+position = Vector2(22.79412, -25.735275)
 mouse_filter = 2
 script = ExtResource("1_4jxq7")
 mode = 1
