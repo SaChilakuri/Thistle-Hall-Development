@@ -1,0 +1,10 @@
+[gd_resource type="StyleBoxTexture" format=3 uid="uid://wy2ej6fj4wuq"]
+
+[ext_resource type="Texture2D" uid="uid://bgysd5g65eot" path="res://assets/DialougeGUI/Dialouge Boxes/minerva_textbox.png" id="1_4aur4"]
+
+[resource]
+texture = ExtResource("1_4aur4")
+texture_margin_left = 35.0
+texture_margin_top = 35.0
+texture_margin_right = 35.0
+texture_margin_bottom = 30.0

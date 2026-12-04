@@ -21,7 +21,7 @@
 "export_overrides": {
 "image": "\"res://assets/Characters/Minerva/minerva_portraits/minerva_angry.png\""
 },
-"mirror": false,
+"mirror": true,
 "offset": Vector2(0, 0),
 "scale": 1,
 "scene": ""
@@ -30,7 +30,7 @@
 "export_overrides": {
 "image": "\"res://assets/Characters/Minerva/minerva_portraits/minerva_normal.png\""
 },
-"mirror": false,
+"mirror": true,
 "offset": Vector2(0, 0),
 "scale": 1,
 "scene": ""
@@ -39,7 +39,7 @@
 "export_overrides": {
 "image": "\"res://assets/Characters/Minerva/minerva_portraits/minerva_happy.png\""
 },
-"mirror": false,
+"mirror": true,
 "offset": Vector2(0, 0),
 "scale": 1,
 "scene": ""
@@ -48,7 +48,16 @@
 "export_overrides": {
 "image": "\"res://assets/Characters/Minerva/minerva_portraits/minerva_sad.png\""
 },
-"mirror": false,
+"mirror": true,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Scared": {
+"export_overrides": {
+"image": "\"res://assets/Characters/Minerva/minerva_portraits/minerva_scared.png\""
+},
+"mirror": true,
 "offset": Vector2(0, 0),
 "scale": 1,
 "scene": ""
@@ -57,7 +66,7 @@
 "export_overrides": {
 "image": "\"res://assets/Characters/Minerva/minerva_portraits/minerva_shock.png\""
 },
-"mirror": false,
+"mirror": true,
 "offset": Vector2(0, 0),
 "scale": 1,
 "scene": ""

@@ -4,6 +4,15 @@ extends DialogicLayoutLayer
 enum Alignments {LEFT, CENTER, RIGHT}
 enum LimitedAlignments {LEFT=0, RIGHT=1}
 
+@export var default_stylebox: StyleBoxTexture = preload("uid://cca0ghkrlj0tf")
+@export var character_styleboxes: Dictionary = {
+	'Player' : preload("uid://cca0ghkrlj0tf"),
+	'Minerva' : preload("uid://wy2ej6fj4wuq"),
+	'Silas' : preload("uid://dkkny8cfquk0"),
+	'FoShi' : preload("uid://dqp1fgssv7nr3"),
+	'Nathan' : preload("uid://c2ej17gsmg2v0")
+}
+
 @export_group('Text')
 @export_subgroup("Text")
 @export var text_alignment: Alignments = Alignments.LEFT
@@ -48,6 +57,17 @@ enum NameLabelColorModes {GLOBAL_COLOR, CHARACTER_COLOR, CUSTOM_COLOR}
 @export var portrait_position: LimitedAlignments = LimitedAlignments.LEFT
 @export var portrait_bg_modulate: Color = Color(0, 0, 0, 0.5137255191803)
 
+func _ready() -> void:
+	Dialogic.Text.speaker_updated.connect(_on_speaker_updated)
+
+func _on_speaker_updated(character):
+	await get_tree().process_frame
+	
+	%Panel.self_modulate = Color.WHITE
+	if character and character_styleboxes.has(character.get_character_name()):
+		%Panel.add_theme_stylebox_override("panel", character_styleboxes[character.get_character_name()])
+	elif default_stylebox:
+		%Panel.add_theme_stylebox_override("panel", default_stylebox)
 
 ## Called by dialogic whenever export overrides might change
 func _apply_export_overrides() -> void:

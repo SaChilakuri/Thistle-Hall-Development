@@ -1,0 +1,68 @@
+You exit Thistle Hall. Outside, the full moon shines upon the abandoned skyscrapers and buildings.
+Moonlight has replaced the neon city lights, reflecting off of streetlamps and unlit signs.
+Faint traces of moss peek out from cracks in between the sidewalk. The sound of critters scuttling occasionally vibrate through the night.
+In front of Thistle Hall, {FoShi.name} sits on a large, flat rock, with two wooden bowls and the bottle of mulberry wine beside him.
+A welcome sign is propped up against the rock.
+FoShi (Happy): Dear friend of mine, I invite you to wine.
+You join him on the welcome rock. He pours out a bowl of wine and offers it to you.
+You take it. He pours himself a bowl afterwards. Then, he raises the bowl high, aimed at the full moon.
+His voice takes on a booming quality, full and powerful.
+FoShi (Happy): Drink your fill in high delight, and never leave your wine-cup empty in moonlight!
+{FoShi.name} drinks, head tilted backwards as he downs the bowl. You follow suit.
+The purple liquid mellowly trickles down your throat, bringing with it a sweetness that bleeds into a tart taste.
+{FoShi.name} refills your bowl and his. He raises his cup once more.
+FoShi (Happy): A thousand miles apart, together sharing the moon’s beauty!
+He drinks. You do too. He leans towards you and speaks in a low tone.
+FoShi (Happy): That was for my friends in distant lands.
+He pours you another bowl. He raises his bowl.
+FoShi (Happy): This is for my friends in Thistle Hall.
+FoShi (Happy): Mountains cover the white sun, and oceans drain the golden rivers;
+FoShi (Happy): But you widen your view three hundred miles by going up one flight of stairs.
+He drinks. When his bowl is empty, {FoShi.name} turns to you, face slightly flushed. A wide grin is on his face.
+FoShi (Happy): My friend, we see much, but there is more unseen.
+FoShi (Happy): Let us both strive for success and growth so that our perspectives may widen.
+With that said, {FoShi.name} sets his bowl down between you two and leans back, hands behind him on the rock.
+label Questions
+- You seem well-read in poetry | [if {Timeline_Managment.foshi_poetry_knowledge} == false]
+	{FoShi.name} chuckles. His eyes take on a misty quality as he looks toward the moon.
+	FoShi (Default): My father made sure of that. He was… an enigmatic man.
+	FoShi (Default): A scholar, a leader, and a handyman all at once. His teachings were better than any institution.
+	Player (Default): Do you know if he disappeared?
+	{FoShi.name} smiles, shaking his head.
+	FoShi (Default): He passed a few years ago. Lung cancer. It was discovered too late.
+	{FoShi.name} chuckles. He fills up his bowl and yours.
+	FoShi (Happy): Even at its worst, he kept going to work and visiting the library to read poetry. He refused to lie still, refused to wait for death.
+	{FoShi.name} raises his bowl, speaking his declaration to the moon. Compared to before, his voice is unstable and stained with a hint of wetness.
+	FoShi (Sad): Year after year, will it break my heart? The moonlit grave, the stubby pines.
+	He drinks. You do too.
+	set {Timeline_Managment.foshi_poetry_knowledge} = true
+	jump Questions
+- Do  you drink often? | [if {Timeline_Managment.foshi_drink_often} == false]
+	{FoShi.name} grins.
+	FoShi (Happy): I used to. Back in the gang, I had a friend who would invite me to drink often.
+	{FoShi.name} looks down, studying the city. An owl hoots, flying between the skyscrapers.
+	FoShi (Default): When our leader began to change, he was the first to voice dissent. Consequently, he was the first to disappear.
+	{FoShi.name} fills up his bowl alongside yours.
+	FoShi (Default): However, his words encouraged others to speak out, eventually leading to the gang splitting.
+	FoShi (Default): Though, that was a while after I had left.
+	{FoShi.name} raises his bowl, looking at you with a smile.
+	FoShi (Happy): There was something he always said\: great drinkers are more famous than sober sages!
+	He drinks. You do too.
+	set {Timeline_Managment.foshi_drink_often} = true
+	jump Questions
+{FoShi.name}’s face has taken on a bright red flush. His speech comes out slightly slurred.
+FoShi (Sad): You know, I really do feel bad for Silas. For him and for all the people like him whose groups I stole from.
+{FoShi.name} sighs, leaning back using his arms. He seems enamored with the moon to the point of forgetting your existence entirely.
+FoShi (Sad): I regret my actions, I truly do, but regret does not cleanse my sleep of nightmares,
+FoShi (Sad): Those repeated visions of blood and screams, nor does it help the victims of my folly.
+Player (Default): What do you see in your nightmares?
+{FoShi.name} twists his head, eyeing you for a second. Eventually, he sighs, lowering his gaze.
+FoShi (Default): Our leader didn’t listen to his advisors. Called an attack on a group too big to mess with.
+FoShi (Default): We went in, got the lights shone on us, and then chaos broke out. I managed to escape, but… not with clean hands.
+Player (Sad): That sounds… horrible.
+{FoShi.name} smiles. It is very clearly forced. He refills the bowls for the final time, shaking out the last drop of wine into your bowl.
+FoShi (Default): It is in the past. All I can do is work toward my future. Now!
+He raises his bowl. You grab yours.
+FoShi (Default): To frogs in wells, flowers in gardens, and hermits on mountains\:
+FoShi (Happy): We are not tired, the peak and I, nor I of him, nor he of me!
+He drinks. You do too.

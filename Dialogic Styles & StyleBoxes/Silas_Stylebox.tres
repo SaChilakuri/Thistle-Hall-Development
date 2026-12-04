@@ -1,0 +1,10 @@
+[gd_resource type="StyleBoxTexture" format=3 uid="uid://dkkny8cfquk0"]
+
+[ext_resource type="Texture2D" uid="uid://cul8sr2tu110p" path="res://assets/DialougeGUI/Dialouge Boxes/silas_textbox.png" id="1_uei52"]
+
+[resource]
+texture = ExtResource("1_uei52")
+texture_margin_left = 25.0
+texture_margin_top = 25.0
+texture_margin_right = 25.0
+texture_margin_bottom = 25.0
