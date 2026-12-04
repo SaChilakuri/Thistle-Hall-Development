@@ -1,4 +1,4 @@
-[i]There is a frantic knocking on the front door just after the sun lowers over the horizon. You look outside to see {Silas.name} and {FoShi.name} standing just outside. You let them in[/i]
+[i]There is a frantic knocking on the front door just after the sun lowers over the horizon. You look outside to see {Silas.name} and {FoShi.name} standing just outside. You let them in.[/i]
 [i]{FoShi.name} walks through the doorway. His posture is upright, his steps confident, but his eyes shiftily dart around the lobby as if he is agitated.[/i]
 [i]{Silas.name} follows, out of breath.[/i]
 [i]{Minerva.name} and {Nathan.name} both come over quickly at the arrival of the two.[/i]
@@ -12,7 +12,7 @@ Minerva: "Why are you being an asshole?! From my interactions with {FoShi.name},
 nathan: “Like I said, monsters aren’t real. Nobody’s believed that since they were, like, five! Or, wait… don’t tell me…”
 [i]Nathan’s eyes widen with mock surprise. His hands fly up to cover his mouth as he lets out a gasp.[/i]
 nathan: “You think monsters are real?”
-[i]{Minerva.name} walks up to {Nathan.name} and slaps him in the cheek.[/i]
+[i]{Minerva.name} walks up to {Nathan.name} and slaps him on the cheek.[/i]
 [i]Everyone goes silent. Nobody speaks for a good ten seconds.[/i]
 - Side with {Minerva.name}
 	Player: "You can't just say stuff like that when he's clearly being serious."
