@@ -22,6 +22,8 @@ var timeline_chains = {
 		"res://timelines/day_two/day_two_minerva_rain_midday_silas_gone.dtl"],
 	'aaC' : ["res://timelines/day_one/silas_talk_end1.dtl", "res://timelines/day_two/day_two_minerva_post_group_foshi_gone.dtl", 
 		"res://timelines/day_two/day_two_minerva_rain_midday_foshi_gone.dtl"],
+	# DAY 2
+	'aBa': ["day_two_beginning_group_convo_silas_gone",""]
 }
 
 func _ready() -> void:
