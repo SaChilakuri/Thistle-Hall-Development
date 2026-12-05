@@ -1,120 +1,121 @@
 [background arg="res://assets/Unsorted/rainy_night_lobbyfirstperson.png" fade="0.0"]
-audio "res://assets/MusicAndSFX/title.wav" [volume="-1.0" bus=""]
+audio ambient "res://assets/MusicAndSFX/ambience1.wav" [bus="Ambience"]
+audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav" [bus="Ambience"]
 set {Silas.silas_outline} = true
-Silas (Angry): “Who let him in here? He needs to leave.”
+Silas (Angry): "Who let him in here? He needs to leave."
 set {Minerva.minerva_outline} = true
-Minerva (Shock): “What? Why does he need to leave? He hasn’t done anything wrong.”
+Minerva (Shock): "What? Why does he need to leave? He hasn't done anything wrong."
 set {Silas.silas_outline} = true
-Silas (Angry): “His gang raided my previous home. Because of him, I lost everything that I had built.”
+Silas (Angry): "His gang raided my previous home. Because of him, I lost everything that I had built."
 set {Silas.silas_outline} = false
 set {Minerva.minerva_outline} = true
-Minerva (Shock): “{FoShi.name}, is that true?”
+Minerva (Shock): "{FoShi.name}, is that true?"
 set {Minerva.minerva_outline} = false
-[i]He nods slowly. {Silas.name} moves his gaze to {FoShi.name} while he meets {Silas.name}’s gaze calmly.
-There is a hint of guilt in {FoShi.name}’s eyes. He opens his mouth, but not a sound comes out.
- {Silas.name} scoffs and turns his attention to you.[/i]
+[i]He nods slowly. {Silas.name} moves his gaze to {FoShi.name} while he meets {Silas.name}'s gaze calmly.
+There is a hint of guilt in {FoShi.name}'s eyes. He opens his mouth, but not a sound comes out.
+{Silas.name} scoffs and turns his attention to you.[/i]
 set {Silas.silas_outline} = true
-Silas (Angry): “I want him gone.”
+Silas (Angry): "I want him gone."
 set {Silas.silas_outline} = false
 set {Minerva.minerva_outline} = true
-Minerva (Angry): “You can’t just make him leave because of what he was a part of in the past, he clearly cha—”
+Minerva (Angry): "You can't just make him leave because of what he was a part of in the past, he clearly cha—"
 set {Minerva.minerva_outline} = false
 [i]{Silas.name} is mad. At {Minerva.name}'s defense of {FoShi.name}, he snaps back, not holding his anger back anymore.[/i]
 set {Silas.silas_outline} = true
-Silas (Angry): Do you know what it’s like to have everything you’ve made for yourself stripped away in a single night?!
+Silas (Angry): "Do you know what it's like to have everything you've made for yourself stripped away in a single night?!"
 set {Minerva.minerva_outline} = true
-Minerva (Angry): He’s not part of the gang anymore! He’s trying to do better! Can’t you see that?
+Minerva (Angry): "He's not part of the gang anymore! He's trying to do better! Can't you see that?"
 set {Silas.silas_outline} = true
-Silas (Angry): I don’t care! What he did to me can’t be made up for!
+Silas (Angry): "I don't care! What he did to me can't be made up for!"
 set {Silas.silas_outline} = false
 [i]{FoShi.name} cuts in, trying to diffuse the tension in the room.
 set {FoShi.foshi_outline} = true
 FoShi (Sad): My friend—
 set {Silas.silas_outline} = true
-Silas (Angry): [i]Don’t[i] call me that. I am not your friend.
+Silas (Angry): "[i]Don't[i] call me that. I am not your friend."
 set {FoShi.foshi_outline} = true
-FoShi (Sad): Mr. {Silas.name}. I apologize for the past, but no matter how much it haunts my sleep, I am powerless in changing it.
-FoShi (Sad): However, I wish to remedy it with the future. Will you join me? We can find peace as brothers.
+FoShi (Sad): Mr. {Silas.name}. "I apologize for the past, but no matter how much it haunts my sleep, I am powerless in changing it."
+FoShi (Sad): "However, I wish to remedy it with the future. Will you join me? We can find peace as brothers."
 set {Silas.silas_outline} = true
-Silas (Angry): Fuck you. Either you leave, or I’m leaving. I’d rather take my chances in the mist than have to live here with you.
+Silas (Angry): "Fuck you. Either you leave, or I'm leaving. I'd rather take my chances in the mist than have to live here with you."
 set {FoShi.foshi_outline} = true
-FoShi (Sad): I understand. Then, I shall take my leave.
-FoShi (Sad): But Mr. {Silas.name}, I must warn you. The anger in your heart will grow into a demon that drains you of your best years. Find peace before it blossoms.
+FoShi (Sad): "I understand. Then, I shall take my leave."
+FoShi (Sad): "But Mr. {Silas.name}, I must warn you. The anger in your heart will grow into a demon that drains you of your best years. Find peace before it blossoms."
 set {Minerva.minerva_outline} = true
-Minerva (Angry): Wait! You can't just leave like this! {player_name}, tell him! Can't you do something?
+Minerva (Angry): "Wait! You can't just leave like this! {player_name}, tell him! Can't you do something?"
 set {Minerva.minerva_outline} = false
-[i]{Silas.name} scoffs and looks away from everyone. {FoShi.name} stops walking away and turns to face {Minerva.name} and you.
+"[i]{Silas.name} scoffs and looks away from everyone. {FoShi.name} stops walking away and turns to face {Minerva.name} and you."
 - He stays.
-	[signal arg="aaB"]
-	set {player_outline} = true
-	Player (Default): "He stays. You can't just kick him out because of his past mistakes."
-	set {Silas.silas_outline} = true
-	Silas (Angry): “Oh fuck you! You don’t even know this guy and you’re siding with him?!”
-	set {Minerva.minerva_outline} = true
-	Minerva (Sad): “They don’t know you either.”
-	set {FoShi.foshi_outline} = true
-	FoShi (Frustrated): “My friends, let us not allow our emotions to deprive us of our judgement. Why don’t we—”
-	set {Silas.silas_outline} = true
-	Silas (Angry): “Stop talking! God!”
-	set {Silas.silas_outline} = false
-	[i]{Silas.name} storms off to his room before coming back out with his backpack. He leaves the building without saying anything more.[/i]
-	[i]Nobody talks for a while. {Minerva.name} slumps down in her chair. After a little bit, {FoShi.name} rises.[/i]
-	set {FoShi.foshi_outline} = true
-	FoShi (Default): “I will go search for him. I believe I can convince him to return.”
-	set {Minerva.minerva_outline} = true
-	Minerva (Angry): “Not tonight. You of all people should know that nights aren’t safe. But I’ll help. {Silas.name} is a good person from what little I saw of him, he just got angry and made a stupid decision.”
-	set {Minerva.minerva_outline} = false
-	[i]The table falls silent for a little bit.[/i]
-	set {Minerva.minerva_outline} = true
-	Minerva (Angry): “Ugh! Why did this have to happen?! Everything was fine!”
-	set {Minerva.minerva_outline} = false
-	[i]{Minerva.name} stands up and goes to her room, slamming the door. {FoShi.name} sighs.[/i]
-	set {FoShi.foshi_outline} = true
-	FoShi (Sad): “This is my fault. I apologize.”
-	set {FoShi.foshi_outline} = false
-	- "You have nothing to apologize for. We know you’re trying to change."
-		set {player_outline} = true
-		Player (Sad): “You have nothing to apologize for. We know you’re trying to change.”
-		set {player_outline} = false
-	- “Don’t worry about it. We’ll find him.”
-		set {player_outline} = true
-		Player (Default): “Don’t worry about it. We’ll find him.”
-		set {player_outline} = false
-	- “He was being stupid. It’s not your fault.”
-		set {player_outline} = true
-		Player (Angry): “He was being stupid. It’s not your fault.”
-		set {player_outline} = false
-	- Stay silent.
-	set {FoShi.foshi_outline} = true
-	FoShi (Sad): “Thank you. Then, I will head to my room. Good night.”
-	set {FoShi.foshi_outline} = false
-	[i]{FoShi.name} departs, leaving you alone in the silent lobby. You decide that you should probably go to bed too. You're tired.[/i]
+ [signal arg="aaB"]
+ set {player_outline} = true
+ Player (Default): "He stays. You can't just kick him out because of his past mistakes."
+ set {Silas.silas_outline} = true
+ Silas (Angry): "Oh fuck you! You don't even know this guy and you're siding with him?!"
+ set {Minerva.minerva_outline} = true
+ Minerva (Sad): "They don't know you either."
+ set {FoShi.foshi_outline} = true
+ FoShi (Frustrated): "My friends, let us not allow our emotions to deprive us of our judgement. Why don't we—"
+ set {Silas.silas_outline} = true
+ Silas (Angry): "Stop talking! God!"
+ set {Silas.silas_outline} = false
+ [i]{Silas.name} storms off to his room before coming back out with his backpack. He leaves the building without saying anything more.[/i]
+ [i]Nobody talks for a while. {Minerva.name} slumps down in her chair. After a little bit, {FoShi.name} rises.[/i]
+ set {FoShi.foshi_outline} = true
+ FoShi (Default): "I will go search for him. I believe I can convince him to return."
+ set {Minerva.minerva_outline} = true
+ Minerva (Angry): "Not tonight. You of all people should know that nights aren't safe. But I'll help. {Silas.name} is a good person from what little I saw of him, he just got angry and made a stupid decision."
+ set {Minerva.minerva_outline} = false
+ [i]The table falls silent for a little bit.[/i]
+ set {Minerva.minerva_outline} = true
+ Minerva (Angry): "Ugh! Why did this have to happen?! Everything was fine!"
+ set {Minerva.minerva_outline} = false
+ [i]{Minerva.name} stands up and goes to her room, slamming the door. {FoShi.name} sighs.[/i]
+ set {FoShi.foshi_outline} = true
+ FoShi (Sad): "This is my fault. I apologize."
+ set {FoShi.foshi_outline} = false
+ - "You have nothing to apologize for. We know you're trying to change."
+  set {player_outline} = true
+  Player (Sad): "You have nothing to apologize for. We know you're trying to change."
+  set {player_outline} = false
+ - "Don't worry about it. We'll find him."
+  set {player_outline} = true
+  Player (Default): "Don't worry about it. We'll find him."
+  set {player_outline} = false
+ - "He was being stupid. It's not your fault."
+  set {player_outline} = true
+  Player (Angry): "He was being stupid. It's not your fault."
+  set {player_outline} = false
+ - Stay silent.
+ set {FoShi.foshi_outline} = true
+ FoShi (Sad): "Thank you. Then, I will head to my room. Good night."
+ set {FoShi.foshi_outline} = false
+ [i]{FoShi.name} departs, leaving you alone in the silent lobby. You decide that you should probably go to bed too. You're tired.[/i]
 - He is right. He can't stay here.
-	[signal arg="aaC"]
-	set {player_outline} = true
-	Player (Angry): "I can't let someone who has destroyed the home of others stay here. You need to leave."
-	set {FoShi.foshi_outline} = true
-	FoShi (Sad): “Very well. The myriad roads of life converge more than once. I believe we will meet again, friends.”
-	set {FoShi.foshi_outline} = false
-	[i]{FoShi.name} meets everyone’s eyes once more then departs. A frozen silence settles over the dining room for a brief moment. Minerva turns to you.[/i]
-	set {Minerva.minerva_outline} = true
-	Minerva (Angry): “Did you have to do that? He said he regrets his past and is trying to make up for his mistake!”
-	set {Silas.silas_outline} = true
-	Silas (Angry): “You believe that? I know what people like him are like. They can never change, no matter how hard they try. He was probably here as a spy for his gang or something.”
-	set {Minerva.minerva_outline} = true
-	Minerva (Angry): “Yes, I believe him! He was telling us about this group up north who he taught how to forage for food to eat before you came in. He also taught them how to identify poisonous plants and mushrooms. Is that really what someone who’s not trying to change would do?”
-	set {Minerva.minerva_outline} = false
-	[i]Silas doubles down, even though he seems fidgety.[/i]
-	set {Silas.silas_outline} = true
-	Silas (Angry): "He was clearly lying! People like him lie to gain your trust before they stab you in the back!"
-	set {Minerva.minerva_outline} = true
-	Minerva (Angry): "You have no proof of anything! You don't even know him! All you know is that he used to be part of the gang that destroyed your home! And he wanted to make up for that!"
-	set {Silas.silas_outline} = true
-	Silas (Angry): "Whatever! Fuck!"
-	set {Silas.silas_outline} = false
-	[i]{Silas.name} storms out of the lobby and slams the door to his room. You're alone with {Minerva.name} now.[/i]
-	[i]{Minerva.name} deflates, sliding down her chair slightly. She sighs. All of sudden, she jerks up and slams the table.[/i]
-	set {Minerva.minerva_outline} = true
-	Minerva (Angry): “And you! Why did you make {FoShi.name} leave? We could’ve figured something out!”
-	set {Minerva.minerva_outline} = false
-	[i]{Minerva.name} goes into her room and shuts the door, leaving you alone. You decide to turn in for the night.,[/i]
+ [signal arg="aaC"]
+ set {player_outline} = true
+ Player (Angry): "I can't let someone who has destroyed the home of others stay here. You need to leave."
+ set {FoShi.foshi_outline} = true
+ FoShi (Sad): "Very well. The myriad roads of life converge more than once. I believe we will meet again, friends."
+ set {FoShi.foshi_outline} = false
+ [i]{FoShi.name} meets everyone's eyes once more then departs. A frozen silence settles over the dining room for a brief moment. Minerva turns to you.[/i]
+ set {Minerva.minerva_outline} = true
+ Minerva (Angry): "Did you have to do that? He said he regrets his past and is trying to make up for his mistake!"
+ set {Silas.silas_outline} = true
+ Silas (Angry): "You believe that? I know what people like him are like. They can never change, no matter how hard they try. He was probably here as a spy for his gang or something."
+ set {Minerva.minerva_outline} = true
+ Minerva (Angry): "Yes, I believe him! He was telling us about this group up north who he taught how to forage for food to eat before you came in. He also taught them how to identify poisonous plants and mushrooms. Is that really what someone who's not trying to change would do?"
+ set {Minerva.minerva_outline} = false
+ [i]Silas doubles down, even though he seems fidgety.[/i]
+ set {Silas.silas_outline} = true
+ Silas (Angry): "He was clearly lying! People like him lie to gain your trust before they stab you in the back!"
+ set {Minerva.minerva_outline} = true
+ Minerva (Angry): "You have no proof of anything! You don't even know him! All you know is that he used to be part of the gang that destroyed your home! And he wanted to make up for that!"
+ set {Silas.silas_outline} = true
+ Silas (Angry): "Whatever! Fuck!"
+ set {Silas.silas_outline} = false
+ [i]{Silas.name} storms out of the lobby and slams the door to his room. You're alone with {Minerva.name} now.[/i]
+ [i]{Minerva.name} deflates, sliding down her chair slightly. She sighs. All of sudden, she jerks up and slams the table.[/i]
+ set {Minerva.minerva_outline} = true
+ Minerva (Angry): "And you! Why did you make {FoShi.name} leave? We could've figured something out!"
+ set {Minerva.minerva_outline} = false
+ [i]{Minerva.name} goes into her room and shuts the door, leaving you alone. You decide to turn in for the night.,[/i]
