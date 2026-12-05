@@ -37,7 +37,7 @@ var memory_log : Dictionary[int, Memory]= {
 var journal_after_timeline = false
 var puzzle_after_timeline = false
 var current_timeline = 'aaa'
-var timeline_count = 2
+var timeline_count = 5
 var tutorial_puzzle = true
 
 var important_choices = {
@@ -128,5 +128,7 @@ func test_journal():
 	# None
 	print("Test journal is running, is this intended?")
 	learn_memory(1000)
-	learn_memory(2000)
+	learn_memory(1001)
 	learn_memory(3000)
+	learn_memory(3001)
+	learn_memory(1002)

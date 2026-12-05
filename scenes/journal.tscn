@@ -4,6 +4,8 @@
 [ext_resource type="Texture2D" uid="uid://cqwjoxnhy3n2k" path="res://assets/Unsorted/open_journal1.png" id="2_pelrk"]
 [ext_resource type="Texture2D" uid="uid://d46ltmfhjedh" path="res://assets/Unsorted/update_bar.png" id="3_ll4rq"]
 [ext_resource type="FontFile" uid="uid://dc17sxwwesuaq" path="res://assets/font/monogram.ttf" id="4_ih0ao"]
+[ext_resource type="Texture2D" uid="uid://c4leytjd5ssly" path="res://assets/Unsorted/th_bg.png" id="5_ih0ao"]
+[ext_resource type="AudioStream" uid="uid://cojih6aemp2ri" path="res://assets/MusicAndSFX/menu down.wav" id="6_l4kfj"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ll4rq"]
 texture = ExtResource("3_ll4rq")
@@ -74,5 +76,14 @@ text = "this is where the label is"
 
 [node name="Timer" type="Timer" parent="CanvasLayer/LearntLabel" unique_id=1647831131]
 wait_time = 3.0
+
+[node name="ThBg" type="Sprite2D" parent="." unique_id=349143189]
+z_index = -7
+position = Vector2(597.5, 336)
+scale = Vector2(3.9527779, 5.322222)
+texture = ExtResource("5_ih0ao")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=710960125]
+stream = ExtResource("6_l4kfj")
 
 [connection signal="timeout" from="CanvasLayer/LearntLabel/Timer" to="." method="_on_label_timer_timeout"]

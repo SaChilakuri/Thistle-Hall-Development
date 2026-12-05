@@ -5,8 +5,7 @@ var journal_button_path: Resource = preload("res://scenes/journal_button.tscn")
 @onready var learnt_label: Label = $CanvasLayer/LearntLabel
 @onready var learnt_label_timer: Timer = $CanvasLayer/LearntLabel/Timer
 @onready var num_learnable_label: Label = $CanvasLayer/NumLearnableLabel
-
-signal all_memories_learnt
+@onready var audio: AudioStreamPlayer2D = $AudioStreamPlayer2D
 var num_learnable = 0
 
 # Called when the node enters the scene tree for the first time.
@@ -58,7 +57,9 @@ func display_learnt_info(memory_code: int):
 	var learnt_mem_instance = GameManager.memory_log[memory_code]
 	GameManager.update_dialogic(memory_code)
 	learnt_label.visible = true
-	learnt_label.text = "You have learnt " + learnt_mem_instance.get_description().to_lower() + ": " + learnt_mem_instance.get_value()
+	#learnt_label.text = "You have learnt " + learnt_mem_instance.get_description().to_lower() + ": " + learnt_mem_instance.get_value()
+	learnt_label.text = "No Spoilers! ;)"
+	audio.play()
 	slide_label_up()
 	learnt_label_timer.start()
 

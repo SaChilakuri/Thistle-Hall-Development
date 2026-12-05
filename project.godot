@@ -153,12 +153,12 @@ text/text_reveal_skip_delay=0.1
 text/advance_delay=0.1
 text/autoadvance_per_character_delay=0.1
 text/autoadvance_ignored_characters_enabled=true
-animations/join_default_length=0.5
-animations/join_default_wait=true
+animations/join_default_length=0.6
+animations/join_default_wait=false
 animations/leave_default_length=0.5
-animations/leave_default_wait=true
+animations/leave_default_wait=false
 animations/cross_fade_default_length=0.5
-choices/autofocus_first=true
+choices/autofocus_first=false
 choices/delay=0.2
 choices/reveal_delay=0
 choices/reveal_by_input=false
@@ -172,7 +172,7 @@ audio/channel_defaults={
 "loop": false,
 "volume": 0.0
 },
-"music": {
+"BackgroundSFX": {
 "audio_bus": "",
 "fade_length": 0.0,
 "loop": true,
@@ -185,6 +185,7 @@ animations/cross_fade_default="Fade Cross"
 
 [display]
 
+window/size/mode=2
 window/size/borderless=true
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"

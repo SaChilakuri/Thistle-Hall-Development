@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b1g2ftch81btd"
-path="res://.godot/imported/puzzle_wall_outline.png-3f6fe54228331ac3573ac0fda287f7fe.ctex"
+path="res://.godot/imported/puzzle_wall_outline.png-35a731527f7f855d11330b133163d2ca.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Puzzle/puzzle_wall_outline.png"
-dest_files=["res://.godot/imported/puzzle_wall_outline.png-3f6fe54228331ac3573ac0fda287f7fe.ctex"]
+source_file="res://assets/puzzle/puzzle_wall_outline.png"
+dest_files=["res://.godot/imported/puzzle_wall_outline.png-35a731527f7f855d11330b133163d2ca.ctex"]
 
 [params]
 
