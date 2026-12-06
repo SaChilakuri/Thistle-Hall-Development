@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://cqbpidexe36eb" path="res://assets/Unsorted/clear_night_lobbyfirstperson.png" id="1_fb70i"]
 [ext_resource type="Script" uid="uid://dcnsw2h6ajec8" path="res://scripts/MainMenu.gd" id="1_wacnh"]
 [ext_resource type="FontFile" uid="uid://cwqe1phvaq8s1" path="res://assets/font/Pixelta.ttf" id="2_kmax6"]
+[ext_resource type="PackedScene" uid="uid://dnskuwq2vuqea" path="res://FadeInOutMenu.tscn" id="2_qdvto"]
 [ext_resource type="Script" uid="uid://bevgmwe4bw3cr" path="res://addons/dialogic/Modules/Background/DefaultBackgroundScene/OutlineControl.gd" id="3_bdxd2"]
 [ext_resource type="Shader" uid="uid://bng7461dfmscg" path="res://shaders/PlayerOutlineShader.gdshader" id="4_5v8q3"]
 [ext_resource type="Texture2D" uid="uid://ckguvj6kyakk7" path="res://assets/Characters/Player/player_fullbody.png" id="5_72q55"]
@@ -49,6 +50,13 @@ shader_parameter/on_off = 0.0
 
 [node name="Node2D" type="Node2D" unique_id=836184535]
 script = ExtResource("1_wacnh")
+
+[node name="ColorRect" parent="." unique_id=2135664898 instance=ExtResource("2_qdvto")]
+visible = false
+z_index = 1
+
+[node name="fade_timer" type="Timer" parent="ColorRect" unique_id=534202292]
+wait_time = 1.0999999999999999
 
 [node name="ClearNightLobbyfirstperson" type="Sprite2D" parent="." unique_id=244934249]
 position = Vector2(576.2222, 325.5)
@@ -141,6 +149,7 @@ theme = ExtResource("14_5v8q3")
 theme_override_font_sizes/font_size = 48
 text = "Quit"
 
+[connection signal="timeout" from="ColorRect/fade_timer" to="." method="_on_fade_timer_timeout"]
 [connection signal="pressed" from="ButtonManager/Start" to="." method="_on_start_pressed"]
 [connection signal="pressed" from="ButtonManager/Credits" to="." method="_on_credits_pressed"]
 [connection signal="pressed" from="ButtonManager/Quit" to="." method="_on_quit_pressed"]

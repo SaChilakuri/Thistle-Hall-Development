@@ -5,9 +5,17 @@
 [ext_resource type="FontFile" uid="uid://cwqe1phvaq8s1" path="res://assets/font/Pixelta.ttf" id="2_gw1d4"]
 [ext_resource type="FontFile" uid="uid://dc17sxwwesuaq" path="res://assets/font/monogram.ttf" id="3_y8nor"]
 [ext_resource type="Theme" uid="uid://dq2h44y5m5fxq" path="res://assets/DialougeGUI/Dialouge Options and Input/DialougeOptionButtonTheme.tres" id="5_tlwrt"]
+[ext_resource type="PackedScene" uid="uid://dnskuwq2vuqea" path="res://FadeInOutMenu.tscn" id="6_tlwrt"]
 
 [node name="Node2D" type="Node2D" unique_id=1487593432]
 script = ExtResource("1_al82v")
+
+[node name="ColorRect" parent="." unique_id=2135664898 instance=ExtResource("6_tlwrt")]
+visible = false
+z_index = 2
+
+[node name="fade_timer" type="Timer" parent="ColorRect" unique_id=1134998222]
+wait_time = 1.0999999999999999
 
 [node name="ClearNightLobbyfirstperson" type="Sprite2D" parent="." unique_id=1728887632]
 position = Vector2(576.2222, 325.5)
@@ -102,4 +110,5 @@ theme = ExtResource("5_tlwrt")
 theme_override_font_sizes/font_size = 48
 text = "Back"
 
+[connection signal="timeout" from="ColorRect/fade_timer" to="." method="_on_fade_timer_timeout"]
 [connection signal="pressed" from="Back" to="." method="_on_back_pressed"]

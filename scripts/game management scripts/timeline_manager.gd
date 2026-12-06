@@ -27,8 +27,10 @@ var timeline_chains = {
 }
 
 func _ready() -> void:
+	$ColorRect.show()
+	$ColorRect/AnimationPlayer.play("fade_out")
+	$ColorRect/transition_timer.start()
 	Dialogic.timeline_ended.connect(_on_timeline_ended)
-	Dialogic.start(timeline_chains[GameManager.current_timeline][GameManager.timeline_count])
 
 func _on_timeline_ended():
 	if GameManager.journal_after_timeline == true:
@@ -73,3 +75,7 @@ func _on_puzzle_finished():
 func _on_puzzle_failed():
 	print('failed puzzle :(')
 	_on_timeline_ended()
+
+
+func _on_transition_timer_timeout() -> void:
+	Dialogic.start(timeline_chains[GameManager.current_timeline][GameManager.timeline_count])
