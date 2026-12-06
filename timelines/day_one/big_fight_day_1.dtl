@@ -1,17 +1,12 @@
 [background arg="res://assets/Unsorted/rainy_night_lobbyfirstperson.png" fade="0.0"]
-<<<<<<< Updated upstream
 audio ambient "res://assets/MusicAndSFX/ambience1.wav" [bus="Ambience"]
 audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav" [bus="Ambience"]
-=======
-audio "res://assets/MusicAndSFX/ambience1.wav"
 [i]It's evening now. You, {Minerva.name}, and {Silas.name} are sitting at one of the tables in the lobby, eating dininer.[/i]
 [i]{FoShi.name} comes out from wherever he was and walks into the main lobby.[/i]
 [i]{Silas.name} stops when he sees {FoShi.name}. He stays silent for a bit, just observing.[/i]
 [i]{FoShi.name} walks over to the table and sits down.[/i]
 set {FoShi.foshi_outline} = true
 FoShi: "Greetings friends. I have returned from my meditation, I thank you for cooking dinner."
-set {FoShi.foshi_outline} = false
->>>>>>> Stashed changes
 set {Silas.silas_outline} = true
 Silas (Angry): "Who let him in here? He needs to leave."
 set {Minerva.minerva_outline} = true

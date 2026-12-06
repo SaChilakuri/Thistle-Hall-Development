@@ -27,10 +27,13 @@ func _no_outline() -> void:
 
 func _on_variable_changed(items: Dictionary):
 	for char_name in name_list:
-		if char_name in items['variable']:
+		if char_name in items['variable'] and 'outline' in items['variable']:
 			_show_outline(char_name)
 		else:
 			_hide_outline(char_name)
+		
+		if char_name in items['variable'] and 'show' in items['variable']:
+			_show_or_hide(char_name)
 
 func _show_outline(char_name):
 	if char_name == 'minerva':
@@ -55,3 +58,15 @@ func _hide_outline(char_name):
 		nathan.material.set_shader_parameter("on_off", 0.0)
 	elif char_name == 'foshi':
 		foshi.material.set_shader_parameter("on_off", 0.0)
+
+func _show_or_hide(char_name):
+	if char_name == 'minerva':
+		minerva.visible = Dialogic.VAR.Minerva.show_minerva
+	elif char_name == 'player':
+		player.visible = Dialogic.VAR.show_player
+	elif char_name == 'silas':
+		silas.visible = Dialogic.VAR.Silas.show_silas
+	elif char_name == 'nathan':
+		nathan.visible = Dialogic.VAR.Nathan.show_nathan
+	elif char_name == 'foshi':
+		foshi.visible = Dialogic.VAR.FoShi.show_foshi
