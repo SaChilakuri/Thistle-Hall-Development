@@ -5,5 +5,5 @@ audio "res://assets/MusicAndSFX/rain loop indoor.wav"
 [i]It seems... because of the journal, you can remember your name!
 [i]What was it again...?
 [text_input var="player_name"]
-[i]{player_name}... of course!
+[i]Ash... of course!
 [i]You know for certain... you must hold onto this journal... at all costs.
