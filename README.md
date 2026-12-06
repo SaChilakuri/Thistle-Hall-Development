@@ -9,8 +9,9 @@ Premise here:
 	Mainly Visual Novel with a fun memory management mechanic
 
 Credits:
-	Programmers:
-	Artists:
-	Writers:
+	Programmers: Alex Smith, Saroj Chilakuri
+	Artists: Hosa Omoo (Character Design Lead, Character Artwork) - Alex Smith (VFX, UI)
+	Writers: Khanh Nguyen - Evan May
+	Music: Charles Loeber (Music, SFX) : soundcloud.com/snowdaycs
 
 Thank you so much for playing/working on this project!

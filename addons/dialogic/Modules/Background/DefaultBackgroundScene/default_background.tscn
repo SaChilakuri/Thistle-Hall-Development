@@ -79,6 +79,7 @@ mouse_filter = 0
 
 [node name="Vig" type="ColorRect" parent="." unique_id=1825677363]
 visible = false
+z_index = 1
 material = SubResource("ShaderMaterial_xadyu")
 layout_mode = 1
 anchors_preset = 15

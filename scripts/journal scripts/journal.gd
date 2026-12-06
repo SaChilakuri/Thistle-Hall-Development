@@ -7,19 +7,26 @@ var journal_button_path: Resource = preload("res://scenes/journal_button.tscn")
 @onready var num_learnable_label: Label = $CanvasLayer/NumLearnableLabel
 @onready var audio: AudioStreamPlayer2D = $AudioStreamPlayer2D
 var num_learnable = 0
+signal all_memories_learnt
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	GameManager.test_journal()
-	for key in GameManager.learnt_mem_codes_today:
-		create_journal_button(key)
+	if GameManager.learnt_mem_codes_today.size() <= 5:
+		for key in GameManager.learnt_mem_codes_today:
+			create_journal_button(key)
+	else:
+		for i in range(5):
+			create_journal_button(GameManager.learnt_mem_codes_today[i])
+		for i in range(5, GameManager.learnt_mem_codes_today.size()):
+			create_journal_button(GameManager.learnt_mem_codes_today[i], "right")
 	# THIS IS THE MEMORIES LEARNT, NEED TO DESIGN & FIX SOMETIME
 	num_learnable = int(GameManager.learnt_mem_codes_today.size() / 2 + 1) 
 	if GameManager.learnt_mem_codes_today == []:
 		num_learnable = 0
 	_update_memories_to_learn_label()
 
-func create_journal_button(memory_code: int):
+func create_journal_button(memory_code: int, side: String = "left"):
 	# Purpose:
 	# Creates a journal button for the memory code passed in
 	# Params:
@@ -30,7 +37,10 @@ func create_journal_button(memory_code: int):
 	print(journal_button.theme)
 	journal_button.memory_code = memory_code
 	journal_button.pressed.connect(on_journal_button_pressed)
-	RightPage.add_child(journal_button)
+	if side == "left":
+		LeftPage.add_child(journal_button)
+	else:
+		RightPage.add_child(journal_button)
 
 func on_journal_button_pressed(memory_code: int):
 	# Purpose:

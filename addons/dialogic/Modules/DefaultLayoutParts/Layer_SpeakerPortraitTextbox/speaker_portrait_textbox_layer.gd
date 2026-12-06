@@ -61,6 +61,8 @@ func _ready() -> void:
 	Dialogic.Text.speaker_updated.connect(_on_speaker_updated)
 
 func _on_speaker_updated(character):
+	if not is_inside_tree():
+		return
 	await get_tree().process_frame
 	
 	%Panel.self_modulate = Color.WHITE
