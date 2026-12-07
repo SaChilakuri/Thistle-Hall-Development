@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://qpf6q61tu007"]
 
-[ext_resource type="Texture2D" uid="uid://cad2c3v70dauk" path="res://assets/Characters/Nathan/nathan_portraits/nathan_happy.png" id="1_m2klp"]
+[ext_resource type="Texture2D" uid="uid://dkybjwmfpomkl" path="res://assets/Puzzle/puzzleParticle.png" id="1_syh7n"]
 
 [sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_tuu34"]
 particle_flag_disable_z = true
@@ -14,7 +14,7 @@ scale_min = 0.099999994
 scale_max = 0.5
 
 [node name="GPUParticles2D" type="GPUParticles2D" unique_id=113473142]
-texture = ExtResource("1_m2klp")
+texture = ExtResource("1_syh7n")
 speed_scale = 0.85
 explosiveness = 1.0
 process_material = SubResource("ParticleProcessMaterial_tuu34")
