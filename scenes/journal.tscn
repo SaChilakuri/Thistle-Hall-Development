@@ -5,16 +5,10 @@
 [ext_resource type="Texture2D" uid="uid://d46ltmfhjedh" path="res://assets/Unsorted/update_bar.png" id="3_ll4rq"]
 [ext_resource type="FontFile" uid="uid://dc17sxwwesuaq" path="res://assets/font/monogram.ttf" id="4_ih0ao"]
 [ext_resource type="Texture2D" uid="uid://c4leytjd5ssly" path="res://assets/Unsorted/th_bg.png" id="5_ih0ao"]
-[ext_resource type="AudioStream" uid="uid://cojih6aemp2ri" path="res://assets/MusicAndSFX/menu down.wav" id="6_l4kfj"]
+[ext_resource type="AudioStream" uid="uid://d0eo2vypr6ovu" path="res://assets/MusicAndSFX/memory get.wav" id="6_l4kfj"]
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ll4rq"]
-texture = ExtResource("3_ll4rq")
-texture_margin_left = 60.0
-texture_margin_top = 15.0
-expand_margin_right = 75.0
-axis_stretch_horizontal = 1
-axis_stretch_vertical = 1
-region_rect = Rect2(0, 65, 790, 95)
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l4kfj"]
+bg_color = Color(0.32941177, 0.30588236, 0.40784314, 1)
 
 [node name="Journal" type="Node2D" unique_id=1138658115]
 z_index = 3
@@ -65,21 +59,24 @@ theme_override_font_sizes/font_size = 48
 text = "Memories left to learn: 0"
 
 [node name="LearntLabel" type="Label" parent="CanvasLayer" unique_id=28038332]
-offset_left = 95.0
-offset_top = 653.0
-offset_right = 1119.0
-offset_bottom = 741.0
+visible = false
+offset_top = 109.0
+offset_right = 1152.0
+offset_bottom = 197.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("4_ih0ao")
 theme_override_font_sizes/font_size = 48
-theme_override_styles/normal = SubResource("StyleBoxTexture_ll4rq")
+theme_override_styles/normal = SubResource("StyleBoxFlat_l4kfj")
 text = "this is where the label is"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="Timer" type="Timer" parent="CanvasLayer/LearntLabel" unique_id=1647831131]
-wait_time = 3.0
+wait_time = 5.0
 
 [node name="ThBg" type="Sprite2D" parent="." unique_id=349143189]
 z_index = -7
-position = Vector2(597.5, 336)
+position = Vector2(623, 265)
 scale = Vector2(3.9527779, 5.322222)
 texture = ExtResource("5_ih0ao")
 

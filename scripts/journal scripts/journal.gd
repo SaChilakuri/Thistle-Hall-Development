@@ -67,8 +67,7 @@ func display_learnt_info(memory_code: int):
 	var learnt_mem_instance = GameManager.memory_log[memory_code]
 	GameManager.update_dialogic(memory_code)
 	learnt_label.visible = true
-	#learnt_label.text = "You have learnt " + learnt_mem_instance.get_description().to_lower() + ": " + learnt_mem_instance.get_value()
-	learnt_label.text = "No Spoilers! ;)"
+	learnt_label.text = "You have learnt " + learnt_mem_instance.get_description().to_lower() + ": " + learnt_mem_instance.get_value()
 	audio.play()
 	slide_label_up()
 	learnt_label_timer.start()
