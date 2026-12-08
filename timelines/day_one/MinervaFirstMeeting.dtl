@@ -2,13 +2,14 @@
 audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav" [loop="true"]
 audio ambient "res://assets/MusicAndSFX/ambience1.wav" [volume="-5.0" loop="true"]
 set {show_player} = true
-[i]You look through the peephole of the front door to see a girl and a man standing in the pouring rain.[/i]
 audio "res://assets/MusicAndSFX/door knock.wav" [volume="6.0"]
+[i]You hear a knocking at the door, curious, you head over to the door...
+[i]Looking through the peephole of the front door, you see a girl and a man standing in the pouring rain...[/i]
 set {Minerva.minerva_outline} = true
 Minerva (Angry): "Hey, let us in! I know there's someone here, I can see that lamp in the window!"
 set {Minerva.minerva_outline} = false
-[i]You look over to the left and sure enough, a bright lamp sits on the windowsill. You don't remember putting it there, however... [/i]
-[i]The girl continues pounding on the door.[/i]
+[i]You look over to the left and sure enough, a bright lamp sits on the windowsill. You don't remember putting it there...
+[i]The girl continues pounding on the door...
 - They can stay as long as they need to.
 	audio "res://assets/MusicAndSFX/door open.wav"
 	[i]You open the door.[/i]
@@ -16,6 +17,7 @@ set {Minerva.minerva_outline} = false
 	set {FoShi.show_foshi} = true
 	set {Minerva.minerva_outline} = true
 	Minerva (Happy): "Oh thank God, somebody else. Do you know how long we've been alone out there? Regardless, thank you for letting us in."
+	audio "res://assets/MusicAndSFX/door close.wav"
 	set {player_outline} = true
 	Player (Happy): "Of course! It's the least I can do, given that it's pouring. Stay as long as you need to. I think I could use the company..."
 	set {Timeline_Managment.MinervaInt1_1Leave} = 0.0
@@ -26,16 +28,18 @@ set {Minerva.minerva_outline} = false
 	set {FoShi.show_foshi} = true
 	set {Minerva.minerva_outline} = true
 	Minerva (Happy): "Oh thank God, somebody else. Do you know how long we've been alone out there? Regardless, thank you for letting us in."
+	audio "res://assets/MusicAndSFX/door close.wav"
 	set {player_outline} = true
 	Player (Default): "Yeah, you can stay here until the rain lets up, whenever that is..."
 	set {Timeline_Managment.MinervaInt1_1Leave} = 1.0
 - She knows you're in here, it would be stupid to pretend otherwise.
 	audio "res://assets/MusicAndSFX/door open.wav"
-	[i]You open the door.[/i]
+	[i]You open the door.
 	set {Minerva.show_minerva} = true
 	set {FoShi.show_foshi} = true
 	set {Minerva.minerva_outline} = true
 	Minerva (Happy): "Oh thank God, somebody else. Do you know how long we've been alone out there? Regardless, thank you for letting us in."
+	audio "res://assets/MusicAndSFX/door close.wav"
 	set {player_outline} = true
 	Player (Angry): "Yeah. Just leave when the rain stops."
 	set {Timeline_Managment.MinervaInt1_1Leave} = 2.0
@@ -48,7 +52,7 @@ Player (Scared): "T-talk about what?"
 set {FoShi.foshi_outline} = true
 FoShi (Default): "I simply wish for you to know me better. A host should know their guests, don't you agree?"
 set {FoShi.foshi_outline} = false
-[i]You sit down at the table across from him.[/i]
+[i]You sit down at the table across from him.
 label inital_convo
 - "Who are you?" | [if {Timeline_Managment.foshi_who1_1} == 0.0] [else="hide"]
 	set {player_outline} = true
@@ -56,20 +60,29 @@ label inital_convo
 	set {FoShi.foshi_outline} = true
 	FoShi (Default): “A monk is all I am and all I aspire to be, for a monk is he who seeks peace in the turbulence of life, and peace can never be fully attained."
 	FoShi (Default): "Indeed, though I know peace, I also know that I do not know peace; after all, there is an infinite distance between peace and life."
-	FoShi (Default): This distance is never able to be crossed in a lifetime alone unless one transcends the dimension on which life, death, and the body exists; in other words—enlightenment."
+	FoShi (Default): "This distance is never able to be crossed in a lifetime alone unless one transcends the dimension on which life, death, and the body exists; in other words—enlightenment."
 	set {player_outline} = true
 	Player (Confused): "I was kinda just asking for your name..."
 	set {FoShi.foshi_outline} = true
+	set {FoShi.name} = "F?????"
 	FoShi (Confused): "Oh? You just want my name? I am {FoShi.name}.”
-	set {FoShi.foshi_outline} = false
+	Player (Confused): "Uh, could you repeat that for me?"
+	FoShi (Happy): "Why of course, I understand it is not the typical name, my name is {FoShi.name}."
+	Player (Sad): "Uh... got it."
+	[i]For some reason... you can't hold onto the monk's name... like it slips out of your memorys grasp...
+	[i]You feel like you must write this down... so you cannot forget...
 	set {Timeline_Managment.foshi_who1_1} = 1.0
 	[signal arg="3000"]
+	audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
 	jump inital_convo
 - "Where are you from?" | [if {Timeline_Managment.foshi_where_from1_1} == 0.0] [else="hide"]
 	set {player_outline} = true
 	Player (Default): "Where are you from?"
 	set {FoShi.foshi_outline} = true
-	FoShi (Default): “A difficult question to answer. From a geographical view, I came from the woods to the north, and beyond that, {FoShi.from}. Mentally, I come from a state of anguish and reproach."
+	FoShi (Default): “A difficult question to answer. From a geographical view, {FoShi.from}. Mentally, I come from a state of anguish and reproach."
+	Player (Scared): "Uh, where?"
+	FoShi (Confused): "Hm? Did you not hear the first time? I hail from {FoShi.from}."
+	Player (Sad): "...Got it."
 	FoShi (Happy): "Spiritually, I come from the stream of rebirth—old energy in a new body; and biologically, I come from my parents."
 	FoShi (Default): "However, I see that none of these are the answers that you seek. I understand. You wish to know my home, yes?"
 	FoShi (Default): "Well, I have traveled far and wide these lonesome lands, seen all that humanity has become—dictators, cruelty masquerading as kindness, exclusivity of others…"
@@ -78,7 +91,8 @@ label inital_convo
 	Player (Confused): "You, you do talk a lot, don't you...?"
 	set {FoShi.foshi_outline} = true
 	FoShi (Default): "I simply seek to give you an accurate picture of who I am."
-	set {FoShi.foshi_outline} = false
+	[i]You must write this down too... you can't forget it...
+	audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
 	[signal arg="3001"]
 	set {Timeline_Managment.foshi_where_from1_1} = 1.0
 	jump inital_convo
@@ -93,7 +107,6 @@ label inital_convo
 	FoShi (Default): “A barber is hard to find in these apocalyptic times. One must make do with what he can find. Are you sure you don’t want a bald cap? They are quite warm.”
 	set {player_outline} = true
 	Player (Default): “I’m sure... thanks...”
-	set {player_outline} = false
 	set {Timeline_Managment.foshi_bald1_1} = 1.0
 	jump inital_convo
 - "What have you been doing recently?" | [if {Timeline_Managment.foshi_current_doing1_1} == 0.0] [else="hide"]
@@ -101,10 +114,6 @@ label inital_convo
 	Player (Default): "What have you been doing recently?"
 	set {FoShi.foshi_outline} = true
 	FoShi (Sad): “There was a moment, months ago, when I… became a monster. I tell myself it was not me in control that night, but… ahem! I wish to rid myself of the karma accrued that day."
-	FoShi (Sad): "Since then, I’ve been searching for peace in nature and the cold remnants of humanity. Aiding others and understanding the nature of being are my current priorities.”
-	set {player_outline} = true
-	Player (Default): “Can you tell me more about the incident?”
-	set {FoShi.foshi_outline} = true
 	FoShi (Angry): “It was a night of crimson. I will not speak more of it.”
 	set {FoShi.foshi_outline} = false
 	set {Timeline_Managment.foshi_current_doing1_1} = 1.0
@@ -115,6 +124,7 @@ Player (Default): "I believe that I know you well enough now. You can stay here.
 set {FoShi.foshi_outline} = true
 FoShi (Happy): "Thank you, my friend. I will not betray your trust. I must go meditate now, I wish you a good day."
 set {FoShi.foshi_outline} = false
+set {FoShi.show_foshi} = false
 [i]{FoShi.name} walks over to another part of the building. The woman speaks up after {FoShi.name} leaves.[/i]
 set {Minerva.minerva_outline} = true
 Minerva (Confused): "So, are you here by yourself? Seems a little... large for one person."
@@ -131,6 +141,7 @@ elif {Timeline_Managment.MinervaInt1_1_MemCodesLearnt} == 3.0:
 	set {player_outline} = true
 	Player (Confused): "W-who are you...?"
 	set {Minerva.minerva_outline} = true
+	set {Minerva.name} = "M??????"
 	Minerva (Happy): "My name is {Minerva.name}. I probably should have introduced myself earlier. What's your name?"
 	set {player_outline} = true
 	Player (Confused): "I'm... I think I'm {player_name}. Nice to meet you."
@@ -139,7 +150,7 @@ elif {Timeline_Managment.MinervaInt1_1_MemCodesLearnt} == 3.0:
 		Minerva: "Yeah, it's nice to meet you too."
 	else:
 		Minerva (Happy): "It's nice to meet you too! I'm glad that there's someone who is willing to let me stay."
-	set {Minerva.minerva_outline} = false
+	audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
 	[signal arg="1000"]
 	set {Timeline_Managment.MinervaInt1_1Who} = 1.0
 	jump MinervaFirstMeeting/Minerva Convo
@@ -150,6 +161,7 @@ elif {Timeline_Managment.MinervaInt1_1_MemCodesLearnt} == 3.0:
 	set {Minerva.minerva_outline} = true
 	Minerva (Sad): "Not really sure it matters anymore, but I'm from {Minerva.from}. You'd think I'd be used to this weather because of that, but it actually doesn't really get this bad there."
 	set {Minerva.minerva_outline} = false
+	audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
 	[signal arg="1001"]
 	set {Timeline_Managment.MinervaInt1_1WhereFrom} = 1.0
 	jump MinervaFirstMeeting/Minerva Convo
@@ -162,6 +174,7 @@ elif {Timeline_Managment.MinervaInt1_1_MemCodesLearnt} == 3.0:
 		Minerva (Angry): "Seems a little strange to ask that given you want me out after the rain lets up, but sure. Why not?"
 	Minerva (Default): "I really love {Minerva.hobbies}. I've been out of luck in that department recently, however. Most places have been raided already."
 	set {Minerva.minerva_outline} = false
+	audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
 	[signal arg="1002"]
 	set {Timeline_Managment.MinervaInt1_1Hobbies} = 1.0
 	jump MinervaFirstMeeting/Minerva Convo
@@ -206,16 +219,17 @@ set {player_outline} = true
 Player (Sad): "...I'm actually not sure."
 set {player_outline} = false
 [i]{Minerva.name} gives you a strange look, but lets it go. You go make breakfast, breaking out some pancake mix you suppose you'd been saving for an occasion like this.[/i]
-set {Minerva.minerva_friendship} += 5.0
-- Leave her be.
-	[i]You silently leave and make yourself breakfast. It's nothing special, just some canned fruit and some cereal.[/i]
+[i]You silently leave and make yourself breakfast. It's nothing special, just some canned fruit and some cereal.[/i]
 [i]During your meal, {Minerva.name} asks about a room she could stay in for the time being. Regardless of the time she would be staying for, you figure it wouldn't be too much of a hassle; after all, you have plenty of empty rooms.[/i]
 if {Timeline_Managment.MinervaInt1_1Who} == 1.0:
 	[i]{Minerva.name} heads off to her room... you have a sudden urge to journal...
+	audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
 	[signal arg="journal"]
 elif {Timeline_Managment.MinervaInt1_1WhereFrom} == 1.0:
 	[i]{Minerva.name} heads off to her room... you have a sudden urge to journal...
+	audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
 	[signal arg="journal"]
 elif {Timeline_Managment.MinervaInt1_1Hobbies} == 1.0:
 	[i]{Minerva.name} heads off to her room... you have a sudden urge to journal...
+	audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
 	[signal arg="journal"]

@@ -61,10 +61,11 @@ theme_override_font_sizes/font_size = 48
 text = "Memories left to learn: 0"
 
 [node name="LearntLabel" type="Label" parent="CanvasLayer" unique_id=28038332]
+visible = false
 z_index = 1
-offset_top = 467.0
+offset_top = 516.0
 offset_right = 1152.0
-offset_bottom = 555.0
+offset_bottom = 604.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("4_ih0ao")
 theme_override_font_sizes/font_size = 48
@@ -78,11 +79,14 @@ wait_time = 5.0
 
 [node name="ThBg" type="Sprite2D" parent="." unique_id=349143189]
 z_index = 2
-position = Vector2(576, 324)
-scale = Vector2(3.6, 3.6000001)
+position = Vector2(495.99997, 279.00003)
+scale = Vector2(4.1, 4.1)
 texture = ExtResource("5_l4kfj")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=710960125]
 stream = ExtResource("6_l4kfj")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=748367147]
+position = Vector2(576, 324)
 
 [connection signal="timeout" from="CanvasLayer/LearntLabel/Timer" to="." method="_on_label_timer_timeout"]

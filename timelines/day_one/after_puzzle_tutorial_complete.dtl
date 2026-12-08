@@ -1,9 +1,11 @@
 [background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
 audio ambient "res://assets/MusicAndSFX/rain loop indoor.wav" [volume="0.0" bus="" loop="true"]
 set {show_player} = true
+set {vig_enabled} = false
 [i]The journals... you remember now!
-[i]Journals... they must hold onto the information you can't seem to remember
-[i]It seems... because of the journal, you can remember your name!
-[i]What was it again...?
+[i]Journals... they must hold onto the information you can't seem to remember.
+[i]You see on the first page, a name enscribed across the entire page...
 [i]Ash... of course!
-[i]You know for certain... you must hold onto this journal... at all costs.
+[i]You know for certain... Ash is your name!
+[i]It seems the journal holds onto memories you've lost...
+audio "res://assets/MusicAndSFX/passing time.wav"

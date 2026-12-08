@@ -80,6 +80,7 @@ func _on_dialogic_signal(signal_arg: String):
 		var description = memory.get_description()
 		notif_label.text = "You can now learn " + description.to_lower()
 		notif_label.visible = true
+		$NotifLabel/LearnSFX.play()
 		$NotifLabel/HideTimer.start()
 
 func _on_hide_timer_timeout() -> void:

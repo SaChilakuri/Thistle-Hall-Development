@@ -15,6 +15,7 @@
 [ext_resource type="Shader" uid="uid://btjt40sceknpi" path="res://shaders/FoShiOutlineShader.gdshader" id="13_q1x1y"]
 [ext_resource type="Texture2D" uid="uid://bck5k5ay2nt5p" path="res://assets/Characters/FoShi/foshi_portraits/fo'shi_fullbody.png" id="14_vkj3n"]
 [ext_resource type="FontFile" uid="uid://cwo5ru6lpnykf" path="res://assets/font/monogram-extended-italic.ttf" id="15_aht4q"]
+[ext_resource type="AudioStream" uid="uid://bye4gjw50rt6f" path="res://assets/MusicAndSFX/curious.wav" id="16_5278r"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_xadyu"]
 shader = ExtResource("2_m60rt")
@@ -98,6 +99,7 @@ script = ExtResource("3_echvh")
 script = ExtResource("4_6a5v7")
 
 [node name="Player" type="Sprite2D" parent="Characters" unique_id=713976036]
+visible = false
 material = SubResource("ShaderMaterial_mnabm")
 position = Vector2(936, 383)
 scale = Vector2(1.9, 1.9)
@@ -105,12 +107,14 @@ texture = ExtResource("6_orm16")
 flip_h = true
 
 [node name="Minerva" type="Sprite2D" parent="Characters" unique_id=1414956503]
+visible = false
 material = SubResource("ShaderMaterial_ymeeo")
 position = Vector2(430, 377.625)
 scale = Vector2(2.25, 2.25)
 texture = ExtResource("8_aht4q")
 
 [node name="Nathan" type="Sprite2D" parent="Characters" unique_id=925857757]
+visible = false
 material = SubResource("ShaderMaterial_7qvf1")
 position = Vector2(819.99994, 363)
 scale = Vector2(2.1, 2.1)
@@ -118,6 +122,7 @@ texture = ExtResource("10_5278r")
 flip_h = true
 
 [node name="Silas" type="Sprite2D" parent="Characters" unique_id=1768626904]
+visible = false
 material = SubResource("ShaderMaterial_gwe2y")
 position = Vector2(1041.875, 364.625)
 scale = Vector2(2.25, 2.25)
@@ -125,6 +130,7 @@ texture = ExtResource("12_q1x1y")
 flip_h = true
 
 [node name="FoShi" type="Sprite2D" parent="Characters" unique_id=446294960]
+visible = false
 material = SubResource("ShaderMaterial_aht4q")
 position = Vector2(561, 355)
 scale = Vector2(1.9, 1.9)
@@ -136,7 +142,7 @@ offset_left = 10.0
 offset_right = 1162.0
 offset_bottom = 66.0
 theme_override_fonts/font = ExtResource("15_aht4q")
-theme_override_font_sizes/font_size = 64
+theme_override_font_sizes/font_size = 48
 theme_override_styles/normal = SubResource("StyleBoxFlat_aht4q")
 text = "You can now learn: "
 vertical_alignment = 1
@@ -144,5 +150,8 @@ vertical_alignment = 1
 [node name="HideTimer" type="Timer" parent="Characters/NotifLabel" unique_id=1809042168]
 wait_time = 5.0
 one_shot = true
+
+[node name="LearnSFX" type="AudioStreamPlayer2D" parent="Characters/NotifLabel" unique_id=1235384539]
+stream = ExtResource("16_5278r")
 
 [connection signal="timeout" from="Characters/NotifLabel/HideTimer" to="Characters" method="_on_hide_timer_timeout"]
