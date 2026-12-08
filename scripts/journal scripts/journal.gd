@@ -11,7 +11,7 @@ signal all_memories_learnt
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	GameManager.test_journal()
+	#GameManager.test_journal()
 	if GameManager.learnt_mem_codes_today.size() <= 5:
 		for key in GameManager.learnt_mem_codes_today:
 			create_journal_button(key)

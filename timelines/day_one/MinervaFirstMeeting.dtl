@@ -1,29 +1,39 @@
 [background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
 audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav" [loop="true"]
 audio ambient "res://assets/MusicAndSFX/ambience1.wav" [volume="-5.0" loop="true"]
+set {show_player} = true
 [i]You look through the peephole of the front door to see a girl and a man standing in the pouring rain.[/i]
 audio "res://assets/MusicAndSFX/door knock.wav" [volume="6.0"]
 set {Minerva.minerva_outline} = true
 Minerva (Angry): "Hey, let us in! I know there's someone here, I can see that lamp in the window!"
 set {Minerva.minerva_outline} = false
-[i]You look over to the left and sure enough, a bright lamp sits on the windowsill. You don't remember putting it there, however. Strange.[/i]
+[i]You look over to the left and sure enough, a bright lamp sits on the windowsill. You don't remember putting it there, however... [/i]
 [i]The girl continues pounding on the door.[/i]
 - They can stay as long as they need to.
+	audio "res://assets/MusicAndSFX/door open.wav"
 	[i]You open the door.[/i]
+	set {Minerva.show_minerva} = true
+	set {FoShi.show_foshi} = true
 	set {Minerva.minerva_outline} = true
 	Minerva (Happy): "Oh thank God, somebody else. Do you know how long we've been alone out there? Regardless, thank you for letting us in."
 	set {player_outline} = true
 	Player (Happy): "Of course! It's the least I can do, given that it's pouring. Stay as long as you need to. I think I could use the company..."
 	set {Timeline_Managment.MinervaInt1_1Leave} = 0.0
 - It's pouring. It would be polite to let them stay until it lets up.
+	audio "res://assets/MusicAndSFX/door open.wav"
 	[i]You open the door.[/i]
+	set {Minerva.show_minerva} = true
+	set {FoShi.show_foshi} = true
 	set {Minerva.minerva_outline} = true
 	Minerva (Happy): "Oh thank God, somebody else. Do you know how long we've been alone out there? Regardless, thank you for letting us in."
 	set {player_outline} = true
 	Player (Default): "Yeah, you can stay here until the rain lets up, whenever that is..."
 	set {Timeline_Managment.MinervaInt1_1Leave} = 1.0
 - She knows you're in here, it would be stupid to pretend otherwise.
+	audio "res://assets/MusicAndSFX/door open.wav"
 	[i]You open the door.[/i]
+	set {Minerva.show_minerva} = true
+	set {FoShi.show_foshi} = true
 	set {Minerva.minerva_outline} = true
 	Minerva (Happy): "Oh thank God, somebody else. Do you know how long we've been alone out there? Regardless, thank you for letting us in."
 	set {player_outline} = true
@@ -85,20 +95,6 @@ label inital_convo
 	Player (Default): “I’m sure... thanks...”
 	set {player_outline} = false
 	set {Timeline_Managment.foshi_bald1_1} = 1.0
-	jump inital_convo
-- "What did you do before everything happened?" | [if {Timeline_Managment.foshi_past_doing1_1} == 0.0] [else="hide"]
-	set {player_outline} = true
-	Player (Confused): "What did you do before everything... happened?"
-	set {FoShi.foshi_outline} = true
-	FoShi (Sad): “I was a student yet to realize the path to peace, favoring pursuit of knowledge over cultivation of the mind. Though I will not say I was foolish, I cannot deny I was ignorant.”
-	FoShi (Sad): "I believed that academics would propel me through life; I did not understand that life is more than status, wealth, and recognition.”
-	set {player_outline} = true
-	Player (Default): "You were a student? What did you study?"
-	set {FoShi.foshi_outline} = true
-	FoShi (Happy): “I was a practitioner in the art of physics. Those days, the secrets of the universe were all that occupied my mind. Indeed, I had not yet understood the synchronicity of self and world."
-	FoShi (Default): "That is, to cultivate the self is to unravel the world, but to learn oneself requires understanding the world.”
-	set {FoShi.foshi_outline} = false
-	set {Timeline_Managment.foshi_past_doing1_1} = 1.0
 	jump inital_convo
 - "What have you been doing recently?" | [if {Timeline_Managment.foshi_current_doing1_1} == 0.0] [else="hide"]
 	set {player_outline} = true
@@ -198,22 +194,19 @@ elif {Timeline_Managment.MinervaInt1_1_MemCodesLearnt} == 3.0:
 	set {player_outline} = false
 set {Minerva.minerva_outline} = true
 Minerva (Default): "Oh. Yeah, I guess it is about that time, isn't it? I'll let you go then, I've got some of my own."
-set {Minerva.minerva_outline} = false
-[i]{Minerva.name} leans over her backpack, rummaging inside for something[/i]
-- Offer to make breakfast.
-	set {player_outline} = true
-	Player (Happy): "Don't worry about it. I think I have enough food for both of us... I think..."
-	set {Minerva.minerva_outline} = true
-	Minerva (Confused): "Really? Are you sure? You don't have to give me your food, I have my own stockpile."
-	set {player_outline} = true
-	Player (Default): "I-I already told you I have enough. It's a lot I think. Enough for a couple of years at least..."
-	set {Minerva.minerva_outline} = true
-	Minerva (Shock): "A couple of years!? Where did you get all of that from?"
-	set {player_outline} = true
-	Player (Sad): "...I'm actually not sure."
-	set {player_outline} = false
-	[i]{Minerva.name} gives you a strange look, but lets it go. You go make breakfast, breaking out some pancake mix you suppose you'd been saving for an occasion like this.[/i]
-	set {Minerva.minerva_friendship} += 5.0
+set {player_outline} = true
+Player (Happy): "Don't worry about it. I think I have enough food for both of us... I think..."
+set {Minerva.minerva_outline} = true
+Minerva (Confused): "Really? Are you sure? You don't have to give me your food, I have my own stockpile."
+set {player_outline} = true
+Player (Default): "I-I already told you I have enough. It's a lot I think. Enough for a couple of years at least..."
+set {Minerva.minerva_outline} = true
+Minerva (Shock): "A couple of years!? Where did you get all of that from?"
+set {player_outline} = true
+Player (Sad): "...I'm actually not sure."
+set {player_outline} = false
+[i]{Minerva.name} gives you a strange look, but lets it go. You go make breakfast, breaking out some pancake mix you suppose you'd been saving for an occasion like this.[/i]
+set {Minerva.minerva_friendship} += 5.0
 - Leave her be.
 	[i]You silently leave and make yourself breakfast. It's nothing special, just some canned fruit and some cereal.[/i]
 [i]During your meal, {Minerva.name} asks about a room she could stay in for the time being. Regardless of the time she would be staying for, you figure it wouldn't be too much of a hassle; after all, you have plenty of empty rooms.[/i]

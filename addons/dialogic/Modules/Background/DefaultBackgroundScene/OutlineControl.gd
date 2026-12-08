@@ -4,11 +4,13 @@ extends Node
 @onready var nathan: Sprite2D = $Nathan
 @onready var silas: Sprite2D = $Silas
 @onready var foshi: Sprite2D = $FoShi
+@onready var notif_label: Label = $NotifLabel
 var outline_shader = preload("uid://cul3v12j41cah")
 var name_list = ['minerva', 'nathan', 'silas', 'foshi', 'player']
 
 func _ready() -> void:
 	Dialogic.VAR.variable_changed.connect(_on_variable_changed)
+	Dialogic.signal_event.connect(_on_dialogic_signal)
 	_no_outline()
 
 func _all_outline() -> void:
@@ -70,3 +72,15 @@ func _show_or_hide(char_name):
 		nathan.visible = Dialogic.VAR.Nathan.show_nathan
 	elif char_name == 'foshi':
 		foshi.visible = Dialogic.VAR.FoShi.show_foshi
+
+func _on_dialogic_signal(signal_arg: String):
+	if signal_arg.length() == 4:
+		var mem_code_int = int(signal_arg)
+		var memory = GameManager.memory_log[mem_code_int]
+		var description = memory.get_description()
+		notif_label.text = "You can now learn " + description.to_lower()
+		notif_label.visible = true
+		$NotifLabel/HideTimer.start()
+
+func _on_hide_timer_timeout() -> void:
+	notif_label.visible = false

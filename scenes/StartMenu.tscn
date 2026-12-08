@@ -18,17 +18,17 @@ z_index = 1
 wait_time = 1.1
 
 [node name="ClearNightLobbyfirstperson" type="Sprite2D" parent="." unique_id=244934249]
-position = Vector2(730, 323)
+position = Vector2(730, 326.00003)
 scale = Vector2(4.2933335, 4.293333)
 texture = ExtResource("3_aso40")
 
 [node name="Label" type="Label" parent="." unique_id=440619346]
-offset_left = 704.0
-offset_top = 21.0
-offset_right = 1083.0
-offset_bottom = 107.0
+offset_left = 519.0
+offset_top = 2.0
+offset_right = 1153.6047
+offset_bottom = 146.0
 theme_override_fonts/font = ExtResource("2_kmax6")
-theme_override_font_sizes/font_size = 80
+theme_override_font_sizes/font_size = 128
 text = "THISTLE HALL"
 horizontal_alignment = 1
 vertical_alignment = 1

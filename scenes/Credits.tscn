@@ -83,13 +83,12 @@ vertical_alignment = 2
 offset_left = 33.0
 offset_top = 467.0
 offset_right = 177.0
-offset_bottom = 530.0
+offset_bottom = 508.0
 theme_override_fonts/font = ExtResource("3_y8nor")
 theme_override_font_sizes/font_size = 24
 theme_override_styles/normal = ExtResource("5_g618n")
 text = "Mok Leigh
-Nicholas Corbett
-UMMB Trombones"
+Nicholas Corbett"
 
 [node name="Dev Team2" type="Label" parent="." unique_id=1208815924]
 offset_left = 16.0
