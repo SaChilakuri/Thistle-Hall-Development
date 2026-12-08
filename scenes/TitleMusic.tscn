@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://g5khbgv7o52v"]
+
+[ext_resource type="AudioStream" uid="uid://cyuntbdmrfmya" path="res://assets/MusicAndSFX/title.wav" id="1_b43xs"]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" unique_id=563515145]
+stream = ExtResource("1_b43xs")

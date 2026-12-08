@@ -37,8 +37,6 @@ var timeline_chains = {
 }
 
 func _ready() -> void:
-	$ColorRect.show()
-	$ColorRect/AnimationPlayer.play("fade_out")
 	$ColorRect/transition_timer.start()
 	Dialogic.timeline_ended.connect(_on_timeline_ended)
 

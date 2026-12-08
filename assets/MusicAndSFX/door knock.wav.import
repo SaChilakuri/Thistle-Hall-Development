@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c8lt3q4dw8kq1"
+path="res://.godot/imported/door knock.wav-27f4e596a0ca5e2892b898a226579092.sample"
+
+[deps]
+
+source_file="res://assets/MusicAndSFX/door knock.wav"
+dest_files=["res://.godot/imported/door knock.wav-27f4e596a0ca5e2892b898a226579092.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

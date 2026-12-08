@@ -25,6 +25,7 @@ buses/default_bus_layout="uid://b4d08ucm6j0du"
 Dialogic="*uid://ds2q0uclmolvu"
 GameManager="*uid://cosvkj6pnmx3f"
 Memory="*uid://c6t63bhvluv75"
+TitleMusic="*uid://g5khbgv7o52v"
 
 [dialogic]
 

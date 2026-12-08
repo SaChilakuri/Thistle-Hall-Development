@@ -53,6 +53,7 @@ var important_choices = {
 var learnt_mem_codes_today = []
 
 func _ready() -> void:
+	#TitleMusic.play()
 	Dialogic.signal_event.connect(_on_dialogic_signal)
 
 func _on_dialogic_signal(signal_arg: String):

@@ -1,52 +1,11 @@
 [gd_scene format=3 uid="uid://dx3aibk1sitvj"]
 
-[ext_resource type="Texture2D" uid="uid://cqbpidexe36eb" path="res://assets/Unsorted/clear_night_lobbyfirstperson.png" id="1_fb70i"]
 [ext_resource type="Script" uid="uid://dcnsw2h6ajec8" path="res://scripts/MainMenu.gd" id="1_wacnh"]
 [ext_resource type="FontFile" uid="uid://cwqe1phvaq8s1" path="res://assets/font/Pixelta.ttf" id="2_kmax6"]
 [ext_resource type="PackedScene" uid="uid://dnskuwq2vuqea" path="res://FadeInOutMenu.tscn" id="2_qdvto"]
-[ext_resource type="Script" uid="uid://bevgmwe4bw3cr" path="res://addons/dialogic/Modules/Background/DefaultBackgroundScene/OutlineControl.gd" id="3_bdxd2"]
-[ext_resource type="Shader" uid="uid://bng7461dfmscg" path="res://shaders/PlayerOutlineShader.gdshader" id="4_5v8q3"]
-[ext_resource type="Texture2D" uid="uid://ckguvj6kyakk7" path="res://assets/Characters/Player/player_fullbody.png" id="5_72q55"]
-[ext_resource type="Shader" uid="uid://75qkel2o7r7m" path="res://shaders/MinervaOutLineShader.gdshader" id="6_wacnh"]
-[ext_resource type="Texture2D" uid="uid://bmc6cg1c66vru" path="res://assets/Characters/Minerva/minerva_portraits/minerva_fullbody.png" id="7_qdvto"]
-[ext_resource type="Shader" uid="uid://dn6ctpdoni87m" path="res://shaders/NathanOutlineShader.gdshader" id="8_6hury"]
-[ext_resource type="Texture2D" uid="uid://ooag1ymrv5vr" path="res://assets/Characters/Nathan/nathan_portraits/nathan_fullbody.png" id="9_tmjqw"]
-[ext_resource type="Shader" uid="uid://b3umsxm3swxac" path="res://shaders/SilasOutlineShader.gdshader" id="10_dyc7l"]
-[ext_resource type="Texture2D" uid="uid://cgnvuqrohbw84" path="res://assets/Characters/Silas/silas_portraits/silas_fullbody.png" id="11_iqewe"]
-[ext_resource type="Shader" uid="uid://btjt40sceknpi" path="res://shaders/FoShiOutlineShader.gdshader" id="12_yhguo"]
-[ext_resource type="Texture2D" uid="uid://bck5k5ay2nt5p" path="res://assets/Characters/FoShi/foshi_portraits/fo'shi_fullbody.png" id="13_mh60q"]
+[ext_resource type="Texture2D" uid="uid://cmafjr51qswkr" path="res://assets/Unsorted/sleep-export.png" id="3_aso40"]
 [ext_resource type="Theme" uid="uid://dq2h44y5m5fxq" path="res://assets/DialougeGUI/Dialouge Options and Input/DialougeOptionButtonTheme.tres" id="14_5v8q3"]
-[ext_resource type="AudioStream" uid="uid://cyuntbdmrfmya" path="res://assets/MusicAndSFX/title.wav" id="15_72q55"]
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_g2nvv"]
-shader = ExtResource("4_5v8q3")
-shader_parameter/line_color = Color(1, 1, 1, 1)
-shader_parameter/line_thickness = 1.0000000475
-shader_parameter/on_off = 0.0
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_k0vgw"]
-shader = ExtResource("6_wacnh")
-shader_parameter/line_color = Color(0.12123052, 0.17431754, 0.49875826, 1)
-shader_parameter/line_thickness = 1.0
-shader_parameter/on_off = 0.0
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_wc3t3"]
-shader = ExtResource("8_6hury")
-shader_parameter/line_color = Color(0.9999997, 0.124572285, 0.086494304, 1)
-shader_parameter/line_thickness = 1.0
-shader_parameter/on_off = 0.0
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_d5bnb"]
-shader = ExtResource("10_dyc7l")
-shader_parameter/line_color = Color(0.30610934, 0.515417, 0.32270548, 1)
-shader_parameter/line_thickness = 1.0
-shader_parameter/on_off = 0.0
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_6guvb"]
-shader = ExtResource("12_yhguo")
-shader_parameter/line_color = Color(0.90153414, 0.546072, 0.2656089, 1)
-shader_parameter/line_thickness = 1.0
-shader_parameter/on_off = 0.0
+[ext_resource type="AudioStream" uid="uid://dsfmv401ttdj4" path="res://assets/MusicAndSFX/morning.wav" id="17_qdvto"]
 
 [node name="Node2D" type="Node2D" unique_id=836184535]
 script = ExtResource("1_wacnh")
@@ -59,9 +18,9 @@ z_index = 1
 wait_time = 1.1
 
 [node name="ClearNightLobbyfirstperson" type="Sprite2D" parent="." unique_id=244934249]
-position = Vector2(576.2222, 325.5)
-scale = Vector2(3.6166668, 3.6166668)
-texture = ExtResource("1_fb70i")
+position = Vector2(730, 323)
+scale = Vector2(4.2933335, 4.293333)
+texture = ExtResource("3_aso40")
 
 [node name="Label" type="Label" parent="." unique_id=440619346]
 offset_left = 704.0
@@ -73,45 +32,6 @@ theme_override_font_sizes/font_size = 80
 text = "THISTLE HALL"
 horizontal_alignment = 1
 vertical_alignment = 1
-
-[node name="Characters" type="Node" parent="." unique_id=541176878]
-script = ExtResource("3_bdxd2")
-
-[node name="Player" type="Sprite2D" parent="Characters" unique_id=800310597]
-material = SubResource("ShaderMaterial_g2nvv")
-position = Vector2(565, 368)
-scale = Vector2(1.9, 1.9)
-texture = ExtResource("5_72q55")
-
-[node name="Minerva" type="Sprite2D" parent="Characters" unique_id=557136997]
-material = SubResource("ShaderMaterial_k0vgw")
-position = Vector2(430, 377.625)
-scale = Vector2(2.25, 2.25)
-texture = ExtResource("7_qdvto")
-
-[node name="Nathan" type="Sprite2D" parent="Characters" unique_id=173085219]
-material = SubResource("ShaderMaterial_wc3t3")
-position = Vector2(886.875, 357.625)
-scale = Vector2(2.1, 2.1)
-texture = ExtResource("9_tmjqw")
-flip_h = true
-
-[node name="Silas" type="Sprite2D" parent="Characters" unique_id=1486071602]
-material = SubResource("ShaderMaterial_d5bnb")
-position = Vector2(1041.875, 364.625)
-scale = Vector2(2.25, 2.25)
-texture = ExtResource("11_iqewe")
-flip_h = true
-
-[node name="FoShi" type="Sprite2D" parent="Characters" unique_id=1941447819]
-material = SubResource("ShaderMaterial_6guvb")
-position = Vector2(690, 355)
-scale = Vector2(1.9, 1.9)
-texture = ExtResource("13_mh60q")
-
-[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=263668808]
-stream = ExtResource("15_72q55")
-autoplay = true
 
 [node name="ButtonManager" type="Control" parent="." unique_id=72472058]
 layout_mode = 3
@@ -148,6 +68,9 @@ offset_bottom = 588.0
 theme = ExtResource("14_5v8q3")
 theme_override_font_sizes/font_size = 48
 text = "Quit"
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1508436990]
+stream = ExtResource("17_qdvto")
 
 [connection signal="timeout" from="ColorRect/fade_timer" to="." method="_on_fade_timer_timeout"]
 [connection signal="pressed" from="ButtonManager/Start" to="." method="_on_start_pressed"]

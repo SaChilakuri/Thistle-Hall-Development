@@ -36,8 +36,8 @@ func _process(_delta: float) -> void:
 
 		# If player jumps, remove 5 seconds from the timer
 		if Input.is_action_just_pressed("click"):
-			if time >= 15:
-				time -= 15
+			if time >= 10:
+				time -= 10
 
 func _next_puzzle():
 	# Purpose:
@@ -48,7 +48,7 @@ func _next_puzzle():
 	# None
 	timer_label.visible = true
 	count_label.visible = true
-	if num_puzzles < total_puzzles:
+	if num_puzzles < total_puzzles + 1:
 		new_puzzle = PUZZLE_SCENE.instantiate()
 		new_puzzle.connect("puzzle_complete", _on_puzzle_complete)
 		add_child(new_puzzle)
@@ -63,7 +63,7 @@ func _on_puzzle_complete():
 	# None
 	print(num_puzzles)
 	print(total_puzzles)
-	if num_puzzles >= total_puzzles - 1:
+	if num_puzzles > total_puzzles - 1:
 		print('finished!')
 		emit_signal("puzzles_solved")
 		if tutorial_puzzle:

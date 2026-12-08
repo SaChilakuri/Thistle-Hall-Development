@@ -1,9 +1,10 @@
 [background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
-audio "res://assets/MusicAndSFX/rain loop indoor.wav"
-audio "res://assets/MusicAndSFX/ambience1.wav"
+audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav" [loop="true"]
+audio ambient "res://assets/MusicAndSFX/ambience1.wav" [volume="-5.0" loop="true"]
 [i]You look through the peephole of the front door to see a girl and a man standing in the pouring rain.[/i]
+audio "res://assets/MusicAndSFX/door knock.wav" [volume="6.0"]
 set {Minerva.minerva_outline} = true
-Minerva (Angry): "Hey, let me in! I know there's someone here, I can see that lamp in the window!"
+Minerva (Angry): "Hey, let us in! I know there's someone here, I can see that lamp in the window!"
 set {Minerva.minerva_outline} = false
 [i]You look over to the left and sure enough, a bright lamp sits on the windowsill. You don't remember putting it there, however. Strange.[/i]
 [i]The girl continues pounding on the door.[/i]

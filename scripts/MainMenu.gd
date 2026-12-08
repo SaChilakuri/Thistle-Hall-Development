@@ -24,6 +24,8 @@ func _on_quit_pressed() -> void:
 
 func _on_start_pressed() -> void:
 	button_type = "start"
+	TitleMusic.stop()
+	$AudioStreamPlayer2D.play()
 	$ColorRect.show()
 	$ColorRect/fade_timer.start()
 	$ColorRect/AnimationPlayer.play("fade_in")
@@ -37,4 +39,5 @@ func _on_fade_timer_timeout() -> void:
 	elif button_type == "quit":
 		get_tree().quit()
 	elif button_type == "start":
+		await get_tree().create_timer(2).timeout
 		get_tree().change_scene_to_file("res://scenes/main.tscn")

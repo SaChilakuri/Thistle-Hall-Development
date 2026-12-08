@@ -93,18 +93,21 @@ script = ExtResource("3_echvh")
 script = ExtResource("4_6a5v7")
 
 [node name="Player" type="Sprite2D" parent="Characters" unique_id=713976036]
+visible = false
 material = SubResource("ShaderMaterial_mnabm")
 position = Vector2(565, 368)
 scale = Vector2(1.9, 1.9)
 texture = ExtResource("6_orm16")
 
 [node name="Minerva" type="Sprite2D" parent="Characters" unique_id=1414956503]
+visible = false
 material = SubResource("ShaderMaterial_ymeeo")
 position = Vector2(430, 377.625)
 scale = Vector2(2.25, 2.25)
 texture = ExtResource("8_aht4q")
 
 [node name="Nathan" type="Sprite2D" parent="Characters" unique_id=925857757]
+visible = false
 material = SubResource("ShaderMaterial_7qvf1")
 position = Vector2(886.875, 357.625)
 scale = Vector2(2.1, 2.1)
@@ -112,6 +115,7 @@ texture = ExtResource("10_5278r")
 flip_h = true
 
 [node name="Silas" type="Sprite2D" parent="Characters" unique_id=1768626904]
+visible = false
 material = SubResource("ShaderMaterial_gwe2y")
 position = Vector2(1041.875, 364.625)
 scale = Vector2(2.25, 2.25)
@@ -119,6 +123,7 @@ texture = ExtResource("12_q1x1y")
 flip_h = true
 
 [node name="FoShi" type="Sprite2D" parent="Characters" unique_id=446294960]
+visible = false
 material = SubResource("ShaderMaterial_aht4q")
 position = Vector2(690, 355)
 scale = Vector2(1.9, 1.9)
