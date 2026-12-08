@@ -2,17 +2,18 @@
 [i]{Silas.name} rushes into the hall, clearly anxious to be back, and glad that he's not outside anymore. {FoShi.name} follows, moving slower and more carefully.[/i]
 [i]{Minerva.name} comes over quickly at the arrival of the two.[/i]
 set {foshi_outline} = true
-FoShi: "My friends, I found Brother {Silas.name}. Indeed, that fills my heart with joy. I found him in a nearby grocery store."
+FoShi (Happy): "My friends, I found Brother {Silas.name}. Indeed, that fills my heart with joy. I found him in a nearby grocery store."
 set {silas_outline} = true
 Silas (Scared): "There was this huge monster that was chasing me, it had to be at least 8 feet tall or something, it was massive! It was super pale and like a horse or some other animal, I don't know, I didn't get a good look at it before running away."
+Silas (Scared): "It was fucking terrifying... it had some human faces that kept looking at me."
 set {silas_outline} = false
 [i]{Minerva.name} gasps.[/i]
 set {minerva_outline} = true
-Minerva: "That's horrible! How did you get away?"
+Minerva (Scared): "That's horrible! How did you get away?"
 set {silas_outline} = true
-Silas: "I was lucky. {FoShi.name} showed up just in time; the monster left just as he arrived."
+Silas (Sad): "I was lucky. {FoShi.name} showed up just in time; the monster left just as he arrived."
 set {minerva_outline} = true
-Minerva: "Thank goodness {FoShi.name} showed up right in time."
+Minerva (Happy): "Thank goodness {FoShi.name} showed up right in time."
 set {minerva_outline} = false
 [i]{Minerva.name} gets back with the first aid and looks over {FoShi.name} and {Silas.name} for any injuries.[/i]
 set {foshi_outline} = true

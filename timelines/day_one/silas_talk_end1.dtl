@@ -5,56 +5,101 @@
 - Open the door
 	label Door Open
 	[i]You open the door.[/i]
-	Silas (Default): "Hey. I just... wanted to talk about earlier. I'm sorry for making you kick {FoShi.name} out."
+	set {Silas.silas_outline} = true
+	Silas (Sad): "Hey. I just... wanted to talk about earlier. I'm sorry for making you kick {FoShi.name} out."
+	set {Silas.silas_outline} = false
 	- "I think I made a mistake with kicking him out."
+		set {player_outline} = true
 		Player (Sad): "I believe that I made a mistake in kicking him out."
+		set {Silas.silas_outline} = true
 		Silas (Sad): "I feel the same way too. I really hate myself for doing that to him. I was petty and emotional and irrational. I want to go look for him tomorrow."
+		set {Silas.silas_outline} = false
 	- "There's nothing to talk about. What's done is done."
+		set {player_outline} = true
 		Player (Default): "There's nothing to talk about here. What's done is done."
+		set {Silas.silas_outline} = true
 		Silas (Sad): "That's not really what I meant. I just wanted to say that I really hate myself for doing that to him. I was petty and emotional and irrational. I want to go look for him tomorrow."
+		set {Silas.silas_outline} = false
 	- "I think it was the right choice."
+		set {player_outline} = true
 		Player (Default): "I think it was the right choice. You said it yourself. He destroyed your home."
-		Silas (Sad): "No! I think I'm in the wrong here. He was acting different. I think he did change for the better. I want to go find him tomorrow."
+		set {Silas.silas_outline} = true
+		Silas (Angry): "No! I think I'm in the wrong here. He was acting different. I think he did change for the better. I want to go find him tomorrow."
+		set {Silas.silas_outline} = false
 		# this variable sets which dialogue options are avalable in the next choices. it changes because your response is you think its the right choice
 		set {Timeline_Managment.player_kick_out_opinion1_2} = 1.0
 	<Empty Text Event>
 	- "I think it would be best if he came back." | [if {Timeline_Managment.player_kick_out_opinion1_2} == 0.0] [else="hide"]
+		set {player_outline} = true
 		Player (Default): "I think it would be best if he came back. I'll see what I can do."
-		Silas (Default): "Well [i]I'm[/i] going out to look for him tomorrow."
+		set {Silas.silas_outline} = true
+		Silas (Default): "Well I'm going out to look for him tomorrow."
+		set {Silas.silas_outline} = false
 		- "Going out to look for him by yourself is dangerous."
-			Player: "Going out to look for him by yourself is dangerous."
-			Silas: "Obviously, but I was the one who put him out there to begin with."
+			set {player_outline} = true
+			Player (Sad): "Going out to look for him by yourself is dangerous."
+			set {Silas.silas_outline} = true
+			Silas (Sad): "Obviously, but I was the one who put him out there to begin with."
+			set {Silas.silas_outline} = false
 	- "Why do you want to look for him? He hurt you." | [if {Timeline_Managment.player_kick_out_opinion1_2} == 1.0] [else="hide"]
-		"Why do you want to look for him? He hurt you."
-		Silas: "Because I feel really bad for kicking him out!"
+		set {player_outline} = true
+		Player (Confused): "Why do you want to look for him? He hurt you."
+		set {Silas.silas_outline} = true
+		Silas (Angry): "Because I feel really bad for kicking him out!"
+		set {Silas.silas_outline} = false
 	- "You can do what you want."
+		set {player_outline} = true
 		Player (Default): "If that's what you want to do, then go ahead. I won't stop you."
-		Silas (Default): "Then I'm going out to look for him tomorrow."
+		set {Silas.silas_outline} = true
+		Silas (Angry): "Then I'm going out to look for him tomorrow."
+		set {Silas.silas_outline} = false
 	[i]{Silas.name} sighs and changes the topic.[/i]
+	set {Silas.silas_outline} = true
 	Silas (Sad): "Anyway, I kinda just wanted someone to talk to, and since you don't really seem to hate me like {Minerva.name} does, I figured I might as well, right?"
+	set {Silas.silas_outline} = false
 	- "I'm willing to talk for a bit."
+		set {player_outline} = true
 		Player (Default): "I'm willing to talk for a bit. What did you have in mind?"
-		Silas (Sad): "I don't really know. Kinda just about anything."
-		Silas (Default): "Actually I do have a question for you. I was wondering what you want to do now that everything is like this?"
+		set {Silas.silas_outline} = true
+		Silas (Default): "I don't really know. Kinda just about anything."
+		Silas (Happy): "Actually I do have a question for you. I was wondering what you want to do now that everything is like this?"
+		set {Silas.silas_outline} = false
 		- "I'd like to rebuild some sort of society."
-			Player (Default): "I'd like to rebuild some sort of society."
+			set {player_outline} = true
+			Player (Happy): "I'd like to rebuild some sort of society."
+			set {Silas.silas_outline} = true
 			Silas (Happy): "Wow. That project sure seems like a hail mary, but I can get behind that."
+			set {Silas.silas_outline} = false
 		- "Hopefully I can meet more people."
-			Player (Default): "Hopefully I can meet more people."
+			set {player_outline} = true
+			Player (Happy): "Hopefully I can meet more people..."
+			set {Silas.silas_outline} = true
 			Silas (Default): "Just meeting more people? I guess you do have it pretty nice here. I wouldn't mind just living in a place like this."
+			set {Silas.silas_outline} = false
 		- "I'm fine with living how I am now."
-			Player (Default): "I suppose I'm fine with living how I am now. I don't think I'd change much."
-			Silas (Default): "If you're fine with living alone then that works, I guess."
+			set {player_outline} = true
+			Player (Confused): "I suppose I'm fine with living how I am now... I don't think I'd change much."
+			set {Silas.silas_outline} = true
+			Silas (Confused): "If you're fine with living alone then that works, I guess."
+			set {Silas.silas_outline} = false
 		- "I don't really know. I haven't thought about it too much."
-			Player (Default): "I don't really know. I haven't thought about it too much."
+			set {player_outline} = true
+			Player (Default): "I don't really know... I can't remember if I've thought about it..."
+			set {Silas.silas_outline} = true
 			Silas (Default): "That's fair. If you've been focused on survival then you wouldn't have too much time for much else, right?"
-		Silas (Default): "For me, I'd say that I just want to live a life that I enjoy. I don't really care too much about forming a society. I'd rather just be happy with wher I'm at."
+			set {Silas.silas_outline} = false
+		set {Silas.silas_outline} = true
+		Silas (Happy): "For me, I'd say that I just want to live a life that I enjoy. I don't really care too much about forming a society. I'd rather just be happy with wher I'm at."
+		set {Silas.silas_outline} = false
 		[i]The conversation drifts off into discussions of random things, though you can't really say too much about specific things.[/i]
 		[i]Eventually, {Silas.name}'s exaustion catches up to him. He wishes you a good night and returns to his room.[/i]
 		[i]You fall asleep without much effort.[/i]
 	- "I'm pretty tired. Maybe some other time."
+		set {player_outline} = true
 		Player (Default): "I'm pretty tired. Maybe some other time."
+		set {Silas.silas_outline} = true
 		Silas (Default): "Yeah. Makes sense. Ill see you tomorrow then."
+		set {Silas.silas_outline} = false
 		[i]Silas turns and walks through the hallway before disappearing into his room.[/i]
 		[i]You close the door to your room and go back to bed. You're actually able to fall asleep now, and it sleep overtakes you quickly.[/i]
 - Don't open the door

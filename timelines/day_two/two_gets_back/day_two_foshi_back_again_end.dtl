@@ -2,30 +2,54 @@
 [i]{FoShi.name} walks through the doorway. His posture is upright, his steps confident, but his eyes shiftily dart around the lobby as if he is agitated.[/i]
 [i]{Silas.name} follows, out of breath.[/i]
 [i]{Minerva.name} and {Nathan.name} both come over quickly at the arrival of the two.[/i]
-FoShi: “My friends. Brother {Silas.name} has informed me my presence is welcome. Indeed, that fills my heart with joy.”
-Silas: "I found him in a nearby grocery store. He was really scared when I found him, I think he wants to tell you why."
-FoShi: “My friends, there is a monster out there. From my sightings, it was tall—around 8 feet tall—and pale as the moon. It was shaped like a horse but without hair and with human-like features.”
+set {FoShi.foshi_outline} = true
+FoShi (Happy): “My friends. Brother {Silas.name} has informed me my presence is welcome. Indeed, that fills my heart with joy.”
+set {Silas.silas_outline} = true
+Silas (Shock): "I found him in a nearby grocery store. He was really scared when I found him, I think he wants to tell you why."
+set {FoShi.foshi_outline} = true
+FoShi (Scared): “My friends, there is a monster out there. From my sightings, it was tall—around 8 feet tall—and pale as the moon. It was shaped like a horse but without hair and with human-like features.”
+set {FoShi.foshi_outline} = false
 [i]{Minerva.name} gasps and {Nathan.name} just laughs at him.[/i]
-nathan: “Monsters? Big dawg, we’re wayyyy past the age where we’d believe that shit. You either found some top-tier LSD or you’re a Stephen King wannabe, and if you are a Stephen King wannabe, you gotta up your game. I mean, come on, a horse-human? That’s a centaur dude!”
+set {Nathan.nathan_outline} = true
+Nathan (Happy): “Monsters? Big dawg, we’re wayyyy past the age where we’d believe that shit. You either found some top-tier LSD or you’re a Stephen King wannabe, and if you are a Stephen King wannabe, you gotta up your game. I mean, come on, a horse-human? That’s a centaur dude!”
+set {Nathan.nathan_outline} = false
 [i]Nobody joins in {Nathan.name}'s laugh. {Minerva.name} glares at him.[/i]
-Minerva: "Why are you being an asshole?! From my interactions with {FoShi.name}, I know that he would never joke about stuff like this. If he's saying this, he's serious."
-nathan: “Like I said, monsters aren’t real. Nobody’s believed that since they were, like, five! Or, wait… don’t tell me…”
+set {Minerva.minerva_outline} = true
+Minerva (Angry): "Why are you being an asshole?! From my interactions with {FoShi.name}, I know that he would never joke about stuff like this. If he's saying this, he's serious."
+set {Nathan.nathan_outline} = true
+Nathan (Happy): “Like I said, monsters aren’t real. Nobody’s believed that since they were, like, five! Or, wait… don’t tell me…”
+set {Nathan.nathan_outline} = false
 [i]Nathan’s eyes widen with mock surprise. His hands fly up to cover his mouth as he lets out a gasp.[/i]
-nathan: “You think monsters are real?”
+set {Nathan.nathan_outline} = true
+Nathan: “You think monsters are real?”
+set {Nathan.nathan_outline} = false
 [i]{Minerva.name} walks up to {Nathan.name} and slaps him on the cheek.[/i]
 [i]Everyone goes silent. Nobody speaks for a good ten seconds.[/i]
 - Side with {Minerva.name}
-	Player: "You can't just say stuff like that when he's clearly being serious."
-	nathan: “Yo, you’re seriously siding with her? She just fucking slapped me for no reason!”
-	Minerva: "You were being an asshole."
+	set {player_outline} = true
+	Player (Angry): "You can't just say stuff like that when he's clearly being serious."
+	set {Nathan.nathan_outline} = true
+	Nathan (Angry): “Yo, you’re seriously siding with her? She just fucking slapped me for no reason!”
+	set {Minerva.minerva_outline} = true
+	Minerva (Angry): "You were being an asshole."
+	set {Minerva.minerva_outline} = false
 - Side with {Nathan.name}
-	Player: "You can't just slap people like that."
-	Minerva: "But he was being an asshole! Can't you see that {FoShi.name} is clearly scared of something, and {Nathan.name} is making fun of that!"
+	set {player_outline} = true
+	Player (Angry): "You can't just slap people like that."
+	set {Minerva.minerva_outline} = true
+	Minerva (Angry): "But he was being an asshole! Can't you see that {FoShi.name} is clearly scared of something, and {Nathan.name} is making fun of that!"
+	set {Minerva.minerva_outline} = false
 - Say nothing
 [i]{Minerva.name} scoffs and walks away to look for a first aid kit.[/i]
-FoShi: “My friends, I would not deceive you. There is a monster roaming around. It pains me that you do not believe me.”
-“Yeah, yeah, whatever bro.”
+set {FoShi.foshi_outline} = true
+FoShi (Scared): “My friends, I would not deceive you. There is a monster roaming around. It pains me that you do not believe me.”
+set {Nathan.nathan_outline} = true
+Nathan (Confused): “Yeah, yeah, whatever bro.”
+set {Nathan.nathan_outline} = false
 [i]{Minerva.name} gets back with the first aid and looks over {FoShi.name} and {Silas.name} for any injuries[/i]
+set {Silas.silas_outline} = true
 Silas (Happy): "I'm glad that I found {FoShi.name} so soon. I don't know what could have happened to him if he'd been out there for much longer."
+set {Minerva.minerva_outline} = true
 Minerva (Happy): "I'm thankful as well. I'm also glad that neither of you have any injuries."
+set {Minerva.minerva_outline} = false
 [i]{Minerva.name} leaves to put the first aid kit away. {Nathan.name} scoffs and walks off. {Silas.name} and {FoShi.name} both go off to somewhere in the building.[/i]

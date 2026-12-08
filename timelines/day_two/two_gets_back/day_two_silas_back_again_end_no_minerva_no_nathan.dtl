@@ -1,9 +1,10 @@
 [i]There is a frantic knocking on the front door just after the sun lowers over the horizon. You look outside to see {Silas.name} and {FoShi.name} standing just outside. You let them in.[/i]
 [i]{Silas.name} rushes into the hall, clearly anxious to be back, and glad that he's not outside anymore. {FoShi.name} follows, moving slower and more carefully.[/i]
 set {foshi_outline} = true
-FoShi: "My friend, I found Brother {Silas.name}. Indeed, that fills my heart with joy. I found him in a nearby grocery store."
+FoShi (Happy): "My friend, I found Brother {Silas.name}. Indeed, that fills my heart with joy. I found him in a nearby grocery store."
 set {silas_outline} = true
 Silas (Scared): "There was this huge monster that was chasing me, it had to be at least 8 feet tall or something, it was massive! It was super pale and like a horse or some other animal, I don't know, I didn't get a good look at it before running away."
+Silas (Scared): "It was fucking terrifying... it had some human faces that kept looking at me."
 set {foshi_outline} = true
 FoShi (Happy): “Regardless of the existence of the monster, I am relieved to have found you so soon, Silas. It is better for us all to be united than separated.”
 set {foshi_outline} = false

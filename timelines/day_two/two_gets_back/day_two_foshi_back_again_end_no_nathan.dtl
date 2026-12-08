@@ -2,16 +2,29 @@
 [i]{FoShi.name} walks through the doorway. His posture is upright, his steps confident, but his eyes shiftily dart around the lobby as if he is agitated.[/i]
 [i]{Silas.name} follows, out of breath.[/i]
 [i]{Minerva.name} comes over quickly at the arrival of the two.[/i]
-FoShi: “My friends. Brother {Silas.name} has informed me my presence is welcome. Indeed, that fills my heart with joy.”
-Silas: "I found him in a nearby grocery store. He was really scared when I found him, I think he wants to tell you why."
-FoShi: “My friends, there is a monster out there. From my sightings, it was tall—around 8 feet tall—and pale as the moon. It was shaped like a horse but without hair and with human-like features.”
+set {FoShi.foshi_outline} = true
+FoShi (Happy): “My friends. Brother {Silas.name} has informed me my presence is welcome. Indeed, that fills my heart with joy.”
+set {Silas.silas_outline} = true
+Silas (Shock): "I found him in a nearby grocery store. He was really scared when I found him, I think he wants to tell you why."
+set {FoShi.foshi_outline} = true
+FoShi (Scared): “My friends, there is a monster out there. From my sightings, it was tall—around 8 feet tall—and pale as the moon. It was shaped like a horse but without hair and with human-like features.”
+set {FoShi.foshi_outline} = false
 [i]{Minerva.name} gasps.[/i]
-Minerva: "That's horrible! How did you get away?"
-FoShi: "I was lucky. {Silas.name} came to my assistance right in time. The monster left just as he arrived."
-Minerva: "Thank goodness {Silas.name} showed up right in time."
+set {Minerva.minerva_outline} = true
+Minerva (Scared): "That's horrible! How did you get away?"
+set {FoShi.foshi_outline} = true
+FoShi (Sad): "I was lucky. {Silas.name} came to my assistance right in time. The monster left just as he arrived."
+set {Minerva.minerva_outline} = true
+Minerva (Shock): "Thank goodness {Silas.name} showed up right in time."
+set {Minerva.minerva_outline} = false
 [i]{Minerva.name} walks away to look for a first aid kit.[/i]
-FoShi: “My friends, I would not deceive you. There is a monster roaming around. It pains me that you do not believe me.”
+set {FoShi.foshi_outline} = true
+FoShi (Sad): “My friends, I would not deceive you. There is a monster roaming around. I feel that you do not believe me, and it pains me.”
+set {FoShi.foshi_outline} = false
 [i]{Minerva.name} gets back with the first aid and looks over {FoShi.name} and {Silas.name} for any injuries[/i]
+set {Silas.silas_outline} = true
 Silas (Happy): "I'm glad that I found {FoShi.name} so soon. I don't know what could have happened to him if he'd been out there for much longer."
+set {Minerva.minerva_outline} = true
 Minerva (Happy): "I'm thankful as well. I'm also glad that neither of you have any injuries."
+set {Minerva.minerva_outline} = false
 [i]{Minerva.name} leaves to put the first aid kit away. {Silas.name} and {FoShi.name} both go off to somewhere in the building.[/i]
