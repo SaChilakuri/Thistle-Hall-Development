@@ -69,7 +69,6 @@ func display_learnt_info(memory_code: int):
 	learnt_label.visible = true
 	learnt_label.text = "You have learnt " + learnt_mem_instance.get_description().to_lower() + ": " + learnt_mem_instance.get_value()
 	audio.play()
-	slide_label_up()
 	learnt_label_timer.start()
 
 func _on_label_timer_timeout() -> void:
@@ -79,7 +78,7 @@ func _on_label_timer_timeout() -> void:
 	# None
 	# Returns:
 	# None
-	slide_label_down()
+	learnt_label.visible = false
 	if num_learnable == 0:
 		emit_signal("all_memories_learnt")
 
@@ -91,12 +90,3 @@ func _update_memories_to_learn_label():
 	# Returns:
 	# None
 	num_learnable_label.text = "Memories left to learn: " + str(num_learnable)
-
-func slide_label_up():
-	learnt_label.position.y = 700
-	while learnt_label.position.y > 569.0:
-		learnt_label.position.y -= 1
-
-func slide_label_down():
-	while learnt_label.position.y < 700:
-		learnt_label.position.y += 1

@@ -2,6 +2,13 @@
 
 [ext_resource type="Script" uid="uid://dbuu2ncihl8hm" path="res://scripts/puzzle scripts/puzzle_manager.gd" id="1_4lwn6"]
 [ext_resource type="PackedScene" uid="uid://cif3l7ue2lhfy" path="res://scenes/puzzle scenes/Puzzle_Tutorial.tscn" id="2_l5xug"]
+[ext_resource type="FontFile" uid="uid://dc17sxwwesuaq" path="res://assets/font/monogram.ttf" id="2_rwxtj"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eix6e"]
+bg_color = Color(0.1254902, 0.23529412, 0.3372549, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fbebc"]
+bg_color = Color(0.1254902, 0.23529412, 0.3372549, 1)
 
 [node name="puzzle_manager" type="Node2D" unique_id=554286022]
 script = ExtResource("1_4lwn6")
@@ -10,20 +17,30 @@ script = ExtResource("1_4lwn6")
 autostart = true
 
 [node name="count_label" type="Label" parent="." unique_id=927422275]
-offset_left = -561.0
-offset_top = -305.0
-offset_right = -128.0
-offset_bottom = -217.0
-theme_override_font_sizes/font_size = 32
-text = "Puzzle Count: "
+z_index = 10
+offset_left = 192.0
+offset_top = -324.0
+offset_right = 576.0
+offset_bottom = -260.0
+theme_override_fonts/font = ExtResource("2_rwxtj")
+theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBoxFlat_eix6e")
+text = "Puzzles: 1/5"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="timer_label" type="Label" parent="." unique_id=33226280]
-offset_left = -561.0
-offset_top = -259.0
-offset_right = -128.0
-offset_bottom = -171.0
-theme_override_font_sizes/font_size = 32
-text = "Time Remaining:"
+z_index = 10
+offset_left = -576.0
+offset_top = -324.0
+offset_right = -112.0
+offset_bottom = -260.0
+theme_override_fonts/font = ExtResource("2_rwxtj")
+theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBoxFlat_fbebc")
+text = "Time Remaining: 000"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=427628826]
 

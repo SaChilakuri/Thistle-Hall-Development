@@ -7,7 +7,8 @@ const PUZZLE_SCENE = preload("uid://bpychkfoh1utj")
 @onready var tutorial: CanvasLayer = $Tutorial
 signal puzzles_solved
 signal puzzles_failed
-var puzzles_left = 5
+var total_puzzles = 5
+var num_puzzles = 1
 var time = 120
 var new_puzzle
 var tutorial_puzzle = GameManager.tutorial_puzzle
@@ -20,7 +21,6 @@ func _ready() -> void:
 	count_label.visible = false
 	if tutorial_puzzle:
 		tutorial.visible = true
-		time = 200
 	else:
 		_next_puzzle()
 
@@ -32,12 +32,12 @@ func _process(_delta: float) -> void:
 			_next_puzzle()
 	else:
 		timer_label.text = "Time Remaining: " + str(time)
-		count_label.text = "Puzzles Remaining: " + str(puzzles_left)
+		count_label.text = "Puzzles: " + str(num_puzzles) + "/" + str(total_puzzles)
 
 		# If player jumps, remove 5 seconds from the timer
 		if Input.is_action_just_pressed("click"):
-			if time >= 5:
-				time -= 5
+			if time >= 15:
+				time -= 15
 
 func _next_puzzle():
 	# Purpose:
@@ -48,7 +48,7 @@ func _next_puzzle():
 	# None
 	timer_label.visible = true
 	count_label.visible = true
-	if puzzles_left >= 0:
+	if num_puzzles < total_puzzles:
 		new_puzzle = PUZZLE_SCENE.instantiate()
 		new_puzzle.connect("puzzle_complete", _on_puzzle_complete)
 		add_child(new_puzzle)
@@ -61,7 +61,9 @@ func _on_puzzle_complete():
 	# None
 	# Returns:
 	# None
-	if puzzles_left <= 0:
+	print(num_puzzles)
+	print(total_puzzles)
+	if num_puzzles >= total_puzzles - 1:
 		print('finished!')
 		emit_signal("puzzles_solved")
 		if tutorial_puzzle:
@@ -70,7 +72,7 @@ func _on_puzzle_complete():
 		count_label.visible = false
 		timer.stop()
 	else:
-		puzzles_left -= 1
+		num_puzzles += 1
 		_next_puzzle.call_deferred()
 	
 func _on_timer_timeout() -> void:
