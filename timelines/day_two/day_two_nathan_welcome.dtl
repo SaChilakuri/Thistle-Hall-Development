@@ -1,106 +1,207 @@
-A knocking comes at the front door, quick and without pause. You open the door.
-Outside stands a man with blonde hair, his posture slant and a smirk on his face.
+[i]A knocking comes at the front door, quick and without pause. You look through the peephole.[/i]
+[i]Outside stands a man with blonde hair, his posture slant and a smirk on his face.[/i]
+[i]You sigh and open the door. You can always turn him down, but you probably should at least hear him out.[/i]
+set {Nathan.nathan_outline} = true
 Nathan (Default): "Yo!"
-He flicks a pair of finger guns at you.
-Nathan (Default): You look like you need a charming young man to spruce up these dorms. Lucky for you…
-He points at himself with his thumbs.
-Nathan (Default): I happen to be a charming young man in need of residence.
+set {Nathan.nathan_outline} = false
+[i]He flicks a pair of finger guns at you.[/i]
+set {Nathan.nathan_outline} = true
+Nathan (Default): "You look like you need a charming young man to spruce up these dorms. Lucky for you…"
+set {Nathan.nathan_outline} = false
+[i]He points at himself with his thumbs.[/i]
+set {Nathan.nathan_outline} = true
+Nathan (Default): "I happen to be a charming young man in need of residence."
+set {Nathan.nathan_outline} = false
 label Invite Choice
-- You? Charming?
-	The man clicks his tongue.
+- "You? Charming?" | [if {Timeline_Managment.nathan_charming_asked} == false] [else="hide"]
+	set {player_outline} = true
+	Player (Confused): "You? Charming?"
+	set {player_outline} = false
+	[i]The man clicks his tongue.[/i]
+	set {Nathan.nathan_outline} = true
 	Nathan (Angry): Are your eyes wasted, buddy? Look at me!
-	The man gestures at his body and holds up his hair with his hand.
+	set {Nathan.nathan_outline} = false
+	[i]The man gestures at his body and holds up his hair with his hand.[/i]
+	set {Nathan.nathan_outline} = true
 	Nathan (Default): I am the embodiment of charm.
+	set {player_outline} = true
 	Player: … Right…
+	set {player_outline} = false
+	set {Timeline_Managment.nathan_charming_asked} = true
 	jump Invite Choice
-- Sure, come on in.
-	Nathan (Default): Much obliged, big dawg.
-	The man enters the lobby, nodding to himself as he takes in the room.
-	Nathan (Default): Not bad, not bad. I suppose it’s suitable for me.
-	You close the door and approach the man.
+- "Sure, come on in."
+	set {player_outline} = true
+	Player (Default): "Sure, come on in."
+	set {Nathan.nathan_outline} = true
+	Nathan (Default): "Much obliged, big dawg."
+	set {Nathan.nathan_outline} = false
+	[i]The man enters the lobby, nodding to himself as he takes in the room.[/i]
+	set {Nathan.nathan_outline} = true
+	Nathan (Default): "Not bad, not bad. I suppose it’s suitable for me."
+	set {Nathan.nathan_outline} = false
+	[i]You close the door and approach the man.[/i]
 	set {Nathan.turned_away} = false
-- Go away.
-	The man scoffs.
-	Nathan (Angry): Go away? Really? Jeez, you really gotta return those eyes of yours. Can’t you see my greatness?
-	Player (Default): Just leave.
-	The man turns around, waving dismissively at you.
-	Nathan (Angry): Whatever bro!
-	He walks away. You close the door.
+- "Go away."
+	set {player_outline} = true
+	Player (Angry): "Go away."
+	set {player_outline} = false
+	[i]The man scoffs.[/i]
+	set {Nathan.nathan_outline} = true
+	Nathan (Angry): "Go away? Really? Jeez, you really gotta return those eyes of yours. Can’t you see my greatness?"
+	set {player_outline} = true
+	Player (Angry): "Just leave."
+	set {player_outline} = false
+	[i]The man turns around, waving dismissively at you.[/i]
+	set {Nathan.nathan_outline} = true
+	Nathan (Angry): "Whatever bro!"
+	set {Nathan.nathan_outline} = false
+	[i]He walks away. You close the door.[/i]
 	set {Nathan.turned_away} = true
 if {Nathan.turned_away} == false:
 	label Welcome Questions
-	- Who are you? | [if {Timeline_Managment.Nathan_who_asked} == false]
-		The man turns to you with a smirk.
-		Nathan (Default): Me? I’m {Nathan.name}. You can just call me Nate—actually, don’t. Just {Nathan.name}.
-		Player (Default): Why can’t I call you Nate?
-		{Nathan.name} snorts. He stares at you arrogantly.
-		Nathan (Default): ‘Cause we’re not close like that, dunce.
-		- Wow, you're an asshole, huh?
-			{Nathan.name} smirks.
-			Nathan (Default): Maybe, but at least I’m a charming one. You, on the other hand?
-			He lets his sentence go unfinished, opting instead to look you up and down.
-		- What’s with the attitude, dude? I’m just asking.
-			{Nathan.name} scowls briefly before his expression softens.
-			Nathan (Default): Nah, you’re right. My fault bro.
+	- "Who are you?" | [if {Timeline_Managment.Nathan_who_asked} == false]
+		set {player_outline} = true
+		Player: "Who are you?"
+		set {player_outline} = false
+		[i]The man turns to you with a smirk.[/i]
+		set {Nathan.nathan_outline} = true
+		Nathan (Default): "Me? I’m {Nathan.name}. You can just call me Nate—actually, don’t. Just {Nathan.name}."
+		set {player_outline} = true
+		Player (Default): "Why can’t I call you Nate?"
+		set {player_outline} = false
+		[i]{Nathan.name} snorts. He stares at you arrogantly.[/i]
+		set {Nathan.nathan_outline} = true
+		Nathan (Default): "‘Cause we’re not close like that, dunce."
+		set {Nathan.nathan_outline} = false
+		- "Wow, you're an asshole, huh?"
+			set {player_outline} = true
+			Player: "Wow, you're an asshole, huh?"
+			set {player_outline} = false
+			[i]{Nathan.name} smirks.[/i]
+			set {Nathan.nathan_outline} = true
+			Nathan (Happy): "Maybe, but at least I’m a charming one. You, on the other hand?"
+			set {Nathan.nathan_outline} = false
+			[i]He lets his sentence go unfinished, opting instead to look you up and down.[/i]
+		- "What’s with the attitude, dude? I’m just asking."
+			set {player_outline} = true
+			Player (Confused): "What’s with the attitude, dude? I’m just asking."
+			set {player_outline} = false
+			[i]{Nathan.name} scowls briefly before his expression softens.[/i]
+			set {Nathan.nathan_outline} = true
+			Nathan (Default): "Nah, you’re right. My fault bro."
+			set {Nathan.nathan_outline} = false
 		[signal arg="4000"]
 		set {Timeline_Managment.Nathan_who_asked} = true
 		jump Welcome Questions
-	- What do you like to do? | [if {Timeline_Managment.Nathan_hobbies_asked} == false]
-		Nathan (Default): Watching plays, acting in plays. Gardening.
-		{Nathan.name} notices your surprised look. He scoffs.
-		Nathan (Angry): What? You think I’m lying? I’ll have you know, my last play was a massive success. I played my role with passion, alright?
+	- "What do you like to do?" | [if {Timeline_Managment.Nathan_hobbies_asked} == false]
+		set {player_outline} = true
+		Player: "What do you like to do?"
+		set {Nathan.nathan_outline} = true
+		Nathan (Default): "Watching plays, acting in plays. Gardening."
+		set {Nathan.nathan_outline} = false
+		[i]{Nathan.name} notices your surprised look. He scoffs.[/i]
+		set {Nathan.nathan_outline} = true
+		Nathan (Angry): "What? You think I’m lying? I’ll have you know, my last play was a massive success. I played my role with passion, alright?"
+		set {Nathan.nathan_outline} = false
 		label Last Play
-		- I believe you. | [if {Timeline_Managment.Nathan_acting_believed} == false]
-			{Nathan.name} shoots you a smile.
-			Nathan (Happy): Hey, thanks man. You know, you’re not half-bad. I could see you maybe being my subordinate in the future.
-			Player (Default): Is that supposed to be a compliment?
-			{Nathan.name} grins.
-			Nathan (Happy): Of course, you dunce. You should be honored that I think so highly of you.
-			Player (Default): ... Okay
+		- "I believe you." | [if {Timeline_Managment.Nathan_acting_believed} == false]
+			set {player_outline} = true
+			Player: "I believe you."
+			set {player_outline} = false
+			[i]{Nathan.name} shoots you a smile.[/i]
+			set {Nathan.nathan_outline} = true
+			Nathan (Happy): "Hey, thanks man. You know, you’re not half-bad. I could see you maybe being my subordinate in the future."
+			set {player_outline} = true
+			Player (Default): "Is that supposed to be a compliment?"
+			set {player_outline} = false
+			[i]{Nathan.name} grins.[/i]
+			set {Nathan.nathan_outline} = true
+			Nathan (Happy): "Of course, you dunce. You should be honored that I think so highly of you."
+			set {player_outline} = true
+			Player (Default): "... Okay"
+			set {player_outline} = false
 			set {Timeline_Managment.Nathan_acting_believed} = true
 			jump Last Play
-		- What play did you act in? | [if {Timeline_Managment.Nathan_play_asked} == false]
-			{Nathan.name} sighs wistfully, looking off into the distance.
-			Nathan (Sad): Mutes and Blinds\: The Last Blind. Great play. Amazing performance from me as the Last Blind. A shame everyone disappeared mid-play.
-			Player (Shock): Everyone? Actors and audience?
-			{Nathan.name} nods. A small smile tugs at the corner of his lips.
-			Nathan (Default): Everyone. I kept acting, of course—as the last blind in a world of mutes, how could I know if anyone was around me?
-			Nathan (Sad): I imagine it must’ve been a funny sight; me, acting alone on the stage…
-			He laughs, but there isn’t much substance in it.
+		- "What play did you act in?" | [if {Timeline_Managment.Nathan_play_asked} == false]
+			set {player_outline} = true
+			Player: "What play did you act in?"
+			set {player_outline} = false
+			[i]{Nathan.name} sighs wistfully, looking off into the distance.[/i]
+			set {Nathan.nathan_outline} = true
+			Nathan (Sad): "Mutes and Blinds\: The Last Blind. Great play. Amazing performance from me as the Last Blind. A shame everyone disappeared mid-play."
+			set {player_outline} = true
+			Player (Shock): "Everyone? Actors and audience?"
+			set {player_outline} = false
+			[i]{Nathan.name} nods. A small smile tugs at the corner of his lips.[/i]
+			set {Nathan.nathan_outline} = true
+			Nathan (Default): "Everyone. I kept acting, of course—as the last blind in a world of mutes, how could I know if anyone was around me?"
+			Nathan (Sad): "I imagine it must’ve been a funny sight; me, acting alone on the stage…"
+			set {Nathan.nathan_outline} = false
+			[i]He laughs, but there isn’t much substance in it.[/i]
 			set {Timeline_Managment.Nathan_play_asked} = true
 			jump Last Play
 		set {Timeline_Managment.Nathan_hobbies_asked} = true
 		jump Welcome Questions
-	- Where are you from? | [if {Timeline_Managment.Nathan_where_from_asked} == false]
-		{Nathan.name} sighs, his eyes taking on a cloudy feature as he reminisces.
-		Nathan (Default): I was hanging ‘round with this group over East up ‘til a few days ago.
-		Nathan (Angry): During dinner, some guy spilled his potato soup on my book. Pissed me off so I took my leave.
-		Player (Default): What book was it?
-		Nathan (Default): {Nathan.fav_book}. Great book, and an even greater musical. My favorite book of all time, actually.
-		{Nathan.name} sighs, shaking his head woefully.
-		Nathan (Sad): Wish I could get another copy.
-		Nathan (Angry): Man, fuck that guy! Who told him to go around spilling potato soup on other peoples’ books?
-		{Nathan.name} scowls, clearly angry. He continues to mutter curses under his breath.
+	- "Where are you from?" | [if {Timeline_Managment.Nathan_where_from_asked} == false]
+		set {player_outline} = true
+		Player: "Where are you from?"
+		set {player_outline} = false
+		[i]{Nathan.name} sighs, his eyes taking on a cloudy feature as he reminisces.[/i]
+		set {Nathan.nathan_outline} = true
+		Nathan (Default): "I was hanging ‘round with this group over East up ‘til a few days ago."
+		Nathan (Angry): "During dinner, some guy spilled his potato soup on my book. Pissed me off so I took my leave."
+		set {player_outline} = true
+		Player (Default): "What book was it?"
+		set {Nathan.nathan_outline} = true
+		Nathan (Default): "{Nathan.fav_book}. Great book, and an even greater musical. My favorite book of all time, actually."
+		set {Nathan.nathan_outline} = false
+		[i]{Nathan.name} sighs, shaking his head woefully.[/i]
+		set {Nathan.nathan_outline} = true
+		Nathan (Sad): "Wish I could get another copy."
+		Nathan (Angry): "Man, fuck that guy! Who told him to go around spilling potato soup on other peoples’ books?"
+		set {Nathan.nathan_outline} = false
+		[i]{Nathan.name} scowls, clearly angry. He continues to mutter curses under his breath.[/i]
 		[signal arg="4001"]
 		set {Timeline_Managment.Nathan_where_from_asked} = true
 		jump Welcome Questions
-	- What have you been doing recently? | [if {Timeline_Managment.Nathan_doing_since_asked} == false]
-		Nathan (Default): Been group hopping. No one vibey enough for me to stay long.
-		{Nathan.name} pauses, as if remembering something.
-		Nathan (Default): Well, actually, there was this one guy named Zyrin. Always wore a red bandana with a banana logo on it.
-		Nathan (Sad): He was chill enough, but he disappeared one day. After that I started group hopping.
+	- "What have you been doing recently?" | [if {Timeline_Managment.Nathan_doing_since_asked} == false]
+		set {player_outline} = true
+		Player: "What have you been doing recently?"
+		set {Nathan.nathan_outline} = true
+		Nathan (Default): "Been group hopping. No one vibey enough for me to stay long."
+		set {Nathan.nathan_outline} = false
+		[i]{Nathan.name} pauses, as if remembering something.[/i]
+		set {Nathan.nathan_outline} = true
+		Nathan (Default): "Well, actually, there was this one guy named Zyrin. Always wore a red bandana with a banana logo on it."
+		Nathan (Sad): "He was chill enough, but he disappeared one day. After that I started group hopping."
+		set {Nathan.nathan_outline} = false
 		set {Timeline_Managment.Nathan_doing_since_asked} = true
 		jump Welcome Questions
-	- What did you do before everything happened? | [if {Timeline_Managment.Nathan_doing_before_asked} == false]
-		Nathan (Default): Nothing much, really. Went to school, practiced my acting, managed my garden. All that boring stuff.
-		Player (Default): You had a garden?
-		{Nathan.name}’s eyes shine. He grins arrogantly.
-		Nathan (Happy): Oh yeah I had a garden. Greatest one in my hometown. Seventy-two different kinds of plants, all growing in harmony.
-		Player (Default): So you’re like a gardening genius then?
-		{Nathan.name} snorts. His head tilts upwards.
-		Nathan (Happy): Genius? Nah, I’m more than a genius. Even savant is barely qualified to describe me.
-		Player: … Alright.
+	- "What did you do before everything happened?" | [if {Timeline_Managment.Nathan_doing_before_asked} == false]
+		set {player_outline} = true
+		Player: "What did you do before everything happened?"
+		set {Nathan.nathan_outline} = true
+		Nathan (Default): "Nothing much, really. Went to school, practiced my acting, managed my garden. All that boring stuff."
+		set {player_outline} = true
+		Player (Default): "You had a garden?"
+		set {player_outline} = false
+		[i]{Nathan.name}’s eyes shine. He grins arrogantly.[/i]
+		set {Nathan.nathan_outline} = true
+		Nathan (Happy): "Oh yeah I had a garden. Greatest one in my hometown. Seventy-two different kinds of plants, all growing in harmony."
+		set {player_outline} = true
+		Player (Default): "So you’re like a gardening genius then?"
+		set {player_outline} = false
+		[i]{Nathan.name} snorts. His head tilts upwards.[/i]
+		set {Nathan.nathan_outline} = true
+		Nathan (Happy): "Genius? Nah, I’m more than a genius. Even savant is barely qualified to describe me."
+		set {player_outline} = true
+		Player: "… Alright."
 		set {Timeline_Managment.Nathan_doing_before_asked} = true
 		jump Welcome Questions
-	- Welcome in.
-		IF MINERVA IS HERE, JUMP TO MINERVA+NATHAN MEETING. OTHERWISE, IDK, DO SOMETHING.
+	- "Welcome in."
+		set {player_outline} = true
+		Player (Happy): "Welcome in."
+		set {Nathan.nathan_outline} = true
+		Nathan (Happy): "Aw hell yeah man! You're a real lifesaver!"
+		set {Nathan.nathan_outline} = false
+		Nathan: [i]{Nathan.name} plops down into one of the chairs in the lobby and proceeds to make himself comfortable.[/i]

@@ -144,6 +144,7 @@ variables={
 "foshi_where_from1_1": 0.0,
 "foshi_who1_1": 0.0,
 "minerva_day_2_leave": false,
+"nathan_charming_asked": false,
 "nathan_day_2_let_in": false,
 "player_kick_out_opinion1_2": 0.0
 },

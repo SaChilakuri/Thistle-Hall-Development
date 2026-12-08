@@ -1,48 +1,94 @@
-You enter the Thistle Hall garden. The glass roof is broken, letting in sunlight and fresh air. The walls are old but sturdy.
-Rows of plots line the ground, most empty, though some have small sprouts peeking through the earth.
-{Nathan.name} kneels beside a plot, running his hands through the dirt. A trowel and a pile of seed packets are beside him.
-He seems different, almost a new person entirely. Calmer.
-Player (Default): What are you doing?
-Nathan (Default): Check out the garden. This soul is excellent!
-{Nathan.name} turns around at the sound of your voice. His eyes are glowing with a child-like innocence, excited and bright.
-A lopsided grin hangs on his lips. He holds up a pile of dirt.
-Nathan (Happy): Look at the color of it! Absolutely gorgeous—and look at how it crumbles!
-{Nathan.name} sifts through the dirt with his fingers. It turns into crumbly chunks.
-You can see a few worms crawling over and between the chunks. Seeing the worms, {Nathan.name}’s eyes shimmer.
-Nathan (Happy): And these worms! So many, and so fat too. This soil is totally excellent. I could grow food for a thousand people in this soil.
-Player (Default): Really? It looks like regular dirt to me… and a thousand people? You’re exaggerating.
-Nathan (Happy): Oh, it’s one-hundred percent good soil. Come on, look! This color, this texture, the worms…
-{Nathan.name} sighs in admiration, gazing at the soil… lovingly? After a split second, he straightens.
-Remember his claim, he smiles sheepishly. He scratches his nose, leaving a splotch of dirt on the tip.
-Nathan (Default): Alright, yeah, one thousand people is a lot… but I could definitely do one hundred!
-Player (Default): …
-Nathan (Default): Okay, maybe ten. But still, for the size of this garden? That’s incredible! Do you know what happened to this soil?
+[i]You enter the Thistle Hall garden. The glass roof is broken, letting in sunlight and fresh air. The walls are old but sturdy.[/i]
+[i]Rows of plots line the ground, most empty, though some have small sprouts peeking through the earth.[/i]
+[i]{Nathan.name} kneels beside a plot, running his hands through the dirt. A trowel and a pile of seed packets are beside him.[/i]
+[i]He seems different, almost a new person entirely. Calmer.[/i]
+set {player_outline} = true
+Player (Default): "What are you doing?"
+set {Nathan.nathan_outline} = true
+Nathan (Happy): "Check out the garden. This soul is excellent!"
+set {Nathan.nathan_outline} = false
+[i]{Nathan.name} turns around at the sound of your voice. His eyes are glowing with a child-like innocence, excited and bright.[/i]
+[i]A lopsided grin hangs on his lips. He holds up a pile of dirt.[/i]
+set {Nathan.nathan_outline} = true
+Nathan (Happy): "Look at the color of it! Absolutely gorgeous—and look at how it crumbles!"
+set {Nathan.nathan_outline} = false
+[i]{Nathan.name} sifts through the dirt with his fingers. It turns into crumbly chunks.[/i]
+[i]You can see a few worms crawling over and between the chunks. Seeing the worms, {Nathan.name}’s eyes shimmer.[/i]
+set {Nathan.nathan_outline} = true
+Nathan (Happy): "And these worms! So many, and so fat too. This soil is totally excellent. I could grow food for a thousand people in this soil."
+set {player_outline} = true
+Player (Default): "Really? It looks like regular dirt to me… and a thousand people? You’re exaggerating."
+set {Minerva.minerva_outline} = true
+Nathan (Happy): "Oh, it’s one-hundred percent good soil. Come on, look! This color, this texture, the worms…"
+set {Minerva.minerva_outline} = false
+[i]{Nathan.name} sighs in admiration, gazing at the soil… lovingly? After a split second, he straightens.[/i]
+[i]Remember his claim, he smiles sheepishly. He scratches his nose, leaving a splotch of dirt on the tip.[/i]
+set {Nathan.nathan_outline} = true
+Nathan (Happy): "Alright, yeah, one thousand people is a lot… but I could definitely do one hundred!"
+set {player_outline} = true
+Player (Confused): "…"
+set {Nathan.nathan_outline} = true
+Nathan (Confused): "Okay, maybe ten."
+Nathan (Happy): "But still, for the size of this garden? That’s incredible! Do you know what happened to this soil?"
+set {Nathan.nathan_outline} = false
 label Soil Question
-- Maybe the last gardener was really good with soil.
-	Nathan (Default): It’s possible, but I don’t see any cover crops, mulch, or anything else like that. I don’t think this can be the reason.
+- "Maybe the last gardener was really good with soil."
+	set {player_outline} = true
+	Player (Confused): "Maybe the last gardener was really good with soil."
+	set {Nathan.nathan_outline} = true
+	Nathan (Default): "It’s possible, but I don’t see any cover crops, mulch, or anything else like that. I don’t think this can be the reason."
+	set {Nathan.nathan_outline} = false
 	jump Soil Question
-- Perhaps the unharvested plants from last fall died over winter and composted.
-	Nathan (Default): I think this might be it! With the recent disaster, no one would have been around to harvest them,
-	Nathan (Default): letting the crops decompose over winter and enrich the soil.
-- Could it be the direct sunlight from the broken roof?
+- "Perhaps the unharvested plants from last fall died over winter and composted."
+	set {player_outline} = true
+	Player (Confused): "Perhaps the unharvested plants from last fall died over winter and composted?"
+	set {Nathan.nathan_outline} = true
+	Nathan (Happy): "I think this might be it! With the recent disaster, no one would have been around to harvest them, letting the crops decompose over winter and enrich the soil."
+	set {Nathan.nathan_outline} = false
+- "Could it be the direct sunlight from the broken roof?"
+	set {player_outline} = true
+	Player (Confused): "Could it be the direct sunlight from the broken roof?"
+	set {player_outline} = false
 	Nathan (Default): Nah, I don’t think so. In the first place, greenhouses are meant to boost plant growth.
 	Nathan (Default): Wouldn’t make much sense for this one to be worse than raw sunlight.
+	set {Nathan.nathan_outline} = false
 	jump Soil Question
-{Nathan.name} returns to his spot by the plot. He glances at his pile of seed packets.
-Extending his pointer finger and thumb, he rests his chin in the nook between the two fingers. He appears to be in contemplation.
-Nathan (Default): Now, the only question is… what do I plant in them? Hm…
-{Nathan.name} turns to you with expectant eyes.
-Nathan (Default): What do you think? What should I plant?
+[i]{Nathan.name} returns to his spot by the plot. He glances at his pile of seed packets.[/i]
+[i]Extending his pointer finger and thumb, he rests his chin in the nook between the two fingers. He appears to be in contemplation.[/i]
+set {Nathan.nathan_outline} = true
+Nathan (Default): "Now, the only question is… what do I plant in them? Hm…"
+set {Nathan.nathan_outline} = false
+[i]{Nathan.name} turns to you with expectant eyes.[/i]
+set {Nathan.nathan_outline} = true
+Nathan (Default): "What do you think? What should I plant?"
+set {Nathan.nathan_outline} = false
 - Onions
-	set {Nathan.crop_planted} = "Onions"
+	set {player_outline} = true
+	Player: "I think you should plant onions."
+	set {player_outline} = false
+	set {Nathan.crop_planted} = "onions"
 - Tomatoes
-	set {Nathan.crop_planted} = "Tomatoes"
+	set {player_outline} = true
+	Player: "I think you should plant tomatoes."
+	set {player_outline} = false
+	set {Nathan.crop_planted} = "tomatoes"
 - Carrots
-	set {Nathan.crop_planted} = "Carrots"
+	set {player_outline} = true
+	Player: "I think you should plant carrots."
+	set {player_outline} = false
+	set {Nathan.crop_planted} = "carrots"
 - Potatoes
-	set {Nathan.crop_planted} = "Potatoes"
+	set {player_outline} = true
+	Player: "I think you should plant potatoes."
+	set {player_outline} = false
+	set {Nathan.crop_planted} = "potatoes"
 - Eggplants
-	set {Nathan.crop_planted} = "Eggplants"
-Nathan (Happy): Alright! Thanks for your help. I’ll get to planting those {Nathan.crop_planted} right away!
-{Nathan.name} turns back to the plot, picking up a seed bag and the trowel. He begins digging at the dirt. Once a large enough hole has been dug, he gingerly places one seed into the hole then carefully covers it.
-He gives the spot one final pat before beginning to dig the next hole. You leave.
+	set {player_outline} = true
+	Player: "I think you should plant eggplants."
+	set {player_outline} = false
+	set {Nathan.crop_planted} = "eggplants"
+set {Nathan.nathan_outline} = true
+Nathan (Happy): "Alright! Thanks for your help. I’ll get to planting those {Nathan.crop_planted} right away!"
+set {Nathan.nathan_outline} = false
+[i]{Nathan.name} turns back to the plot, picking up a seed bag and the trowel. He begins digging at the dirt. Once a large enough hole has been dug, he gingerly places one seed into the hole then carefully covers it.[/i]
+[i]He gives the spot one final pat before beginning to dig the next hole. You leave.[/i]
