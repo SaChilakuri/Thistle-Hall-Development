@@ -1,49 +1,98 @@
-{Minerva.name} walks into the lobby and finds you and {Nathan.name}.
-Minerva (Default): {player_name}, who is this?
-Before you get a chance to open your mouth, {Nathan.name} speaks.
-Nathan (Default): Yo! I’m {Nathan.name}, here to bring a little charm to this dingy place. Which, by the way…
-{Nathan.name} looks {Minerva.name} up and down. He turns to look at you.
-Nathan (Happy): Seems like it might be the greatest undertaking of my life. Well, no matter. These babies aren’t just to look pretty!
-{Nathan.name} flexes his biceps. There isn’t much to look at. You check {Minerva.name}’s reaction. There’s a hint of a smile on her face, but it’s faint.
-Minerva: … Alright. My name’s {Minerva.name}. I don’t appreciate you saying I have no charm, but I’ll let it slide ‘cause you’re a little funny.
-Minerva: {Minerva.name} raises her hand to fix her glasses. As she does, her sleeve falls down, revealing the edge of a scar. {Nathan.name} quirks an eyebrow.
-Nathan (Shocked): Damn girl, I didn’t have you pegged as one of those people.
-Minerva (Default): … What?
-Nathan (Default): Y’know… Wrist tattooers, dangling collar wearers, those kinda people.
-{Nathan.name} pulls his hair over his eyes.
-Nathan (Sad): Those 𝅘𝅥𝅘𝅥 tonight will be the night that I will fall for you 𝅘𝅥𝅘𝅥  people.
-{Minerva.name} scowls.
-Minerva (Angry): Dude what are you on about? What makes you think I’m like that?
-Nathan (Default): Those scars, duh. Though, they’re usually on the wrist. And smaller than what you have.
-{Nathan.name}’s eyes light up in epiphany.
-Nathan (Default): Whoa, you must be, like, hardcore as fuck then. What’d you use to make ‘em? A cleaver?
-{Minerva.name}’s gaze grows cold. She holds onto her arm, looking away.
-Minerva (Default): I didn’t make them.
-Nathan (Default): What happened, then?
-{Nathan.name} gasps, leaning in toward {Minerva.name}.
-Nathan (Default): Was it someone else? Or maybe a freak accident?
-{Minerva.name} pulls away, clearly growing uncomfortable.
-Minerva (Sad): I don’t want to talk about it.
-Nathan (Default): Oh, come on, tell me! Pleeeeeease?
-- Dude, back off. Learn to read the room.
-	{Nathan.name} turns to you, true bewilderment on his face.
-	Nathan (Default): What? Read the room? What do you mean?
-	Player (Default): Minerva’s clearly uncomfortable with sharing, so don’t force her to.
-	Nathan (Default): Oh…
-	{Nathan.name} turns to {Minerva.name}. Scratching the back of his head, he shoots her a nervous smile.
-	Nathan (Default): Sorry ‘bout that. I didn’t know you were uncomfortable. I was truly just curious…
-	{Minerva.name} relaxes slightly. You can tell she’s still on guard, but she’s much looser now.
-	Minerva (Default): Don’t worry about it. I’m going back to my room. I’ll see you guys later.
-	{Minerva.name} turns and leaves, heading back up the hallway to her room. The door shuts behind her with a soft click.
-- ...
-	Minerva (Sad): I told you, no.
-	Nathan (Happy): You know what they say about trauma\: can’t break it, can’t erase it, might as well share it!
-	Minerva (Default): I have never heard that before. Sounds stupid.
-	Nathan (Happy): Yeah, I just made it up right now. Look, I’ll be your therapist. Now, open up!
-	Minerva (Angry): No! God, don’t you know how to back off?
-	{Nathan.name} ignores her question. He places a finger to his lips, head tilted slightly.
-	Nathan (Default): What could it be, I wonder? An alcoholic parent? A stalker maybe? Or perhaps a—
-	Minerva (Angry): Shut up! Just fucking shut up!
-	{Minerva.name} whips around and storms off. The door to her room slams shut with a bang.
-	Standing in the lobby, frozen, {Nathan.name} blinks. He turns to you.
-	Nathan (Shocked): Did I say something wrong?
+[i]{Minerva.name} walks into the lobby and finds you and {Nathan.name}.[/i]
+set {Minerva.minerva_outline} = true
+Minerva (Default): "{player_name}, who is this?"
+set {Minerva.minerva_outline} = false
+[i]Before you get a chance to open your mouth, {Nathan.name} speaks.[/i]
+set {Nathan.nathan_outline} = true
+Nathan (Default): "Yo! I’m {Nathan.name}, here to bring a little charm to this dingy place. Which, by the way…"
+set {Nathan.nathan_outline} = false
+[i]{Nathan.name} looks {Minerva.name} up and down. He turns to look at you.[/i]
+set {Nathan.nathan_outline} = true
+Nathan (Happy): "Seems like it might be the greatest undertaking of my life. Well, no matter. These babies aren’t just to look pretty!"
+set {Nathan.nathan_outline} = false
+[i]{Nathan.name} flexes his biceps. There isn’t much to look at. You check {Minerva.name}’s reaction. There’s a hint of a smile on her face, but it’s faint.[/i]
+set {Minerva.minerva_outline} = true
+Minerva (Confused): "… Alright. My name’s {Minerva.name}. I don’t appreciate you saying I have no charm, but I’ll let it slide ‘cause you’re a little funny."
+set {Minerva.minerva_outline} = false
+[i]{Minerva.name} raises her hand to fix her glasses. As she does, her sleeve falls down, revealing the edge of a large scar. {Nathan.name} quirks an eyebrow.[/i]
+set {Nathan.nathan_outline} = true
+Nathan (Shocked): "Damn girl, I didn’t have you pegged as one of those people."
+set {Minerva.minerva_outline} = true
+Minerva (Default): "… What?"
+set {Nathan.nathan_outline} = true
+Nathan (Default): "Y’know… Wrist tattooers, dangling collar wearers, those kinda people."
+set {Nathan.nathan_outline} = false
+[i]{Nathan.name} pulls his hair over his eyes.[/i]
+set {Nathan.nathan_outline} = true
+Nathan (Sad): "Those 𝅘𝅥𝅘𝅥 tonight will be the night that I will fall for you 𝅘𝅥𝅘𝅥  people."
+set {Nathan.nathan_outline} = false
+[i]{Minerva.name} scowls.[/i]
+set {Minerva.minerva_outline} = true
+Minerva (Angry): "Dude what are you on about? What makes you think I’m like that?"
+set {Nathan.nathan_outline} = true
+Nathan (Default): "Those scars, duh. Though, they’re usually on the wrist. And smaller than what you have."
+set {Nathan.nathan_outline} = false
+[i]{Nathan.name}’s eyes light up in epiphany.[/i]
+set {Nathan.nathan_outline} = true
+Nathan (Default): "Whoa, you must be, like, hardcore as fuck then. What’d you use to make ‘em? A cleaver?"
+set {Nathan.nathan_outline} = false
+[i]{Minerva.name}’s gaze grows cold. She holds onto her arm, looking away.[/i]
+set {Minerva.minerva_outline} = true
+Minerva (Default): "I didn’t make them."
+set {Nathan.nathan_outline} = true
+Nathan (Default): "What happened, then?"
+set {Nathan.nathan_outline} = false
+[i]{Nathan.name} gasps, leaning in toward {Minerva.name}.[/i]
+set {Nathan.nathan_outline} = true
+Nathan (Default): "Was it someone else? Or maybe a freak accident?"
+set {Nathan.nathan_outline} = false
+[i]{Minerva.name} pulls away, clearly growing uncomfortable.[/i]
+set {Minerva.minerva_outline} = true
+Minerva (Sad): "I don’t want to talk about it."
+set {Nathan.nathan_outline} = true
+Nathan (Default): "Oh, come on, tell me! Pleeeeeease?"
+set {Nathan.nathan_outline} = false
+- "Dude, back off. Learn to read the room."
+	set {player_outline} = true
+	Player: "Dude, back off. Learn to read the room."
+	set {player_outline} = false
+	[i]{Nathan.name} turns to you, true bewilderment on his face.[/i]
+	set {Nathan.nathan_outline} = true
+	Nathan (Default): "What? Read the room? What do you mean?"
+	set {Minerva.minerva_outline} = true
+	Player (Default): "She's clearly uncomfortable with sharing, so don’t force her to."
+	set {Nathan.nathan_outline} = true
+	Nathan (Default): "Oh…"
+	set {Nathan.nathan_outline} = false
+	[i]{Nathan.name} turns to {Minerva.name}. Scratching the back of his head, he shoots her a nervous smile.[/i]
+	set {Nathan.nathan_outline} = true
+	Nathan (Sad): "Sorry ‘bout that. I didn’t know you were uncomfortable. I was truly just curious…"
+	set {Nathan.nathan_outline} = false
+	[i]{Minerva.name} relaxes slightly. You can tell she’s still on guard, but she’s much looser now.[/i]
+	set {Minerva.minerva_outline} = true
+	Minerva (Default): "Don’t worry about it. I’m going back to my room. I’ll see you guys later."
+	set {Minerva.minerva_outline} = false
+	[i]{Minerva.name} turns and leaves, heading back up the hallway to her room. The door shuts behind her with a soft click.[/i]
+- Stay Silent.
+	set {Minerva.minerva_outline} = true
+	Minerva (Sad): "I told you, no."
+	set {Nathan.nathan_outline} = true
+	Nathan (Happy): "You know what they say about trauma\: can’t break it, can’t erase it, might as well share it!"
+	set {Minerva.minerva_outline} = true
+	Minerva (Default): "I have never heard that before. Sounds stupid."
+	set {Nathan.nathan_outline} = true
+	Nathan (Happy): "Yeah, I just made it up right now. Look, I’ll be your therapist. Now, open up!"
+	set {Minerva.minerva_outline} = true
+	Minerva (Angry): "No! God, don’t you know how to back off?"
+	set {Minerva.minerva_outline} = false
+	[i]{Nathan.name} ignores her question. He places a finger to his lips, head tilted slightly.[/i]
+	set {Nathan.nathan_outline} = true
+	Nathan (Default): "What could it be, I wonder? An alcoholic parent? A stalker maybe? Or perhaps a—"
+	set {Minerva.minerva_outline} = true
+	Minerva (Angry): "Shut up! Just fucking shut up!"
+	set {Minerva.minerva_outline} = false
+	[i]{Minerva.name} whips around and storms off. The door to her room slams shut with a bang.[/i]
+	[i]Standing in the lobby, frozen, {Nathan.name} blinks. He turns to you.[/i]
+	set {Nathan.nathan_outline} = true
+	Nathan (Shocked): "Did I say something wrong?"
+	set {Nathan.nathan_outline} = false

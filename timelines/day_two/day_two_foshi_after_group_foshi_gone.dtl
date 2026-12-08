@@ -1,65 +1,109 @@
-You approach {FoShi.name}. He is leaning against a wall, head tilted toward the ceiling, staring blankly at nothing.
-His hands are limp at his side, and his eyes are unfocused and weary, dark bags hanging under them.
-As you approach, he turns his attention to you.
+[i]You approach {FoShi.name}. He is leaning against a wall, head tilted toward the ceiling, staring blankly at nothing.[/i]
+[i]His hands are limp at his side, and his eyes are unfocused and weary, dark bags hanging under them.[/i]
+[i]As you approach, he turns his attention to you.[/i]
 label Questions
-- What did you see out there? | [if {Timeline_Managment.foshi_see_outside2} == false]
-	{FoShi.name} shudders, his eyes glazing over. He seems to be recalling the past.
-	FoShi (Scared): Last night, during my sleep preparations, I saw a figure standing at the window of the convenience store.
-	FoShi (Scared): At first, I thought it was some strange shadow cast by a tree or building, but then it moved.
-	FoShi (Scared): After that, I thought it was a deer, but it was much too large to be a deer.
-	FoShi (Scared): Fearing that it might be a moose, I prepared to pack up and move. I suppose it saw me moving,
-	FoShi (Scared): Because shortly after, it scuttled away. It moved too fast to be a moose, and with an uneven gait too.
-	Player (Default): What happened after it left?
-	{FoShi.name} frowns. He scratches his head.
-	FoShi (Default): I don’t know why, but I decided to stay at the convenience store. However, I couldn’t sleep.
-	FoShi (Default): I spent the whole night awake, watching the windows. When dawn came…
-	{FoShi.name} scratches his cheek awkwardly. He reaches inside his robes and pulls out a handful of cardboard tubes,
-	Each roughly the size of a finger joint. There is a small black fuse poking out the tops of the tubes.
-	FoShi (Happy): I was occupied with making firecrackers out of cereal boxes. Have a look; I added patterns.
-	{FoShi.name} holds out the firecrackers. You peer closely.
-	You see dragon patterns, flowers, lions, and boars, all somehow exquisitely adorning the firecracker bodies.
+- "What did you see out there?" | [if {Timeline_Managment.foshi_see_outside2} == false]
+	set {player_outline} = true
+	Player (Shock): "What did you see out there?"
+	set {player_outline} = false
+	[i]{FoShi.name} shudders, his eyes glazing over. He seems to be recalling the past.[/i]
+	set {FoShi.foshi_outline} = true
+	FoShi (Scared): "Last night, during my sleep preparations, I saw a figure standing at the window of the convenience store."
+	FoShi (Scared): "At first, I thought it was some strange shadow cast by a tree or building, but then it moved."
+	FoShi (Scared): "After that, I thought it was a deer, but it was much too large to be a deer."
+	FoShi (Scared): "Fearing that it might be a moose, I prepared to pack up and move. I suppose it saw me moving, because shortly after, it scuttled away. It moved too fast to be a moose, and with an uneven gait too."
+	set {player_outline} = true
+	Player (Scared): "What happened after it left?"
+	set {player_outline} = false
+	[i]{FoShi.name} frowns. He scratches his head.[/i]
+	set {FoShi.foshi_outline} = true
+	FoShi (Default): "I don’t know why, but I decided to stay at the convenience store. However, I couldn’t sleep."
+	FoShi (Default): "I spent the whole night awake, watching the windows. When dawn came…"
+	set {FoShi.foshi_outline} = false
+	[i]{FoShi.name} scratches his cheek awkwardly. He reaches inside his robes and pulls out a handful of cardboard tubes, each roughly the size of a finger joint. There is a small black fuse poking out the tops of the tubes.[/i]
+	set {FoShi.foshi_outline} = true
+	FoShi (Happy): "I was occupied with making firecrackers out of cereal boxes. Have a look; I added patterns."
+	set {FoShi.foshi_outline} = false
+	[i]{FoShi.name} holds out the firecrackers. You peer closely.[/i]
+	[i]You see dragon patterns, flowers, lions, and boars, all somehow exquisitely adorning the firecracker bodies.[/i]
 	label firecracker questions
-	- How did you make all these patterns out of cereal boxes? | [if {Timeline_Managment.foshi_firecracker_patterns2} == false]
-		{FoShi.name} grins. His head tilts up boldly.
-		FoShi (Happy): A lot of practice and just a little bit of talent.
+	- "How did you make all these patterns out of cereal boxes?" | [if {Timeline_Managment.foshi_firecracker_patterns2} == false]
+		set {player_outline} = true
+		Player (Happy): "How did you make all these patterns out of cereal boxes?"
+		set {player_outline} = false
+		[i]{FoShi.name} grins. His head tilts up boldly.[/i]
+		set {FoShi.foshi_outline} = true
+		FoShi (Happy): "A lot of practice and just a little bit of talent."
+		set {FoShi.foshi_outline} = false
 		set {Timeline_Managment.foshi_firecracker_patterns2} = true
 		jump firecracker questions
-	- Where did you get the gunpowder and fuses for these? | [if {Timeline_Managment.foshi_gunpowder_n_fuses2} == false]
-		{FoShi.name} smirks. He reaches inside his robes and pulls out a small pack of a black powder as well as a coil of fuse.
-		FoShi (Happy): I always have them on me. I never go anywhere without my gunpowder and fuse.
+	- "Where did you get the gunpowder and fuses for these?" | [if {Timeline_Managment.foshi_gunpowder_n_fuses2} == false]
+		set {player_outline} = true
+		Player (Shock): "Where did you get the gunpowder and fuses for these?"
+		set {player_outline} = false
+		[i]{FoShi.name} smirks. He reaches inside his robes and pulls out a small pack of a black powder as well as a coil of fuse.[/i]
+		set {FoShi.foshi_outline} = true
+		FoShi (Happy): "I always have them on me. I never go anywhere without my gunpowder and fuse."
+		set {FoShi.foshi_outline} = false
 		set {Timeline_Managment.foshi_gunpowder_n_fuses2} = true
 		jump firecracker questions
-	FoShi (Default): Anyways, I spent the whole day making these until Silas found me.
+	set {FoShi.foshi_outline} = true
+	FoShi (Happy): "Anyways, I spent the whole day making these until Silas found me."
+	set {FoShi.foshi_outline} = false
 	set {Timeline_Managment.foshi_see_outside2} = true
 	jump Questions
-- What is the outside like? | [if {Timeline_Managment.foshi_outside_like2} == false]
-	{FoShi.name}’s eyes regain most of their clarity. He rubs his chin as he wracks his brain.
-	FoShi (Default): Outside, huh…
-	FoShi (Default): It is strange. Devoid of all life, civilization feels eerie. Where there should be life, there is none. Yet strangely…
-	{FoShi.name} smiles. It is the first smile out of him you have seen tonight. It seems he has fondly recalled something.
-	FoShi (Happy): You may find life where it shouldn’t be; squirrels hoarding acorns under bus stops, deer nibbling on front lawns.
-	FoShi (Happy): I have even found rabbits on sofas inside buildings.
-	{FoShi.name} pauses, his eyes taking on an enlightened quality.
-	FoShi (Default): Indeed, the world is meant for all beings, even if humans have “claimed” areas of land.
-	FoShi (Default): I see now that I was narrow-sighted… indeed, what’s ours is theirs, and what’s theirs is ours…
-	Suddenly, {FoShi.name} turns to you, eyes bright and excited.
-	He reaches inside his robes and pulls out a bottle of mulberry wine, which he shows you proudly.
-	FoShi (Happy): I found this mulberry wine in the convenience store. I think that tonight I shall drink to frogs in wells, flowers in gardens, and hermits
-	FoShi (Happy): On mountains. Across moonlight, our hearts will beat as one. Do you care to join me, friend?
-	Player (Default): Aren’t monks not supposed to drink?
-	FoShi (Default): Indeed, alcohol clouds judgement and leads to negative karma acquisition.
-	FoShi (Default): However, all nearby are friends to whom I bear only praise; no malice should arise from goodwill.
-	FoShi (Happy): Moreover, no toast is made complete without wine. So? Care to join?
-	- Yeah, sure.
+- "What is the outside like?" | [if {Timeline_Managment.foshi_outside_like2} == false]
+	set {player_outline} = true
+	Player (Confused): "What is the outside like?"
+	set {player_outline} = false
+	[i]{FoShi.name}’s eyes regain most of their clarity. He rubs his chin as he wracks his brain.[/i]
+	set {FoShi.foshi_outline} = true
+	FoShi (Default): "Outside, huh…"
+	FoShi (Default): "It is strange. Devoid of all life, civilization feels eerie. Where there should be life, there is none. Yet strangely…"
+	set {FoShi.foshi_outline} = false
+	[i]{FoShi.name} smiles. It is the first smile out of him you have seen tonight. It seems he has fondly recalled something.[/i]
+	set {FoShi.foshi_outline} = false
+	FoShi (Happy): "You may find life where it shouldn’t be; squirrels hoarding acorns under bus stops, deer nibbling on front lawns."
+	FoShi (Happy): "I have even found rabbits on sofas inside buildings."
+	set {FoShi.foshi_outline} = false
+	[i]{FoShi.name} pauses, his eyes taking on an enlightened quality.[/i]
+	set {FoShi.foshi_outline} = true
+	FoShi (Default): "Indeed, the world is meant for all beings, even if humans have “claimed” areas of land."
+	FoShi (Default): "I see now that I was narrow-sighted… indeed, what’s ours is theirs, and what’s theirs is ours…"
+	set {FoShi.foshi_outline} = false
+	[i]Suddenly, {FoShi.name} turns to you, eyes bright and excited.[/i]
+	[i]He reaches inside his robes and pulls out a bottle of mulberry wine, which he shows you proudly.[/i]
+	set {FoShi.foshi_outline} = true
+	FoShi (Happy): I found this mulberry wine in the convenience store. I think that tonight I shall drink to frogs in wells, flowers in gardens, and hermits on mountains. Across moonlight, our hearts will beat as one. Do you care to join me, friend?"
+	set {player_outline} = true
+	Player (Default): "Aren’t monks not supposed to drink?"
+	set {FoShi.foshi_outline} = true
+	FoShi (Default): "Indeed, alcohol clouds judgement and leads to negative karma acquisition."
+	FoShi (Happy): "However, all nearby are friends to whom I bear only praise; no malice should arise from goodwill."
+	FoShi (Happy): "Moreover, no toast is made complete without wine. So? Care to join?"
+	set {FoShi.foshi_outline} = false
+	- "Yeah, sure."
+		set {player_outline} = true
+		Player: "Yeah, sure."
+		set {FoShi.foshi_outline} = true
 		FoShi (Happy): Perfect! I shall prepare a bowl for you, my friend.
+		set {FoShi.foshi_outline} = false
 		set {FoShi.moonlight_drinking_accepted} = true
-	- Nah, I don't drink.
+	- "Nah, I don't drink."
+		set {player_outline} = true
+		Player: "Nah, I don't drink."
+		set {FoShi.foshi_outline} = true
 		FoShi (Default): I understand. Indeed, you have the makings of a monk. Are you interested in a bald cap?
-		You ignore his question.
+		set {FoShi.foshi_outline} = false
+		[i]You ignore his question.[/i]
 		set {FoShi.moonlight_drinking_accepted} = false
 	set {Timeline_Managment.foshi_outside_like2} = true
 	jump Questions
-- Goodbye
-	Player (Default): I have some things to do. I’ll catch you later.
-	{FoShi.name} nods, giving you a smile.
-	FoShi (Happy): Very well. I shall be out front, sitting on the welcome rock.
+- "Goodbye."
+	set {player_outline} = true
+	Player (Default): "I have some things to do. I’ll catch you later."
+	set {player_outline} = false
+	[i]{FoShi.name} nods, giving you a smile.[/i]
+	set {FoShi.foshi_outline} = true
+	FoShi (Happy): "Very well. I shall be out front, sitting on the welcome rock."
+	set {FoShi.foshi_outline} = false

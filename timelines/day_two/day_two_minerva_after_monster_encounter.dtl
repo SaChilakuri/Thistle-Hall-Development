@@ -1,20 +1,35 @@
 [i]{Minerva.name} stands off to the side of the lobby, just staring at {Silas.name} and {FoShi.name}.[/i]
 [i]As you walk up to her, she turns to face you.[/i]
+set {Minerva.minerva_outline} = true
 Minerva (Sad): "I don't even know what to say. I'm glad that he's back, but I really don't want to believe him. I had heard of some sort of monster being out there, but..."
+set {Minerva.minerva_outline} = false
 - "At least he's safe now."
-	Player (Default): "At least he's safe now."
-	Minerva: "I know. I'm really glad that he's safe."
+	set {player_outline} = true
+	Player (Happy): "At least he's safe now."
+	set {Minerva.minerva_outline} = true
+	Minerva (Happy): "I know. I'm really glad that he's safe."
+	set {Minerva.minerva_outline} = false
 - "I know, but I'm inclined to believe him."
+	set {player_outline} = true
 	Player (Sad): "I know, but I'm inclined to believe him. He seems really shaken up."
-	Minerva: "Me too. I hope that he's not lying, but if he is we might be in trouble."
-	Player: "Trouble? Why?"
-	Minerva: "I mean what if it followed him? What then?"
+	set {Minerva.minerva_outline} = true
+	Minerva (Sad): "Me too. I hope that he's not lying, but if he is we might be in trouble."
+	set {player_outline} = true
+	Player (Shock): "Trouble? Why?"
+	set {Minerva.minerva_outline} = true
+	Minerva (Scared): "I mean what if it followed him? What then?"
+	set {Minerva.minerva_outline} = false
 	[i]She's right. If it did follow them back, you all might be in big trouble, whatever this thing is.[/i]
 - "We can fight it off if it comes here."
+	set {player_outline} = true
 	Player (Happy): "We can fight it off if it comes here. We have a team here, right?
+	set {Minerva.minerva_outline} = true
 	Minerva (Sad): "..."
 	Minerva (Sad): "I really don't know. People I've talked to about it seemed scared of it, even if they were capable fighters."
+	set {Minerva.minerva_outline} = false
 [i]{Minerva.name} yawns.[/i]
+set {Minerva.minerva_outline} = true
 Minerva: "It's getting late, and I'm probably not going to sleep super well tonight."
 Minerva: "I'm going to go to bed now so I can sleep as much as I can. Have a good night."
+set {Minerva.minerva_outline} = false
 [i]{Minerva.name} leaves abruptly without giving you a chance to say anything.[/i]
