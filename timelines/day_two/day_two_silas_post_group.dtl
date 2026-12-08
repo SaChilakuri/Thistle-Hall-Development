@@ -1,50 +1,88 @@
 [i]{Silas.name} sits by himself at the dining table, reading a book. His leg bounces nervously as you walk up to him.[/i]
 [i]When you approach, he turns up from his book to look at you.[/i]
+set {Silas.silas_outline} = true
 Silas (Default): "Oh hey. I was hoping that you'd stop by to talk a little bit."
 Silas (Sad): "I'm going to go out to look for {FoShi.name} after the rain stops, and I just wanted to tell you again that I'm really sorry about making you kick him out."
+set {Silas.silas_outline} = false
 - "We'll find him."
-	Player: "We'll find him. Don't worry so much."
-	Silas: "It's hard not to worry when we have no idea where he is."
+	set {player_outline} = true
+	Player (Happy): "We'll find him. Don't worry so much."
+	set {Silas.silas_outline} = true
+	Silas (Sad): "It's hard not to worry when we have no idea where he is."
+	set {Silas.silas_outline} = false
 - "It's not your fault."
-	Player (Happy): "It's not your fault. I was the one who made the final call on it."
+	set {player_outline} = true
+	Player (Sad): "It's not your fault. I was the one who made the final call on it."
+	set {Silas.silas_outline} = true
 	Silas (Sad): "You know how I feel about this. It doesn't matter if you made the final call or not, I was the one who told you to."
+	set {Silas.silas_outline} = false
 - "Don't worry about it. It was justified."
-	Player: "Don't worry about it. It was justified. His gang were the ones who destroyed your home."
-	Silas: "You've seen it yourself, he's changed. That's why I'm going out to look for him."
+	set {player_outline} = true
+	Player (Default): "Don't worry about it. It was justified. His gang were the ones who destroyed your home."
+	set {Silas.silas_outline} = true
+	Silas (Sad): "You've seen it yourself, he's changed. That's why I'm going out to look for him."
+	set {Silas.silas_outline} = false
 - "You need to make up for it."
+	set {player_outline} = true
 	Player (Angry): "You need to make up for doing that. Good thing you're going out to look for him."
+	set {Silas.silas_outline} = true
 	Silas (Angry): "If you're going to be like that, I'm not going to talk to you."
+	set {Silas.silas_outline} = false
 	set {Silas.silas_friendship} -= 5.0
 	- "I'm sorry, I'm just stressed."
+		set {player_outline} = true
 		Player (Sad): "I'm sorry, I'm just really stressed right now."
+		set {Silas.silas_outline} = true
 		Silas (Angry): "We all are. That's not an excuse to be a jerk."
+		set {Silas.silas_outline} = false
 		[i]{Silas.name} turns away from you and refuses to interact more.[/i]
 		[end_timeline]
 	- "I'm just telling the truth."
+		set {player_outline} = true
 		Player (Default): "I'm just telling the truth."
-		Silas: "Then we don't have anything else to talk about."
+		set {Silas.silas_outline} = true
+		Silas (Angry): "Then we don't have anything else to talk about."
+		set {Silas.silas_outline} = false
 		[i]{Silas.name} turns away from you and refuses to interact more.[/i]
 		[end_timeline]
 	- "I didn't want to talk to you anyway."
+		set {player_outline} = true
 		Player (Angry): "I didn't want to talk to you anyway."
+		set {Silas.silas_outline} = true
 		Silas (Angry): "Then why did you come over here in the first place?"
+		set {Silas.silas_outline} = false
 		[i]{Silas.name} turns away from you and refuses to interact more.[/i]
 		[end_timeline]
 [i]{Silas.name} fidgets with his hands for a little bit before speaking again.[/i]
+set {Silas.silas_outline} = true
 Silas (Happy): "I also wanted to say that I'm thankful to you for providing shelter and food. I was getting a little low on supplies and I wasn't really sure where I would find more."
 Silas (Default): "I was also wondering if you know a recipe for tater tot casserole? I've been wanting to have it for a while but can't recall any."
+set {Silas.silas_outline} = false
 - "That's a midwest thing, right?" | [if {Silas.from} != "????"] [else="disable" alt_text="something"]
+	set {player_outline} = true
 	Player (Happy): "That's a midwest thing, right? Oh yeah, you're from Wisconsin. Is it good?"
+	set {Silas.silas_outline} = true
 	Silas (Happy): "Yeah, it's really good! It doesn't even need a ton of ingredients either!"
+	set {player_outline} = true
 	Player (Default): "I guess I'll have to try it out then sometime."
+	set {Silas.silas_outline} = true
 	Silas (Happy): "I'll hold you to it!"
+	set {Silas.silas_outline} = false
 	set {Silas.silas_friendship} += 5.0
 - "Why that specifically? Sounds weird."
+	set {player_outline} = true
 	Player (Default): "Why that specifically? Sounds weird. Is that like a regional dish or something?"
+	set {Silas.silas_outline} = true
 	Silas (Shock): "Yeah it is. Didn't I tell you I'm from {Silas.from}?"
+	set {Silas.silas_outline} = false
 - "Can't say that I do."
+	set {player_outline} = true
 	Player (Default): "Can't say that I do. I've never heard of tater tot casserole."
+	set {Silas.silas_outline} = true
 	Silas (Happy): "Oh, you have to try it then! It's really good!"
+	set {Silas.silas_outline} = false
 [i]The rain outside sets a low background noise for the conversation as it drifts off. Neither of you have anything more to say to each other.[/i]
+set {Silas.silas_outline} = true
 Silas (Happy): "Well, I'll let you get back to doing whatever you were doing then!"
+set {Silas.silas_outline} = false
 [i]He turns back to the book he was reading, leaving you to go about your business.[/i]

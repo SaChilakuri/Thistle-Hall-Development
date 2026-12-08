@@ -1,53 +1,97 @@
 [i]{Silas.name} stands at one of the front windows of the building, looking outside. It's dark and fog seems to be starting to roll in, so there isn't much to see.[/i]
 [i]He turns over as you walk up to him[/i]
-Silas: "Hey. I was hoping I'd get to talk to you one on one for a bit."
-Silas: "{FoShi.name} seems to be really scared. I was talking with him on our way back, and he would not stop talking about that monster that he saw."
+set {Silas.silas_outline} = true
+Silas (Default): "Hey. I was hoping I'd get to talk to you one on one for a bit."
+Silas (Sad): "{FoShi.name} seems to be really scared. I was talking with him on our way back, and he would not stop talking about that monster that he saw."
+set {Silas.silas_outline} = false
 - "I got that vibe too."
-	Player: "I got that vibe too. He seems really shaken up."
-	Silas: "I'm worried about him. He seems very serious about this monster."
+	set {player_outline} = true
+	Player (Confused): "I got that vibe too. He seems really shaken up."
+	set {Silas.silas_outline} = true
+	Silas (Sad): "I'm worried about him. He seems very serious about this monster."
+	set {Silas.silas_outline} = false
 - "Do you believe him?"
-	Player: "Do you believe him? About the monster, I mean."
-	Silas: "I get the vibe that he isn't someone who's easily shaken up. When I yelled at him last night, he was very calm about him. I believe him."
+	set {player_outline} = true
+	Player (Default): "Do you believe him? About the monster, I mean."
+	set {Silas.silas_outline} = true
+	Silas (Confused): "I get the vibe that he isn't someone who's easily shaken up. When I yelled at him last night, he was very calm about him. I believe him."
+	set {Silas.silas_outline} = false
 - "How do you know he's scared when you two haven't talked?"
-	Player: "How do you know what he's like when he's scared if the two of you haven't talked at all?"
-	Silas: "You can tell when someone is scared. It's not that difficult."
+	set {player_outline} = true
+	Player (Confused): "How do you know what he's like when he's scared if the two of you haven't talked at all?"
+	set {Silas.silas_outline} = true
+	Silas (Confused): "You can tell when someone is scared. It's not that difficult."
+	set {Silas.silas_outline} = false
 [i]{Silas.name} looks over to where {FoShi.name} sits in the lobby and sighs.[/i]
 - "You're thinking this is your fault."
-	Player: "You're thinking this is your fault."
-	Silas: "I won't talk about that. I've been annoying you too much about it."
+	set {player_outline} = true
+	Player (Sad): "You're thinking this is your fault."
+	set {Silas.silas_outline} = true
+	Silas (Sad): "I won't talk about that. I've been annoying you too much about it."
+	set {Silas.silas_outline} = false
 - "He's safe now. You can take a break."
-	Player: "He's safe now. You can take a break."
-	Silas: "I know, but how long will he be safe for? What if the monster followed us?"
+	set {player_outline} = true
+	Player (Default): "He's safe now. You can take a break."
+	set {Silas.silas_outline} = true
+	Silas (Scared): "I know, but how long will he be safe for? What if the monster followed us?"
+	set {Silas.silas_outline} = false
 - Stay Silent.
 	[i]You stay silent.[/i]
-Silas: "I'm worried about the monster. {FoShi.name} described it stalking him, and from what he said, it sounds smart."
-Silas: "There's a non-zero chance that it could come here next."
+set {Silas.silas_outline} = true
+Silas (Scared): "I'm worried about the monster. {FoShi.name} described it stalking him, and from what he said, it sounds smart."
+Silas (Scared): "There's a non-zero chance that it could come here next."
+set {Silas.silas_outline} = false
 - "We'll fight it off."
+	set {player_outline} = true
 	Player: "We can fight it off. We have numbers."
+	set {Silas.silas_outline} = true
 	Silas: "You could be right, but we have no idea how strong this thing is. Even if it's like a bear, we can't really do much to that."
 	Silas: "But I don't know if we have to worry about that. From what I've heard, this thing is like an urban legend, and people have said it only shows up when you're alone."
+	set {Silas.silas_outline} = false
 - "Why would it come here?"
-	Player: "Why would it come here? Didn't it only show up when he was alone?"
-	Silas: "You're probably right. From what I've heard, this thing is like an urban legend, and people have said it only shows up when you're alone."
+	set {player_outline} = true
+	Player (Confused): "Why would it come here? Didn't it only show up when he was alone?"
+	set {Silas.silas_outline} = true
+	Silas (Default): "You're probably right. From what I've heard, this thing is like an urban legend, and people have said it only shows up when you're alone."
+	set {Silas.silas_outline} = false
 [i]A slightly uncomfortable silence falls between the two of you. {Silas.name} rubs his eyes.[/i]
-Silas: "I'm exhaused. I need to go to bed. I'll see you tomorrow."
+set {Silas.silas_outline} = true
+Silas (Sad): "I'm exhaused. I need to go to bed. I'll see you tomorrow."
+set {Silas.silas_outline} = false
 - "Sleep well."
-	Player: "Sleep well."
-	Silas: "You too."
+	set {player_outline} = true
+	Player (Default): "Sleep well."
+	set {Silas.silas_outline} = true
+	Silas (Default): "You too."
+	set {Silas.silas_outline} = false
 - "See you tomorrow."
-	Player: "See you tomorrow."
-	Silas: "Have a good night."
+	set {player_outline} = true
+	Player (Default): "See you tomorrow."
+	set {Silas.silas_outline} = true
+	Silas (Default): "Have a good night."
+	set {Silas.silas_outline} = false
 - "Don't let the bedbugs bite."
-	Player: "Don't let the bedbugs bite."
-	Silas: "You don't actually have bedbugs here, right?"
+	set {player_outline} = true
+	Player (Happy): "Don't let the bedbugs bite."
+	set {Silas.silas_outline} = true
+	Silas (Shock): "You don't actually have bedbugs here, right?"
+	set {Silas.silas_outline} = false
 	- "No."
-		Player: "No. I'm just joking."
-		Silas: "Okay, good."
+		set {Silas.silas_outline} = true
+		Player (Happy): "No. I'm just joking."
+		set {Silas.silas_outline} = true
+		Silas (Happy): "Okay, good."
+		set {Silas.silas_outline} = false
 	- "Hopefully not."
-		Player: "Hopefully not."
-		Silas: "I'm going to go with no, there aren't any."
+		set {player_outline} = true
+		Player (Default): "Hopefully not."
+		set {Silas.silas_outline} = true
+		Silas (Confused): "I'm going to go with no, there aren't any."
+		set {Silas.silas_outline} = false
 	- Shrug.
 		[i]You shrug.[/i]
+		set {Silas.silas_outline} = true
 		Silas (Shock): "What's that supposed to mean?"
+		set {Silas.silas_outline} = false
 		[i]You shrug again.[/i]
 [i]{Silas.name} walks off to his room and closes the door.[/i]

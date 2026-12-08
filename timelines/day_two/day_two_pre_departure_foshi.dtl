@@ -1,34 +1,61 @@
-You knock on the door to {FoShi.name}’s room. {FoShi.name}’s voice comes from inside the room, muffled by the dense wooden door.
+[i]You knock on the door to {FoShi.name}’s room. {FoShi.name}’s voice comes from inside the room, muffled by the dense wooden door.[/i]
+set {FoShi.foshi_outline} = true
 FoShi (Default): Come on in. The door is unlocked.
-You open the door. {FoShi.name} sits in the middle of his room, legs resting on the floor with his feet tucked inwards but not crossing.
-His eyes are closed, his expression devoid of distortion.
-Player (Default): Meditating?
-{FoShi.name} nods. He opens his eyes and rises smoothly.
-FoShi (Default): Indeed. I must clear my mind and organize my knowledge before I try the outside.
-Player (Default): You’re going out? To search for Silas?
-FoShi (Frustrated): I am. Though I acknowledge that his departure is a result of judgement clouded by emotion,
-FoShi (Default):  I also acknowledge that I did not do all I could to usher unto him clarity.
-{FoShi.name} sighs, clasping his hands behind his back. He looks at the ground wistfully.
-FoShi (Default): Indeed, there is much to learn on the path towards enlightenment; I suppose there shall always be space in my mind for knowledge.
+set {FoShi.foshi_outline} = false
+[i]You open the door. {FoShi.name} sits in the middle of his room, legs resting on the floor with his feet tucked inwards but not crossing.[/i]
+[i]His eyes are closed, his expression devoid of distortion.[/i]
+set {player_outline} = true
+Player (Default): "Meditating?"
+set {player_outline} = false
+[i]{FoShi.name} nods. He opens his eyes and rises smoothly.[/i]
+set {FoShi.foshi_outline} = true
+FoShi (Default): "Indeed. I must clear my mind and organize my knowledge before I try the outside."
+set {player_outline} = true
+Player (Default): "You’re going out? To search for him?"
+set {FoShi.foshi_outline} = true
+FoShi (Angry): "I am. Though I acknowledge that his departure is a result of judgement clouded by emotion, I also acknowledge that I did not do all I could to usher unto him clarity."
+set {FoShi.foshi_outline} = false
+[i]{FoShi.name} sighs, clasping his hands behind his back. He looks at the ground wistfully.[/i]
+set {FoShi.foshi_outline} = true
+FoShi (Default): "Indeed, there is much to learn on the path towards enlightenment; I suppose there shall always be space in my mind for knowledge."
+set {FoShi.foshi_outline} = false
 label Questions
-- Where are you going to search first? | [if {Timeline_Managment.foshi_first_search_option} == false]
-	{FoShi.name} rubs his chin.
-	FoShi (Default): I suppose I shall try the Chemistry building first. It is nearby and has a decent rest area.
+- "Where are you going to search first?" | [if {Timeline_Managment.foshi_first_search_option} == false]
+	set {player_outline} = true
+	Player (Confused): "Where are you going to search first?"
+	set {player_outline} = false
+	[i]{FoShi.name} rubs his chin.[/i]
+	set {FoShi.foshi_outline} = true
+	FoShi (Default): "I suppose I shall try the Chemistry building first. It is nearby and has a decent rest area."
+	set {FoShi.foshi_outline} = false
 	set {Timeline_Managment.foshi_first_search_option} = true
 	jump Questions
-- What is it like outside? | [if {Timeline_Managment.foshi_outside_like} == false]
-	{FoShi.name} rubs his chin.
-	FoShi (Default): Outside, huh...
-	FoShi (Default): It is strange. Devoid of all life, civilization feels eerie. Where there should be life, there is none. Yet strangely…
-	{FoShi.name} smiles. It seems he has fondly recalled something.
-	FoShi (Happy): You may find life where it shouldn’t be; squirrels hoarding acorns under bus stops, deer nibbling on front lawns.
-	FoShi (Happy): I have even found rabbits on sofas inside buildings.
-	{FoShi.name} pauses, his eyes taking on a clear quality.
-	FoShi (Default): Indeed, the world is meant for all beings, even if humans have “claimed” areas of land.
-	{FoShi.name} strokes his chin thoughtfully.
-	FoShi (Happy): Tonight, shall I perhaps toast to faraway frogs in wells, hoping that we may one day bask in moonlight together? I suppose I shall.
+- "What is it like outside?" | [if {Timeline_Managment.foshi_outside_like} == false]
+	set {player_outline} = true
+	Player (Confused): "What is it like outside?"
+	set {player_outline} = false
+	[i]{FoShi.name} rubs his chin.[/i]
+	set {FoShi.foshi_outline} = true
+	FoShi (Default): "Outside, huh..."
+	FoShi (Default): "It is strange. Devoid of all life, civilization feels eerie. Where there should be life, there is none. Yet strangely…"
+	set {FoShi.foshi_outline} = false
+	[i]{FoShi.name} smiles. It seems he has fondly recalled something.[/i]
+	set {FoShi.foshi_outline} = true
+	FoShi (Happy): "You may find life where it shouldn’t be; squirrels hoarding acorns under bus stops, deer nibbling on front lawns."
+	FoShi (Happy): "I have even found rabbits on sofas inside buildings."
+	set {FoShi.foshi_outline} = false
+	[i]{FoShi.name} pauses, his eyes taking on a clear quality.[/i]
+	set {FoShi.foshi_outline} = true
+	FoShi (Default): "Indeed, the world is meant for all beings, even if humans have “claimed” areas of land."
+	set {FoShi.foshi_outline} = false
+	[i]{FoShi.name} strokes his chin thoughtfully.[/i]
+	set {FoShi.foshi_outline} = true
+	FoShi (Happy): "Tonight, shall I perhaps toast to faraway frogs in wells, hoping that we may one day bask in moonlight together? I suppose I shall."
+	set {FoShi.foshi_outline} = false
 - Good luck.
-	{FoShi.name} smiles. He regards you warmly.
-	FoShi (Happy): Thank you, friend. Do not worry; I will find and bring back Silas.
-	You nod, acknowledging his resolve. {FoShi.name} returns to the floor, sitting in his previous posture.
-	You exit the room and close the door, leaving {FoShi.name} to his meditation.
+	[i]{FoShi.name} smiles. He regards you warmly.[/i]
+	set {FoShi.foshi_outline} = true
+	FoShi (Happy): "Thank you, friend. Do not worry; I will find and bring back {Silas.name}."
+	set {FoShi.foshi_outline} = false
+	[i]You nod, acknowledging his resolve. {FoShi.name} returns to the floor, sitting in his previous posture.[/i]
+	[i]You exit the room and close the door, leaving {FoShi.name} to his meditation.[/i]
