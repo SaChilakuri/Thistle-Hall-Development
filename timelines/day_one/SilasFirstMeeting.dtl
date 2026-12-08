@@ -1,15 +1,23 @@
 [background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
+set {show_player} = true
+audio ambience "res://assets/MusicAndSFX/ambience1.wav"
+audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav" [volume="6.0" loop="true"]
+audio "res://assets/MusicAndSFX/door knock.wav"
 [i]You peek through the peephole. There is a boy standing in the rain. He's soaked. He knocks again and glances behind himself, like he's scared hes being followed.[/i]
 [i]He knocks once more.[/i]
 - Open the door. He's drenched.
-- You already let the other girl in, what's one more?
+- You already let two people in, what's one more?
 - Minerva wouldn't be too happy if I denied this guy shelter.
+set {Silas.show_silas} = true
 [i]You open the door. the boy seems delighted.[/i]
+audio "res://assets/MusicAndSFX/door open.wav"
+set {Silas.name} = "S????"
 set {Silas.silas_outline} = true
 Silas (Happy): "Finally! I've been looking for somebody else for weeks! I'm {Silas.name}, by the way."
-set {Silas.silas_outline} = false
 [signal arg="2000"]
+audio "res://assets/MusicAndSFX/curious.wav"
 - It's nice to meet you.
+	audio "res://assets/MusicAndSFX/door close.wav"
 	set {player_outline} = true
 	Player (Default): "It's, um,  nice to meet you."
 	set {Silas.silas_outline} = true
@@ -27,7 +35,7 @@ set {Silas.silas_outline} = false
 		set {Silas.silas_outline} = false
 	- I don't see why not.
 		set {player_outline} = true
-		Player (Default): "I don't see why not. Someone else is already staying here for the storm, so I guess one more couldn't hurt."
+		Player (Default): "I don't see why not... Other people are already staying here for the storm, so I guess one more couldn't hurt."
 		set {Silas.silas_outline} = true
 		Silas (Happy): "Really? Thank you so much!"
 		set {Silas.silas_outline} = false
@@ -39,6 +47,7 @@ set {Silas.silas_outline} = false
 		set {Silas.silas_outline} = false
 		set {Timeline_Managment.SilasInt1_1Leave} = 1.0
 - He can stay until the rain passes.
+	audio "res://assets/MusicAndSFX/door close.wav"
 	set {player_outline} = true
 	Player (Default): "Come on in... You can stay here until the rain passes... whenever that is..."
 	set {Silas.silas_outline} = true
@@ -49,26 +58,14 @@ set {Silas.silas_outline} = false
 [i]You seem to be unable to keep his name in your head as well...
 set {Silas.silas_outline} = true
 Silas (Happy): "I haven't been on campus since before everything went down. It's amazing how you've managed to keep this place up and running!"
-- I do my best.
-	set {player_outline} = true
-	Player (Default): "I do my best. It's not too hard with nothing else really to do, I guess..."
-- Yeah, I'm pretty surprised as well.
-	set {player_outline} = true
-	Player (Confused): "Yeah, I'm pretty surprised as well. I'm not sure how I manage to do it."
+set {player_outline} = true
+Player (Confused): "I'm... pretty surprised as well. I'm not sure how it's like this."
 set {Silas.silas_outline} = true
 Silas (Default): "It's really cool anyway."
 set {Silas.silas_outline} = true
 [i]{Silas.name} sits down at a table and looks out the front window before looking in his bag. He takes out a book and begins reading.[/i]
 label Silas Convo
-- (Explore) Who are you? | [if {Timeline_Managment.SilasInt1_1Who} == 0.0] [else="hide"]
-	set {player_outline} = true
-	Player (Default): "Who are you?"
-	set {Silas.silas_outline} = true
-	Silas (Default): "Well, I've already told you my name, but I used to go here back in the day. I was trying to get a ???????????????????. I guess that's becuase I like the logic of it. I also really like being outside so that's why I'm going for that minor."
-	set {Silas.silas_outline} = false
-	set {Timeline_Managment.SilasInt1_1Who} = 1.0
-	jump SilasFirstMeeting/Silas Convo
-- (Explore) Where are you from? | [if {Timeline_Managment.SilasInt1_1WhereFrom} == 0.0] [else="hide"]
+- Where are you from? | [if {Timeline_Managment.SilasInt1_1WhereFrom} == 0.0] [else="hide"]
 	set {player_outline} = true
 	Player (Default): "Where are you from?"
 	set {Silas.silas_outline} = true
@@ -76,17 +73,19 @@ label Silas Convo
 	set {Silas.silas_outline} = false
 	set {Timeline_Managment.SilasInt1_1WhereFrom} = 1.0
 	[signal arg="2001"]
+	audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
 	jump SilasFirstMeeting/Silas Convo
-- (Explore) What do you like to do for fun? | [if {Timeline_Managment.SilasInt1_1Hobbies} == 0.0] [else="hide"]
+- What do you like to do for fun? | [if {Timeline_Managment.SilasInt1_1Hobbies} == 0.0] [else="hide"]
 	set {player_outline} = true
 	Player (Confused): "What do you like to do in your free time?"
 	set {Silas.silas_outline} = true
 	Silas (Sad): "I like to {Silas.hobbies}, but that's not really something that I can do right now, given everything that's happened."
 	set {Silas.silas_outline} = false
 	[signal arg="2002"]
+	audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
 	set {Timeline_Managment.SilasInt1_1Hobbies} = 1.0
 	jump SilasFirstMeeting/Silas Convo
-- (Explore) How long do you think you're going to stay? | [if {Timeline_Managment.SilasInt1_1Leave} == 0.0 and {Timeline_Managment.SilasInt1_1LeaveAsked} == 0.0] [else="hide"]
+- How long do you think you're going to stay? | [if {Timeline_Managment.SilasInt1_1Leave} == 0.0 and {Timeline_Managment.SilasInt1_1LeaveAsked} == 0.0] [else="hide"]
 	set {player_outline} = true
 	Player (Default): "How long do you think you're going to end up staying here for?"
 	set {Silas.silas_outline} = true
@@ -94,7 +93,7 @@ label Silas Convo
 	set {Silas.silas_outline} = false
 	set {Timeline_Managment.SilasInt1_1LeaveAsked} = 1.0
 	jump SilasFirstMeeting/Silas Convo
-- (Explore) What book are you reading? | [if {Timeline_Managment.SilasInt1_1BookReading} == 0.0] [else="hide"]
+- What book are you reading? | [if {Timeline_Managment.SilasInt1_1BookReading} == 0.0] [else="hide"]
 	set {player_outline} = true
 	Player (Default): "What book is that...?"
 	set {Silas.silas_outline} = true
@@ -134,4 +133,7 @@ label Silas Convo
 	set {player_outline} = false
 - Leave him be. | [if {Timeline_Managment.SilasInt1_1Talked} == 0.0] [else="hide"]
 	[i]You have chores to get done. You'd better get going.[/i]
-[i]You leave to your room. You need to take count of the supplies you still have. You tend to be forgetful as to how much you have, so being consistent in keeping stock is helpful.[/i]
+[i]You leave to your room, with more questions than answers...[/i]
+[i]Why are so many people showing up...? What's going on outside?
+audio "res://assets/MusicAndSFX/passing time.wav"
+[wait time="6.0"]

@@ -1,9 +1,13 @@
 [background arg="res://assets/Unsorted/rainy_night_lobbyfirstperson.png" fade="0.0"]
 audio ambient "res://assets/MusicAndSFX/ambience1.wav" [bus="Ambience"]
 audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav" [bus="Ambience"]
-[i]It's evening now. You, {Minerva.name}, and {Silas.name} are sitting at one of the tables in the lobby, eating dininer.[/i]
-[i]{FoShi.name} comes out from wherever he was and walks into the main lobby.[/i]
-[i]{Silas.name} stops when he sees {FoShi.name}. He stays silent for a bit, just observing.[/i]
+set {Minerva.show_minerva} = true
+set {Silas.show_silas} = true
+set {show_player} = true
+[i]It's evening now. You, {Minerva.name}, and {Silas.name} are sitting at one of the tables in the lobby, eating dinner.[/i]
+[i]{FoShi.name} returns from his long prayer, and meeting you in the lobby.[/i]
+set {FoShi.show_foshi} = true
+Silas (Angry): [i]{Silas.name} stops when he sees {FoShi.name}. He stays silent for a bit, just observing.[/i]
 [i]{FoShi.name} walks over to the table and sits down.[/i]
 set {FoShi.foshi_outline} = true
 FoShi (Happy): "Greetings friends. I have returned from my meditation, I thank you for cooking dinner."
@@ -17,9 +21,9 @@ set {Silas.silas_outline} = false
 set {Minerva.minerva_outline} = true
 Minerva (Shock): "{FoShi.name}, is that true?"
 set {Minerva.minerva_outline} = false
-[i]He nods slowly. {Silas.name} moves his gaze to {FoShi.name} while he meets {Silas.name}'s gaze calmly.
+[i]{FoShi.name} nods slowly. {Silas.name} moves his gaze to {FoShi.name} while he meets {Silas.name}'s gaze calmly.
 There is a hint of guilt in {FoShi.name}'s eyes. He opens his mouth, but not a sound comes out.
-{Silas.name} scoffs and turns his attention to you.[/i]
+[i]{Silas.name} scoffs and turns his attention to you.
 set {Silas.silas_outline} = true
 Silas (Angry): "I want him gone."
 set {Silas.silas_outline} = false
@@ -43,10 +47,12 @@ set {FoShi.foshi_outline} = true
 FoShi (Sad): Mr. {Silas.name}. "I apologize for the past, but no matter how much it haunts my sleep, I am powerless in changing it."
 FoShi (Sad): "However, I wish to remedy it with the future. Will you join me? We can find peace as brothers."
 set {Silas.silas_outline} = true
-Silas (Angry): "Fuck you. Either you leave, or I'm leaving. I'd rather take my chances in the mist than have to live here with you."
+Silas (Angry): "Fuck you. Either you leave, or I'm leaving."
 set {FoShi.foshi_outline} = true
 FoShi (Sad): "I understand. Then, I shall take my leave."
 FoShi (Sad): "But Mr. {Silas.name}, I must warn you. The anger in your heart will grow into a demon that drains you of your best years. Find peace before it blossoms."
+set {Silas.silas_outline} = true
+Silas (Angry): "Stop with all of this annoying ass philosophical bullshit! You know what you did!"
 set {Minerva.minerva_outline} = true
 Minerva (Angry): "Wait! You can't just leave like this! {player_name}, tell him! Can't you do something?"
 set {Minerva.minerva_outline} = false
@@ -54,7 +60,7 @@ set {Minerva.minerva_outline} = false
 - He stays.
  [signal arg="aaB"]
  set {player_outline} = true
- Player (Angry): "He stays. You can't just kick him out because of his past mistakes."
+ Player (Angry): "He stays... you can't just kick him out because of his past mistakes..."
  set {Silas.silas_outline} = true
  Silas (Angry): "Oh fuck you! You don't even know this guy and you're siding with him?!"
  set {Minerva.minerva_outline} = true
@@ -64,7 +70,14 @@ set {Minerva.minerva_outline} = false
  set {Silas.silas_outline} = true
  Silas (Angry): "Stop talking! God!"
  set {Silas.silas_outline} = false
- [i]{Silas.name} storms off to his room before coming back out with his backpack. He leaves the building without saying anything more.[/i]
+ [i]{Silas.name} storms off to his room before coming back out with his backpack.[/i]
+ audio "res://assets/MusicAndSFX/door open.wav"
+ [i]{Silas.name} opens the door...
+ Silas (Angry): "Fuck you, Minerva."
+ set {Silas.silas_outline} = false
+ set {Silas.show_silas} = false
+ [i]Silas leaves... not looking back at all.
+ audio "res://assets/MusicAndSFX/door close.wav" [volume="6.0"]
  [i]Nobody talks for a while. {Minerva.name} slumps down in her chair. After a little bit, {FoShi.name} rises.[/i]
  set {FoShi.foshi_outline} = true
  FoShi (Sad): "I will go search for him. I believe I can convince him to return."
@@ -103,13 +116,17 @@ set {Minerva.minerva_outline} = false
  set {FoShi.foshi_outline} = true
  FoShi (Sad): "Very well. The myriad roads of life converge more than once. I believe we will meet again, friends."
  set {FoShi.foshi_outline} = false
+ audio "res://assets/MusicAndSFX/door open.wav"
  [i]{FoShi.name} meets everyone's eyes once more then departs. A frozen silence settles over the dining room for a brief moment. Minerva turns to you.[/i]
+ audio "res://assets/MusicAndSFX/door close.wav"
+ set {FoShi.show_foshi} = false
  set {Minerva.minerva_outline} = true
  Minerva (Angry): "Did you have to do that? He said he regrets his past and is trying to make up for his mistake!"
  set {Silas.silas_outline} = true
  Silas (Angry): "You believe that? I know what people like him are like. They can never change, no matter how hard they try. He was probably here as a spy for his gang or something."
  set {Minerva.minerva_outline} = true
- Minerva (Angry): "Yes, I believe him! He was telling us about this group up north who he taught how to forage for food to eat before you came in. He also taught them how to identify poisonous plants and mushrooms. Is that really what someone who's not trying to change would do?"
+ Minerva (Angry): "Yes, I believe him! He taught me how to forage for food when I had first met him."
+ Minerva (Angry): He also taught me how to identify poisonous plants and mushrooms. Is that really what someone who's not trying to change would do?"
  set {Minerva.minerva_outline} = false
  [i]Silas doubles down, even though he seems fidgety.[/i]
  set {Silas.silas_outline} = true

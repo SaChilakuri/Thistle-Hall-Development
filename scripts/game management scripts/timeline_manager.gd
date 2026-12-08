@@ -46,10 +46,13 @@ func _on_timeline_ended():
 	elif GameManager.puzzle_after_timeline == true:
 		_puzzle_time()
 	else:
-		if GameManager.timeline_count != timeline_chains[GameManager.current_timeline].size() - 1:
+		if GameManager.new_timeline == true:
+			GameManager.new_timeline = false
+			GameManager.timeline_count = 0
+			Dialogic.start(timeline_chains[GameManager.current_timeline][GameManager.timeline_count])
+		elif GameManager.timeline_count != timeline_chains[GameManager.current_timeline].size() - 1:
 			GameManager.timeline_count += 1
-		print('TL COUNT')
-		Dialogic.start(timeline_chains[GameManager.current_timeline][GameManager.timeline_count])
+			Dialogic.start(timeline_chains[GameManager.current_timeline][GameManager.timeline_count])		
 
 func _journal_time():
 	#Starts up the journal
