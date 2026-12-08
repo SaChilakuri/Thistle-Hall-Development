@@ -43,10 +43,12 @@ set {Minerva.minerva_outline} = false
 	Minerva (Default): "I suppose you're right. He'll probably be fine until {Silas.name} finds him."
 	set {Minerva.minerva_outline} = false
 set {Minerva.minerva_outline} = true
+set {memory_option} = true
 Minerva: "Kind of random, but do you have any yarn? I've been fresh out of luck anywhere for finding it."
 set {Minerva.minerva_outline} = false
-- "For your knitting?" | [if {Minerva.hobbies} != "????"] [else="disable" alt_text="something"]
+- "For your knitting?" | [if {Minerva.hobbies} != "????"] [else="disable" alt_text="You don't have this memory..."]
 	set {player_outline} = true
+	audio "res://assets/MusicAndSFX/memory get.wav"
 	Player (Default): "For your knitting?"
 	set {Minerva.minerva_outline} = true
 	Minerva (Happy): "Yeah! I just want some more so I can knit some more!"
@@ -71,6 +73,7 @@ set {Minerva.minerva_outline} = false
 	set {Minerva.minerva_outline} = true
 	Minerva (Sad): "I guess that makes sense. It's not really a common thing to have lying around."
 	set {Minerva.minerva_outline} = false
+set {memory_option} = false
 [i]The two of you fall into silence.[/i]
 set {Minerva.minerva_outline} = true
 Minerva (Default): "I just remembered, I saw probably one of your journals in the corner of the lobby, hidden behind that plant by the door."
