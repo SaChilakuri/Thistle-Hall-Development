@@ -4,45 +4,83 @@
 - Open the door
 	label Door Open
 	[i]You open the door.[/i]
-	FoShi (Frustrated): "{player_name}, do you have time? I would like to talk about {Silas.name}."
+	set {FoShi.foshi_outline} = true
+	FoShi (Default): "{player_name}, do you have time? I would like to talk about {Silas.name}."
+	set {FoShi.foshi_outline} = false
 	- "Yeah, I can talk."
-		Player (Default): "Yeah, I can talk. I haven't really been able to sleep after he left."
+		set {player_outline} = true
+		Player (Sad): "Yeah, I can talk... I haven't really been able to sleep after he left."
+		set {FoShi.foshi_outline} = true
 		FoShi (Sad): "That is... unfortunate. I do wish that he had not left so suddenly. Maybe then we would have been able to make up for the past."
 		FoShi (Sad): "I came here to tell you that I intend to go look for him tomorrow."
+		set {FoShi.foshi_outline} = false
 	- "I'm sorry, but I'm very tired."
+		set {player_outline} = true
 		Player (Default): "I'm sorry, but I'm very tired. I would like to get some sleep."
+		set {FoShi.foshi_outline} = true
 		FoShi (Default): "That is understandable. I will let you know that I intend to search for {Silas.name} tomorrow."
+		set {FoShi.foshi_outline} = false
 	<Empty Text Event>
 	- "I hope that you find him."
+		set {player_outline} = true
 		Player (Sad): "I hope that you find him. I've been worried about him all night."
+		set {FoShi.foshi_outline} = true
 		FoShi (Sad): "I hope so as well. I do not feel well knowing that he is out there because of my presence here."
+		set {FoShi.foshi_outline} = false
 	- "It's dangerous outside."
-		Player (Default): "It's dangerous outside. You could get hurt."
+		set {player_outline} = true
+		Player (Scared): "It's dangerous outside. You could get hurt."
+		set {FoShi.foshi_outline} = true
 		FoShi (Default): "I am aware. However, I know how to handle myself. I am confident that I will be able to find him."
+		set {FoShi.foshi_outline} = false
+	set {FoShi.foshi_outline} = true
 	FoShi (Default): "I will leave now, unless you wish to talk more?"
+	set {FoShi.foshi_outline} = false
 	- "Talk about what?"
+		set {player_outline} = true
 		Player (Default): "What did you want to talk about?"
+		set {FoShi.foshi_outline} = true
 		FoShi (Default): "I like to ask people what they plan to do in this new world. I find that it helps me to know people better and gives me a judge of their character."
-		Player (Default): "Sure. I don't mind answering that."
+		set {player_outline} = true
+		Player (Default): "Sure. I don't mind answering that..."
+		set {FoShi.foshi_outline} = true
 		FoShi (Default): "Very well. I will repeat it in a more concise manner. What do you plan to do in this new world?"
+		set {FoShi.foshi_outline} = false
 		- "I'd like to rebuild some sort of society."
+			set {player_outline} = true
 			Player (Default): "I'd like to rebuild some sort of society."
+			set {FoShi.foshi_outline} = true
 			FoShi (Happy): "That is a noble endeavor. I personally find that organized groups can lead to harm of those outside of the group and sometimes to those inside the group as well. However, I believe that you are of good character."
+			set {FoShi.foshi_outline} = false
 		- "Hopefully I can meet more people."
-			Player (Default): "Hopefully I can meet more people."
+			set {player_outline} = true
+			Player (Happy): "Hopefully I can meet more people..."
+			set {FoShi.foshi_outline} = true
 			FoShi (Default): "Meeting new people is a good goal to have. Having strong allies and friends can be a boon in these times."
+			set {FoShi.foshi_outline} = false
 		- "I'm fine with living how I am now."
-			Player (Default): "I suppose I'm fine with living how I am now. I don't think I'd change much."
+			set {player_outline} = true
+			Player (Confused): "I suppose I'm fine with living how I am now... I don't think I'd change much."
+			set {FoShi.foshi_outline} = true
 			FoShi (Default): "Satisfaction with what you have is a great accomplishment, though you do already have a lot. However, you should be proud of what you have. It is a good thing to have food stores."
+			set {FoShi.foshi_outline} = false
 		- "I don't really know. I haven't thought about it too much."
-			Player (Sad): "I don't really know. I haven't thought about it too much."
+			set {player_outline} = true
+			Player (Sad): "I don't really know... I can't remember if I've thought about it..."
+			set {FoShi.foshi_outline} = true
 			FoShi (Default): "I suppose you might not have, but regardless, you don't really need to. Planning for the future is something that isn't nessesary now."
+			set {FoShi.foshi_outline} = false
+		set {FoShi.foshi_outline} = true
 		FoShi (Default): "Well, I have become quite tired now, so I will leave. Have a good night."
+		set {FoShi.foshi_outline} = false
 		[i]{FoShi.name} leaves your room, and returns to the room he is staying in. You close the door and go back to bed.[/i]
 		[i]You manage to fall asleep quite soon after {FoShi.name} leaves.[/i]
 	- "I would like to go to bed now."
-		Player (Default): "I would like to go to bed now. I'm tired."
+		set {player_outline} = true
+		Player (Default): "I would like to go to bed now... I'm very tired..."
+		set {FoShi.foshi_outline} = true
 		FoShi (Default): "I wish you a good night."
+		set {FoShi.foshi_outline} = false
 		[i]{FoShi.name} turns and walks away from your room. You close your door and go back to your bed. You fall asleep quite quickly after the conversation.[/i]
 - Don't open the door
 	[i]You decide to leave the door closed. You don't feel like talking to him right now. You go back to your bed as he knocks again.[/i]
