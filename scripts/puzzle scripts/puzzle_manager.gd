@@ -37,8 +37,7 @@ func _process(_delta: float) -> void:
 
 		# If player jumps, remove 5 seconds from the timer
 		if Input.is_action_just_pressed("click"):
-			if time >= 10:
-				time -= 10
+			time -= 10
 
 func _next_puzzle():
 	# Purpose:

@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://cx2msqf3mrx0b" path="res://assets/Puzzle/puzzle_board_side_walls.png" id="3_h8yee"]
 [ext_resource type="Texture2D" uid="uid://t0rj2q1u6t6e" path="res://assets/Puzzle/puzzle_board_top_wall.png" id="4_h8yee"]
 [ext_resource type="Texture2D" uid="uid://b2qiyv1gh15rq" path="res://assets/Puzzle/puzzle_board_bottom_wall.png" id="5_d0a8b"]
+[ext_resource type="StyleBox" uid="uid://s1vuls7px2h7" path="res://HoverPuzzleTile.tres" id="6_d0a8b"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xadyu"]
 size = Vector2(660, 20)
@@ -14,7 +15,7 @@ size = Vector2(21.25, 340)
 
 [node name="puzzle_scene" type="Node2D" unique_id=326021952]
 y_sort_enabled = true
-position = Vector2(579, 329)
+position = Vector2(593, 329)
 script = ExtResource("1_qrhv5")
 
 [node name="board" type="StaticBody2D" parent="." unique_id=1626904406]
@@ -316,3 +317,28 @@ position = Vector2(279, 65)
 
 [node name="Marker2D38" type="Marker2D" parent="h_wall_markers" unique_id=456861852]
 position = Vector2(279, -15)
+
+[node name="Control" type="Control" parent="." unique_id=940418683]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 180.0
+offset_top = -75.0
+offset_right = 220.0
+offset_bottom = -35.0
+metadata/_edit_group_ = true
+
+[node name="Panel" type="Panel" parent="Control" unique_id=436230013]
+z_index = 10
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -30.0
+offset_top = -30.0
+offset_right = 30.0
+offset_bottom = 30.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = ExtResource("6_d0a8b")
