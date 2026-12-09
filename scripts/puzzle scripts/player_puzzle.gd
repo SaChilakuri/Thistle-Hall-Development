@@ -2,12 +2,16 @@ extends CharacterBody2D
 @onready var player_sprite: Sprite2D = $Sprite2D
 @onready var player: CharacterBody2D = $"."
 @onready var puzzle_scene: Node2D = get_parent() as Node2D
-
+@onready var hover_sprite: Panel = $Control/Panel
 
 const SPEED = 500
 const JUMP_VELOCITY = -400.0
+const TILE_HALF_SIZE = 40.0
 var moving = false
 var board_spots = []
+
+func _ready():
+	$AnimatedSprite2D.play("Idle")
 
 func _physics_process(_delta: float) -> void:
 	# INTENDED MOVEMENT:
@@ -17,15 +21,19 @@ func _physics_process(_delta: float) -> void:
 	if not moving:
 		var x_direction := Input.get_axis("player_left", "player_right")
 		if x_direction:
+			if x_direction == 1:
+				$AnimatedSprite2D.play("Right")
+			elif x_direction == -1:
+				$AnimatedSprite2D.play("Left")
 			velocity.x = x_direction * SPEED
 		else:
 			velocity.x = move_toward(velocity.x, 0, SPEED)
 		
 		var y_direction := Input.get_axis("player_up", "player_down")
 		if y_direction == 1:
-			pass
+			$AnimatedSprite2D.play("Idle")
 		elif y_direction == -1:
-			pass
+			$AnimatedSprite2D.play("Back")
 		if y_direction:
 			velocity.y = y_direction * SPEED
 		else:
@@ -36,9 +44,10 @@ func _physics_process(_delta: float) -> void:
 		
 		if Input.is_action_just_pressed("click"):
 			var mouse_pos = puzzle_scene.to_local(get_global_mouse_position())
-			print(mouse_pos)
-			position = _get_closest_tile(mouse_pos, board_spots)
-			print("player position: " + str(position))
+			var target_position: Vector2 = _get_closest_tile(mouse_pos, board_spots)
+			position = target_position
+			velocity = Vector2.ZERO
+			moving = false
 	elif velocity.x == 0 and velocity.y == 0:
 		moving = false
 		_get_closest_tile(player.position, board_spots)
@@ -59,6 +68,4 @@ func _get_closest_tile(body_location, board_tiles):
 		if dist < closest_pos:
 			closest_pos = dist
 			closest_spot = spot
-	print("closest spot: " + str(closest_spot))
 	return closest_spot
-	

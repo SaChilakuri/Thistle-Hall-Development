@@ -1,19 +1,58 @@
 [gd_scene format=3 uid="uid://debf07nuvr4ll"]
 
 [ext_resource type="Script" uid="uid://b36fcfrkogmwe" path="res://scripts/puzzle scripts/player_puzzle.gd" id="1_hgwrv"]
-[ext_resource type="Texture2D" uid="uid://c42ytymluldgn" path="res://assets/Puzzle/NewPuzzlePlayer.png" id="2_hgwrv"]
+[ext_resource type="Texture2D" uid="uid://dl51xsb5mx6bw" path="res://assets/Puzzle/player_move/back_walk.png" id="3_d7u2f"]
+[ext_resource type="Texture2D" uid="uid://bsflelo4x2kqg" path="res://assets/Puzzle/player_move/stand_front.png" id="4_cqu00"]
+[ext_resource type="Texture2D" uid="uid://ckl8pwq08nedi" path="res://assets/Puzzle/player_move/go_left.png" id="5_cmra1"]
+[ext_resource type="Texture2D" uid="uid://pfknrdltxg0n" path="res://assets/Puzzle/player_move/go_right.png" id="6_dxmyg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kgjkr"]
 size = Vector2(42, 42)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xadyu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_d7u2f")
+}],
+"loop": 1,
+"name": &"Back",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_cqu00")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_cmra1")
+}],
+"loop": 1,
+"name": &"Left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_dxmyg")
+}],
+"loop": 1,
+"name": &"Right",
+"speed": 5.0
+}]
 
 [node name="player" type="CharacterBody2D" unique_id=1812727733]
 z_index = 2
 script = ExtResource("1_hgwrv")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1390549273]
-position = Vector2(-1.847744e-06, -1.9073486e-06)
-scale = Vector2(0.7, 0.7)
-texture = ExtResource("2_hgwrv")
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1896716847]
 shape = SubResource("RectangleShape2D_kgjkr")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1652063591]
+position = Vector2(9.536743e-07, -15)
+scale = Vector2(0.73999995, 0.73999995)
+sprite_frames = SubResource("SpriteFrames_xadyu")
+animation = &"Idle"

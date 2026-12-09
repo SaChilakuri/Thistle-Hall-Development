@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://p3ligdab2mog"]
 
 [ext_resource type="Script" uid="uid://cjwpjpn5r2e0x" path="res://scripts/puzzle scripts/puzzle_piece.gd" id="1_kl17w"]
-[ext_resource type="Texture2D" uid="uid://djlb4xyvawvj4" path="res://assets/Puzzle/NewPuzzlePiece.png" id="2_7vwwq"]
+[ext_resource type="Texture2D" uid="uid://bn6qs2ttk8v1t" path="res://assets/Puzzle/player_move/new_puzzle_piece.png" id="2_7vwwq"]
 [ext_resource type="PackedScene" uid="uid://qpf6q61tu007" path="res://scenes/puzzle scenes/funny_nathan_test_particle.tscn" id="3_kd4mf"]
 [ext_resource type="AudioStream" uid="uid://0iu12unnqvhr" path="res://assets/MusicAndSFX/pickup.wav" id="4_7vwwq"]
 

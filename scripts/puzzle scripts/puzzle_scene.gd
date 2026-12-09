@@ -33,13 +33,13 @@ func _create_board():
 		instance = PUZZLE_V_WALL.instantiate()
 		v_wall_positions.erase(rand_pos)
 		instance.position = rand_pos
-		instance.z_index = 7
+		instance.z_index = 5
 		walls.append(instance)
 		add_child(instance)
 		rand_pos = h_wall_positions.pick_random()
 		instance = PUZZLE_H_WALL.instantiate()
 		instance.position = rand_pos
-		instance.z_index = 6
+		instance.z_index = 5
 		walls.append(instance)
 		add_child(instance)
 	
