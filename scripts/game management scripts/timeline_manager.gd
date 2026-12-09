@@ -92,6 +92,7 @@ func _on_puzzle_failed():
 	print('failed puzzle :(')
 	if GameManager.tutorial_puzzle:
 		Dialogic.start("res://timelines/day_one/FailedPuzzleTutorial.dtl")
+		GameManager.timeline_count = 1
 	_on_timeline_ended()
 
 

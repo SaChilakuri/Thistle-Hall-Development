@@ -11,7 +11,8 @@ signal all_memories_learnt
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	#GameManager.test_journal()
+	GameManager.test_journal()
+	$CanvasLayer/ColorRect/AnimationPlayer.play("fade_out")
 	if GameManager.learnt_mem_codes_today.size() <= 5:
 		for key in GameManager.learnt_mem_codes_today:
 			create_journal_button(key)
@@ -80,6 +81,8 @@ func _on_label_timer_timeout() -> void:
 	# None
 	learnt_label.visible = false
 	if num_learnable == 0:
+		$CanvasLayer/ColorRect/AnimationPlayer.play("fade_in")
+		await get_tree().create_timer(1).timeout
 		emit_signal("all_memories_learnt")
 
 func _update_memories_to_learn_label():

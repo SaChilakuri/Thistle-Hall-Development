@@ -16,6 +16,7 @@ var puzzle_switch = true
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	$Fade/ColorRect/AnimationPlayer.play("fade_out")
 	# Start the timer and create the first puzzle
 	timer_label.visible = false
 	count_label.visible = false
@@ -51,6 +52,7 @@ func _next_puzzle():
 	if num_puzzles < total_puzzles + 1:
 		new_puzzle = PUZZLE_SCENE.instantiate()
 		new_puzzle.connect("puzzle_complete", _on_puzzle_complete)
+		new_puzzle.position = Vector2(576, 392)
 		add_child(new_puzzle)
 
 func _on_puzzle_complete():
@@ -64,13 +66,16 @@ func _on_puzzle_complete():
 	print(num_puzzles)
 	print(total_puzzles)
 	if num_puzzles > total_puzzles - 1:
-		print('finished!')
+		timer.stop()
+		display_message("Puzzles solved!")
+		await get_tree().create_timer(3).timeout
+		$Fade/ColorRect/AnimationPlayer.play("fade_in")
+		await get_tree().create_timer(1.5).timeout
 		emit_signal("puzzles_solved")
 		if tutorial_puzzle:
 			tutorial_puzzle = false
 		timer_label.visible = false
 		count_label.visible = false
-		timer.stop()
 		queue_free()
 	else:
 		num_puzzles += 1
@@ -86,5 +91,22 @@ func _on_timer_timeout() -> void:
 	if time > 0:
 		time -= 1
 	else:
+		display_message("Puzzles failed...")
+		await get_tree().create_timer(3).timeout
+		$Fade/ColorRect/AnimationPlayer.play("fade_in")
+		await get_tree().create_timer(1.5).timeout
 		emit_signal("puzzles_failed")
 		queue_free()
+
+func display_message(message: String) -> void:
+	# Purpose:
+	# Display a message on the screen for a few seconds, then hide it again.
+	# Params:
+	# message - The message to display (String)
+	# Returns:
+	# None
+	var message_label: Label = $message_label
+	message_label.text = message
+	message_label.visible = true
+	await get_tree().create_timer(3).timeout
+	message_label.visible = false

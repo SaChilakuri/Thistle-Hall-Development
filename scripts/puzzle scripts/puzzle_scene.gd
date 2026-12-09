@@ -1,8 +1,8 @@
 extends Node2D
 
-@onready var puzzle_spot_markers: Node = $puzzle_spot_markers
-@onready var h_wall_markers: Node = $h_wall_markers
-@onready var v_wall_markers: Node = $v_wall_markers
+@onready var puzzle_spot_markers: Node2D = $puzzle_spot_markers
+@onready var h_wall_markers: Node2D = $h_wall_markers
+@onready var v_wall_markers: Node2D = $v_wall_markers
 const PUZZLE_H_WALL = preload("uid://ciirkdwewqb2h")
 const PUZZLE_V_WALL = preload("uid://cmcl0tnjkgtbs")
 const PUZZLE_PIECE = preload("uid://p3ligdab2mog")
@@ -20,11 +20,11 @@ var walls = []
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	for marker in v_wall_markers.get_children():
-		v_wall_positions.append(marker.global_position)
+		v_wall_positions.append(marker.position)
 	for marker in h_wall_markers.get_children():
-		h_wall_positions.append(marker.global_position)
+		h_wall_positions.append(marker.position)
 	for marker in puzzle_spot_markers.get_children():
-		board_spots.append(marker.global_position)
+		board_spots.append(marker.position)
 	_create_board()
 
 func _create_board():
