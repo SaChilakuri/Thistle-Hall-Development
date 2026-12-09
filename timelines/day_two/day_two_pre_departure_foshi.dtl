@@ -1,7 +1,10 @@
+audio ambient "res://assets/MusicAndSFX/the emotional one.wav"
+set {show_player} = true
 [i]You knock on the door to {FoShi.name}’s room. {FoShi.name}’s voice comes from inside the room, muffled by the dense wooden door.[/i]
 set {FoShi.foshi_outline} = true
 FoShi (Default): Come on in. The door is unlocked.
 set {FoShi.foshi_outline} = false
+set {FoShi.show_foshi} = true
 [i]You open the door. {FoShi.name} sits in the middle of his room, legs resting on the floor with his feet tucked inwards but not crossing.[/i]
 [i]His eyes are closed, his expression devoid of distortion.[/i]
 set {player_outline} = true
@@ -20,7 +23,7 @@ set {FoShi.foshi_outline} = true
 FoShi (Default): "Indeed, there is much to learn on the path towards enlightenment; I suppose there shall always be space in my mind for knowledge."
 set {FoShi.foshi_outline} = false
 label Questions
-- "Where are you going to search first?" | [if {Timeline_Managment.foshi_first_search_option} == false]
+- "Where are you going to search first?" | [if {Timeline_Managment.foshi_first_search_option} == false] [else="hide"]
 	set {player_outline} = true
 	Player (Confused): "Where are you going to search first?"
 	set {player_outline} = false
@@ -30,7 +33,7 @@ label Questions
 	set {FoShi.foshi_outline} = false
 	set {Timeline_Managment.foshi_first_search_option} = true
 	jump Questions
-- "What is it like outside?" | [if {Timeline_Managment.foshi_outside_like} == false]
+- "What is it like outside?" | [if {Timeline_Managment.foshi_outside_like} == false] [else="hide"]
 	set {player_outline} = true
 	Player (Confused): "What is it like outside?"
 	set {player_outline} = false
@@ -52,10 +55,39 @@ label Questions
 	set {FoShi.foshi_outline} = true
 	FoShi (Happy): "Tonight, shall I perhaps toast to faraway frogs in wells, hoping that we may one day bask in moonlight together? I suppose I shall."
 	set {FoShi.foshi_outline} = false
-- Good luck.
-	[i]{FoShi.name} smiles. He regards you warmly.[/i]
+	set {Timeline_Managment.foshi_outside_like} = true
+	jump Questions
+- "Good luck."
+set {player_outline} = true
+Player: "Good luck."
+set {player_outline} = false
+[i]{FoShi.name} smiles. He regards you warmly.[/i]
+set {FoShi.foshi_outline} = true
+FoShi (Happy): "Thank you, friend. Do not worry; I will find and bring back {Silas.name}. My country is very different than here, but I still know that I will find him.
+set {FoShi.foshi_outline} = false
+- "I imagine China is quite different than here, right?" | [if {FoShi.from} != "?????"] [else="disable" alt_text="You don't have this memory..."]
+	set {player_outline} = true
+	Player (Default): "I imagine China is quite different than here, right?"
+	set {player_outline} = false
+	[i]{FoShi.name} smiles and nods.[/i]
 	set {FoShi.foshi_outline} = true
-	FoShi (Happy): "Thank you, friend. Do not worry; I will find and bring back {Silas.name}."
+	FoShi (Happy): "Indeed it is. However, I do find that the culture here is quite enjoyable as well."
 	set {FoShi.foshi_outline} = false
-	[i]You nod, acknowledging his resolve. {FoShi.name} returns to the floor, sitting in his previous posture.[/i]
-	[i]You exit the room and close the door, leaving {FoShi.name} to his meditation.[/i]
+- "It was probably pretty different, huh."
+	set {player_outline} = true
+	Player (Confused): "It was probably pretty different than here, huh."
+	set {FoShi.foshi_outline} = true
+	FoShi (Happy): "Indeed it was. Though I do find that it isn't too bad here either."
+	set {FoShi.foshi_outline} = false
+- "Your country?"
+	set {player_outline} = true
+	Player (Confused): "Your country? What's that?"
+	set {player_outline} = false
+	[i]{FoShi.name} looks at you strangely.[/i]
+	set {FoShi.foshi_outline} = true
+	FoShi (Confused): "I did tell you yesterday, didn't I? I hail from {FoShi.from}."
+	set {FoShi.foshi_outline} = false
+	[i]{FoShi.name} prepares to return to his meditation.[/i]
+[i]You nod, acknowledging his resolve. {FoShi.name} returns to the floor, sitting in his previous posture.[/i]
+set {FoShi.show_foshi} = false
+[i]You exit the room and close the door, leaving {FoShi.name} to his meditation.[/i]

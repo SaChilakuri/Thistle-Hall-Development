@@ -1,4 +1,7 @@
 [background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
+audio ambient "res://assets/MusicAndSFX/ambience1.wav"
+set {show_player} = true
+set {Minerva.show_minerva} = true
 if {Timeline_Managment.MinervaInt1_1Leave} > 0.0:
 	[i]As the rain lets up, {Minerva.name} calls you over to talk with you. She stand by the door with her backpack.[/i]
 	set {Minerva.minerva_outline} = true
@@ -14,7 +17,10 @@ if {Timeline_Managment.MinervaInt1_1Leave} > 0.0:
 		Minerva (Default): "Just try to be careful. I've heard rumors of something that lives in the mist."
 		Minerva (Happy): "Probably just an urban legend, but you can never be too sure, right?"
 		set {Minerva.minerva_outline} = false
+		set {Minerva.show_minerva} = false
+		audio "res://assets/MusicAndSFX/door open.wav"
 		[i]{Minerva.name} gives you one last wave before walking out of the door and leaving Thistle Hall.[/i]
+		audio "res://assets/MusicAndSFX/door close.wav"
 		[i]You're alone now. It's quiet.[/i]
 		[end_timeline]
 	- "You don't have to leave."
@@ -93,5 +99,6 @@ else:
 	set {player_outline} = true
 	Player (Happy): "Thanks."
 	set {player_outline} = false
+	set {Minerva.show_minerva} = false
 	[i]{Minerva.name} goes into her room, and shuts the door. You're alone in the lobby now.[/i]
 	[i]It's quiet.[/i]

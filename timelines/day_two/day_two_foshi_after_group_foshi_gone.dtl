@@ -1,3 +1,6 @@
+audio ambient "res://assets/MusicAndSFX/the emotional one.wav"
+set {show_player} = true
+set {FoShi.show_foshi} = true
 [i]You approach {FoShi.name}. He is leaning against a wall, head tilted toward the ceiling, staring blankly at nothing.[/i]
 [i]His hands are limp at his side, and his eyes are unfocused and weary, dark bags hanging under them.[/i]
 [i]As you approach, he turns his attention to you.[/i]
@@ -107,3 +110,4 @@ label Questions
 	set {FoShi.foshi_outline} = true
 	FoShi (Happy): "Very well. I shall be out front, sitting on the welcome rock."
 	set {FoShi.foshi_outline} = false
+set {FoShi.show_foshi} = false

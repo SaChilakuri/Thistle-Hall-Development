@@ -1,3 +1,6 @@
+audio ambient "res://assets/MusicAndSFX/ambience1.wav"
+set {show_player} = true
+set {Minerva.show_minerva} = true
 [i]{Minerva.name} stands off to the side of the lobby, just staring at {Silas.name} and {FoShi.name}.[/i]
 [i]As you walk up to her, she turns to face you.[/i]
 set {Minerva.minerva_outline} = true
@@ -33,3 +36,4 @@ Minerva: "It's getting late, and I'm probably not going to sleep super well toni
 Minerva: "I'm going to go to bed now so I can sleep as much as I can. Have a good night."
 set {Minerva.minerva_outline} = false
 [i]{Minerva.name} leaves abruptly without giving you a chance to say anything.[/i]
+set {Minerva.show_minerva} = false

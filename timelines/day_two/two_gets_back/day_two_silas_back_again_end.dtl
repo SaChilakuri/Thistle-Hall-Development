@@ -1,5 +1,11 @@
+audio ambient "res://assets/MusicAndSFX/spooky1.mp3"
+set {show_player} = true
 [i]There is a frantic knocking on the front door just after the sun lowers over the horizon. You look outside to see {Silas.name} and {FoShi.name} standing just outside. You let them in.[/i]
+set {Silas.show_silas} = true
+set {FoShi.show_foshi} = true
 [i]{Silas.name} rushes into the hall, clearly anxious to be back, and glad that he's not outside anymore. {FoShi.name} follows, moving slower and more carefully.[/i]
+set {Minerva.show_minerva} = true
+set {Nathan.show_nathan} = true
 [i]{Minerva.name} and {Nathan.name} both come over quickly at the arrival of the two.[/i]
 set {foshi_outline} = true
 FoShi (Happy): "My friends, I found Brother {Silas.name}. Indeed, that fills my heart with joy. I found him in a nearby grocery store."
@@ -38,16 +44,22 @@ set {nathan_outline} = false
 	Minerva (Angry): "But he was being an asshole! Can't you see that {Silas.name} is clearly scared of something, and {Nathan.name} is making fun of that!"
 	set {minerva_outline} = false
 - Say nothing
+set {Minerva.show_minerva} = false
 [i]{Minerva.name} scoffs and walks away to look for a first aid kit.[/i]
 set {silas_outline} = true
 Silas (Scared): "Guys, you have to believe me! Why would I lie about this? What do I have to gain?"
 set {nathan_outline} = true
 Nathan (Confused): “Yeah, yeah, whatever bro.”
 set {nathan_outline} = false
+set {Minerva.show_minerva} = true
 [i]{Minerva.name} gets back with the first aid and looks over {FoShi.name} and {Silas.name} for any injuries.[/i]
 set {foshi_outline} = true
 FoShi (Happy): “Regardless of the existence of the monster, I am relieved to have found you so soon, Silas. It is better for us all to be united than separated.”
 set {minerva_outline} = true
 Minerva (Happy): "I'm thankful as well. I'm also glad that neither of you have any injuries."
 set {minerva_outline} = false
+set {FoShi.show_foshi} = false
+set {Minerva.show_minerva} = false
+set {Nathan.show_nathan} = false
+set {Silas.show_silas} = false
 [i]{Minerva.name} leaves to put the first aid kit away. {Nathan.name} scoffs and walks off. {Silas.name} and {FoShi.name} both go off to somewhere in the building.[/i]

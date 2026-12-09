@@ -1,3 +1,7 @@
+audio ambient "res://assets/MusicAndSFX/ambience1.wav"
+set {Minerva.show_minerva} = true
+set {Nathan.show_nathan} = true
+set {show_player} = true
 [i]{Minerva.name} walks into the lobby and finds you and {Nathan.name}.[/i]
 set {Minerva.minerva_outline} = true
 Minerva (Default): "{player_name}, who is this?"
@@ -72,6 +76,7 @@ set {Nathan.nathan_outline} = false
 	set {Minerva.minerva_outline} = true
 	Minerva (Default): "Don’t worry about it. I’m going back to my room. I’ll see you guys later."
 	set {Minerva.minerva_outline} = false
+	set {Minerva.show_minerva} = false
 	[i]{Minerva.name} turns and leaves, heading back up the hallway to her room. The door shuts behind her with a soft click.[/i]
 - Stay Silent.
 	set {Minerva.minerva_outline} = true
@@ -91,6 +96,7 @@ set {Nathan.nathan_outline} = false
 	set {Minerva.minerva_outline} = true
 	Minerva (Angry): "Shut up! Just fucking shut up!"
 	set {Minerva.minerva_outline} = false
+	set {Minerva.show_minerva} = false
 	[i]{Minerva.name} whips around and storms off. The door to her room slams shut with a bang.[/i]
 	[i]Standing in the lobby, frozen, {Nathan.name} blinks. He turns to you.[/i]
 	set {Nathan.nathan_outline} = true

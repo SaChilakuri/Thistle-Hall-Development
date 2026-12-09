@@ -1,5 +1,10 @@
+audio ambient "res://assets/MusicAndSFX/spooky1.mp3"
+set {show_player} = true
 [i]There is a frantic knocking on the front door just after the sun lowers over the horizon. You look outside to see {Silas.name} and {FoShi.name} standing just outside. You let them in.[/i]
+set {Silas.show_silas} = true
+set {FoShi.show_foshi} = true
 [i]{Silas.name} rushes into the hall, clearly anxious to be back, and glad that he's not outside anymore. {FoShi.name} follows, moving slower and more carefully.[/i]
+set {Nathan.show_nathan} = true
 [i]{Nathan.name} comes over quickly at the arrival of the two.[/i]
 set {foshi_outline} = true
 FoShi (Happy): "My friends, I found Brother {Silas.name}. Indeed, that fills my heart with joy. I found him in a nearby grocery store."
@@ -27,4 +32,7 @@ Nathan (Confused): “Yeah, yeah, whatever bro.”
 set {foshi_outline} = true
 FoShi (Happy): “Regardless of the existence of the monster, I am relieved to have found you so soon, Silas. It is better for us all to be united than separated.”
 set {foshi_outline} = false
+set {FoShi.show_foshi} = false
+set {Nathan.show_nathan} = false
+set {Silas.show_silas} = false
 [i]{Nathan.name} scoffs and walks off. {Silas.name} and {FoShi.name} both go off to somewhere in the building.[/i]

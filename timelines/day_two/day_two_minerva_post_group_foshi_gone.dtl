@@ -1,4 +1,8 @@
 [background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
+audio ambient "res://assets/MusicAndSFX/ambience1.wav"
+audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav"
+set {show_player} = true
+set {Minerva.show_minerva} = true
 [i]You approach {Minerva.name}. After that big conversation earlier between you, her and {Silas.name}, things seemed to have cooled off a little bit.[/i]
 set {Minerva.minerva_outline} = true
 Minerva (Happy): "Hey. How are you doing?"
@@ -83,5 +87,6 @@ set {player_outline} = true
 Player (Happy): "Thanks. I'll be sure to take a look at it."
 set {Nathan.nathan_outline} = true
 Minerva (Default): "No problem."
+set {Minerva.minerva_outline} = false
 set {Minerva.minerva_outline} = false
 [i]The conversation drifts off, leaving the two of you in silence. You step away from {Minerva.name} and continue on your way.[/i]

@@ -1,6 +1,11 @@
+audio ambient "res://assets/MusicAndSFX/spooky1.mp3"
+set {show_player} = true
 [i]There is a frantic knocking on the front door just after the sun lowers over the horizon. You look outside to see {Silas.name} and {FoShi.name} standing just outside. You let them in.[/i]
+set {FoShi.show_foshi} = true
 [i]{FoShi.name} walks through the doorway. His posture is upright, his steps confident, but his eyes shiftily dart around the lobby as if he is agitated.[/i]
+set {Silas.show_silas} = true
 [i]{Silas.name} follows, out of breath.[/i]
+set {Minerva.show_minerva} = true
 [i]{Minerva.name} comes over quickly at the arrival of the two.[/i]
 set {FoShi.foshi_outline} = true
 FoShi (Happy): “My friends. Brother {Silas.name} has informed me my presence is welcome. Indeed, that fills my heart with joy.”
@@ -17,14 +22,19 @@ FoShi (Sad): "I was lucky. {Silas.name} came to my assistance right in time. The
 set {Minerva.minerva_outline} = true
 Minerva (Shock): "Thank goodness {Silas.name} showed up right in time."
 set {Minerva.minerva_outline} = false
+set {Minerva.show_minerva} = false
 [i]{Minerva.name} walks away to look for a first aid kit.[/i]
 set {FoShi.foshi_outline} = true
 FoShi (Sad): “My friends, I would not deceive you. There is a monster roaming around. I feel that you do not believe me, and it pains me.”
 set {FoShi.foshi_outline} = false
+set {Minerva.show_minerva} = true
 [i]{Minerva.name} gets back with the first aid and looks over {FoShi.name} and {Silas.name} for any injuries[/i]
 set {Silas.silas_outline} = true
 Silas (Happy): "I'm glad that I found {FoShi.name} so soon. I don't know what could have happened to him if he'd been out there for much longer."
 set {Minerva.minerva_outline} = true
 Minerva (Happy): "I'm thankful as well. I'm also glad that neither of you have any injuries."
 set {Minerva.minerva_outline} = false
+set {FoShi.show_foshi} = false
+set {Minerva.show_minerva} = false
+set {Silas.show_silas} = false
 [i]{Minerva.name} leaves to put the first aid kit away. {Silas.name} and {FoShi.name} both go off to somewhere in the building.[/i]

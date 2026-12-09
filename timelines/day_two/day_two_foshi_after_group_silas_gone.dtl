@@ -1,3 +1,6 @@
+audio ambient "res://assets/MusicAndSFX/ambience1.wav"
+set {show_player} = true
+set {FoShi.show_foshi} = true
 [i]You approach {FoShi.name}. He sits on the floor, facing a wall, lost in thought.[/i]
 [i]His eyes are closed, and his eyebrows are furrowed. As you approach, he opens his eyes to look at you.[/i]
 label Questions
@@ -78,3 +81,4 @@ label Questions
  set {FoShi.foshi_outline} = true
  FoShi (Happy): "Very well. I shall be out front, sitting on the welcome rock."
  set {FoShi.foshi_outline} = false
+set {FoShi.show_foshi} = false

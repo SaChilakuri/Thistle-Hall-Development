@@ -1,3 +1,6 @@
+audio ambient "res://assets/MusicAndSFX/ambience1.wav"
+set {show_player} = true
+set {Silas.show_silas} = true
 [i]{Silas.name} stands at one of the front windows of the building, looking outside. It's dark and fog seems to be starting to roll in, so there isn't much to see.[/i]
 [i]He turns over as you walk up to him[/i]
 set {Silas.silas_outline} = true
@@ -94,4 +97,5 @@ set {Silas.silas_outline} = false
 		Silas (Shock): "What's that supposed to mean?"
 		set {Silas.silas_outline} = false
 		[i]You shrug again.[/i]
+set {Silas.show_silas} = true
 [i]{Silas.name} walks off to his room and closes the door.[/i]

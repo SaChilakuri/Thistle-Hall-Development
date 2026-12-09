@@ -1,7 +1,12 @@
+audio ambient "res://assets/MusicAndSFX/spooky1.mp3"
+set {show_player} = true
 [i]There is a frantic knocking on the front door just after the sun lowers over the horizon. You look outside to see {Silas.name} and {FoShi.name} standing just outside. You let them in.[/i]
+set {FoShi.show_foshi} = true
 [i]{FoShi.name} walks through the doorway. His posture is upright, his steps confident, but his eyes shiftily dart around the lobby as if he is agitated.[/i]
+set {Silas.show_silas} = true
 [i]{Silas.name} follows, out of breath.[/i]
 [i]{Nathan.name} comes over quickly at the arrival of the two.[/i]
+set {Nathan.show_nathan} = true
 set {FoShi.foshi_outline} = true
 FoShi (Happy): “My friends. Brother {Silas.name} has informed me my presence is welcome. Indeed, that fills my heart with joy.”
 set {Silas.silas_outline} = true
@@ -28,4 +33,7 @@ Nathan (Confused): “Yeah, yeah, whatever bro.”
 set {Silas.silas_outline} = true
 Silas (Happy): "I'm glad that I found {FoShi.name} so soon. I don't know what could have happened to him if he'd been out there for much longer."
 set {Silas.silas_outline} = false
+set {FoShi.show_foshi} = false
+set {Nathan.show_nathan} = false
+set {Silas.show_silas} = false
 [i]{Nathan.name} scoffs and walks off. {Silas.name} and {FoShi.name} both go off to somewhere in the building.[/i]

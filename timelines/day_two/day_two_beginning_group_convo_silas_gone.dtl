@@ -1,4 +1,10 @@
+audio ambient "res://assets/MusicAndSFX/ambience1.wav"
+audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav"
+set {show_player} = true
 [i]You wake up from a deep sleep. There is faint chatter coming from the lobby, and you can smell pancakes.[/i]
+audio "res://assets/MusicAndSFX/door open.wav"
+set {Minerva.show_minerva} = true
+set {FoShi.show_foshi} = true
 [i]You make your way out of your room to see {Minerva.name} and {FoShi.name} sitting at the big table in the room. They are eating pancakes. {Minerva.name} turns to you as you enter.[/i]
 set {Minerva.minerva_outline} = true
 Minerva (Happy): "Good morning! I found some pancake mix lying around and used that, I hope you don't mind."
@@ -27,4 +33,6 @@ FoShi (Sad): “I have seen it happen before; before, in the dead of night, surv
 set {Minerva.minerva_outline} = true
 Minerva (Sad): "I agree. I hope he's okay out there."
 set {Minerva.minerva_outline} = false
+set {Minerva.show_minerva} = false
+set {FoShi.show_foshi} = false
 [i]{Minerva.name} and {FoShi.name} finish their breakfast and leave the table. You eat your pancakes alone while the others tend to themselves.[/i]

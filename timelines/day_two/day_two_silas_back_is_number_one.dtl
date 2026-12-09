@@ -1,3 +1,6 @@
+audio ambient "res://assets/MusicAndSFX/spooky1.mp3"
+set {show_player} = true
+set {Silas.show_silas} = true
 [i]{Silas.name} sits by the door to his room. He keeps looking over in the direction of the front door of the building, scared that something might come in.[/i]
 [i]He looks up at you when you approach him.[/i]
 set {Silas.silas_outline} = true
@@ -25,4 +28,5 @@ set {Silas.silas_outline} = false
 set {Silas.silas_outline} = true
 Silas: "I can't stay out here. I'm too paranoid for this."
 set {Silas.silas_outline} = false
+set {Silas.show_silas} = false
 [i]He stands up and retreats to his room, locking the door behind himself.[/i]
