@@ -1,11 +1,15 @@
 [background arg="res://assets/Unsorted/sleepwoke.png" fade="0.0"]
 audio ambience "res://assets/MusicAndSFX/the emotional one.wav"
 audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav"
+set {show_player} = true
+audio "res://assets/MusicAndSFX/door knock.wav"
 [i]You can't really sleep after the fight earlier. You toss and turn in bed, worrying about {Silas.name}. You look at your bedside clock. its around midnight. Suddenly, there's a knock on the door.[/i]
 [i]You don't need to get out of bed.. you know for certain {FoShi.name} is on the other side.[/i]
 - Open the door
 	label Door Open
+	audio "res://assets/MusicAndSFX/door open.wav"
 	[i]You open the door.[/i]
+	set {FoShi.show_foshi} = true
 	set {FoShi.foshi_outline} = true
 	FoShi (Default): "{player_name}, do you have time? I would like to talk about {Silas.name}."
 	set {FoShi.foshi_outline} = false
@@ -42,7 +46,30 @@ audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav"
 		set {player_outline} = true
 		Player (Default): "What did you want to talk about?"
 		set {FoShi.foshi_outline} = true
-		FoShi (Default): "I like to ask people what they plan to do in this new world. I find that it helps me to know people better and gives me a judge of their character."
+		FoShi: "First, I would like to ask you if you have any questions for me."
+		set {FoShi.foshi_outline} = false
+		- "What does you name mean?" | [if {FoShi.name} != "F????"] [else="disable" alt_text="You don't have this memory..."]
+			audio "res://assets/MusicAndSFX/memory get.wav"
+			set {player_outline} = true
+			"What does your name mean?"
+			set {player_outline} = false
+			[i]{FoShi.name} smiles.[/i]
+			set {FoShi.foshi_outline} = true
+			FoShi (Happy): "Right. My name. I	had given myself this name after I left my gang, as a way to give myself a new life. the character Fo means buddism, and Shi means teacher. I aspire to be what my name is."
+			set {player_outline} = true
+			Player (Happy): "That's very poetic."
+			set {FoShi.foshi_outline} = true
+			FoShi (Happy): "Thank you."
+			set {FoShi.foshi_outline} = false
+		- "None really come to mind..."
+			set {player_outline} = true
+			Player (Sad): "None really come to mind, sorry..."
+			set {FoShi.foshi_outline} = true
+			FoShi (Happy): "There is no need to apologize, some people are just less curious than others, and that it nothing to be ashamed of."
+			set {FoShi.foshi_outline} = false
+		[i]{FoShi.name} stays silent for a moment before speaking again.[/i]
+		set {FoShi.foshi_outline} = true
+		FoShi (Default): "I also like to ask people what they plan to do in this new world. I find that it helps me to know people better and gives me a judge of their character."
 		set {player_outline} = true
 		Player (Default): "Sure. I don't mind answering that..."
 		set {FoShi.foshi_outline} = true
@@ -83,8 +110,11 @@ audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav"
 		set {FoShi.foshi_outline} = true
 		FoShi (Default): "I wish you a good night."
 		set {FoShi.foshi_outline} = false
+		audio "res://assets/MusicAndSFX/door close.wav"
+		set {FoShi.show_foshi} = false
 		[i]{FoShi.name} turns and walks away from your room. You close your door and go back to your bed. You fall asleep quite quickly after the conversation.[/i]
 - Don't open the door
+	audio "res://assets/MusicAndSFX/door knock.wav"
 	[i]You decide to leave the door closed. You don't feel like talking to him right now. You go back to your bed as he knocks again.[/i]
 	- Open the door
 		jump Door Open

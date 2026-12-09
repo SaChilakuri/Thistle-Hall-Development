@@ -1,12 +1,16 @@
 [background arg="res://assets/Unsorted/rainy_night_lobbyfirstperson.png" fade="0.0"]
 audio ambience "res://assets/MusicAndSFX/the emotional one.wav"
 audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav"
+set {show_player} = true
 [i]You can't really sleep after the fight earlier. You toss and turn in bed. You can't help but feel like you made the wrong choice by kicking out {FoShi.name}. You look at your bedside clock.[/i]
+audio "res://assets/MusicAndSFX/door knock.wav"
 [i]It's around midnight. Suddenly, there's a knock on the door.[/i]
 [i]You get out of bed and look through the peephole in the door. {Silas.name} is on the other side. He looks disheveled, like he had been doing nothing but pulling out his hair since dinner.[/i]
 - Open the door
 	label Door Open
+	audio "res://assets/MusicAndSFX/door open.wav"
 	[i]You open the door.[/i]
+	set {Silas.show_silas} = true
 	set {Silas.silas_outline} = true
 	Silas (Sad): "Hey. I just... wanted to talk about earlier. I'm sorry for making you kick {FoShi.name} out."
 	set {Silas.silas_outline} = false
@@ -57,6 +61,24 @@ audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav"
 		set {Silas.silas_outline} = false
 	[i]{Silas.name} sighs and changes the topic.[/i]
 	set {Silas.silas_outline} = true
+	Silas (Sad): "I miss home."
+	set {Silas.silas_outline} = false
+	- "Home? You mean Wisconsin?" | [if {Silas.from} != "????"] [else="disable" alt_text="You don't have this memory..."]
+		audio "res://assets/MusicAndSFX/memory get.wav"
+		set {player_outline} = true
+		Player (Happy): "Home? You mean Wisconsin?"
+		set {player_outline} = false
+		[i]{Silas.name} lights up as you remember where he's from.[/i]
+		set {Silas.silas_outline} = true
+		Silas (Happy): "Yeah! It's really beautiful in the fall, and during the spring you can go out hiking and it's really nice! Just make sure to pull any garlic mustard, it's invasive!"
+		set {Silas.silas_outline} = false
+	- "Yeah, I imagine it's probably hard."
+		set {player_outline} = true
+		Player (Sad): "Yeah, I imagine its pretty hard being away from home..."
+		set {Silas.silas_outline} = true
+		Silas (Happy): "Yeah, it is. It's really nice in {Silas.from}, you should go sometime."
+		set {Silas.silas_outline} = false
+	set {Silas.silas_outline} = true
 	Silas (Sad): "Anyway, I kinda just wanted someone to talk to, and since you don't really seem to hate me like {Minerva.name} does, I figured I might as well, right?"
 	set {Silas.silas_outline} = false
 	- "I'm willing to talk for a bit."
@@ -102,9 +124,12 @@ audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav"
 		set {Silas.silas_outline} = true
 		Silas (Default): "Yeah. Makes sense. Ill see you tomorrow then."
 		set {Silas.silas_outline} = false
+		set {Silas.show_silas} = false
 		[i]Silas turns and walks through the hallway before disappearing into his room.[/i]
+		audio "res://assets/MusicAndSFX/door close.wav"
 		[i]You close the door to your room and go back to bed. You're actually able to fall asleep now, and it sleep overtakes you quickly.[/i]
 - Don't open the door
+	audio "res://assets/MusicAndSFX/door knock.wav"
 	[i]You decide to leave the door closed. You don't feel like talking to him right now. You go back to your bed as he knocks again.[/i]
 	- Open the door
 		jump Door Open
