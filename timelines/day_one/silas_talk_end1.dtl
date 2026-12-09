@@ -1,16 +1,19 @@
-[background arg="res://assets/Unsorted/rainy_night_lobbyfirstperson.png" fade="0.0"]
+[background arg="res://assets/Unsorted/sleepwoke.png" fade="0.0"]
+set {vig_enabled} = true
 audio ambience "res://assets/MusicAndSFX/the emotional one.wav"
 audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav"
-set {show_player} = true
 [i]You can't really sleep after the fight earlier. You toss and turn in bed. You can't help but feel like you made the wrong choice by kicking out {FoShi.name}. You look at your bedside clock.[/i]
 audio "res://assets/MusicAndSFX/door knock.wav"
-[i]It's around midnight. Suddenly, there's a knock on the door.[/i]
+[i]Suddenly, there's a knock on the door.[/i]
 [i]You don't need to get out of bed to know that {Silas.name} is on the other side. He sounds horrible, like he had been doing nothing but pulling out his hair since dinner.[/i]
-- Open the door
+- Go talk to him
 	label Door Open
 	audio "res://assets/MusicAndSFX/door open.wav"
-	[i]You open the door.[/i]
+	[background arg="res://assets/Unsorted/rainy_night_lobbyfirstperson.png" fade="0.0"]
+	set {vig_enabled} = false
 	set {Silas.show_silas} = true
+	set {show_player} = true
+	[i]Silas leads you to the lobby.[/i]
 	set {Silas.silas_outline} = true
 	Silas (Sad): "Hey. I just... wanted to talk about earlier. I'm sorry for making you kick {FoShi.name} out."
 	set {Silas.silas_outline} = false
@@ -127,12 +130,17 @@ audio "res://assets/MusicAndSFX/door knock.wav"
 		set {Silas.show_silas} = false
 		[i]Silas turns and walks through the hallway before disappearing into his room.[/i]
 		audio "res://assets/MusicAndSFX/door close.wav"
-		[i]You close the door to your room and go back to bed. You're actually able to fall asleep now, and it sleep overtakes you quickly.[/i]
-- Don't open the door
+		[background arg="res://assets/Unsorted/sleep-export.png" fade="0.0"]
+		set {vig_enabled} = true
+		[i]You close the door to your room and go back to bed. You're actually able to fall asleep now...[/i]
+		audio SFX "res://assets/MusicAndSFX/passing time.wav"
+		[wait time="6.0"]
+- Ignore him
 	audio "res://assets/MusicAndSFX/door knock.wav"
 	[i]You decide to leave the door closed. You don't feel like talking to him right now. You go back to your bed as he knocks again.[/i]
-	- Open the door
+	- Talk to him
 		jump Door Open
-	- Still don't open the door
+	- Still ignore him
 		[i]He stops knocking. You eventually fall asleep.[/i]
-[signal arg="journal"]
+		audio SFX "res://assets/MusicAndSFX/passing time.wav"
+		[wait time="6.0"]

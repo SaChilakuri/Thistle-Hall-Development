@@ -72,8 +72,11 @@ label inital_convo
 	set {FoShi.foshi_outline} = true
 	set {FoShi.name} = "F?????"
 	FoShi (Confused): "Oh? You just want my name? I am {FoShi.name}.”
+	set {player_outline} = true
 	Player (Confused): "Uh, could you repeat that for me?"
+	set {FoShi.foshi_outline} = true
 	FoShi (Happy): "Why of course, I understand it is not the typical name, my name is {FoShi.name}."
+	set {player_outline} = true
 	Player (Sad): "Uh... got it."
 	[i]For some reason... you can't hold onto the monk's name... like it slips out of your memorys grasp...
 	[i]You feel like you must write this down... so you cannot forget...
@@ -86,14 +89,18 @@ label inital_convo
 	Player (Default): "Where are you from?"
 	set {FoShi.foshi_outline} = true
 	FoShi (Default): “A difficult question to answer. From a geographical view, {FoShi.from}. Mentally, I come from a state of anguish and reproach."
+	set {player_outline} = true
 	Player (Scared): "Uh, where?"
+	set {FoShi.foshi_outline} = true
 	FoShi (Confused): "Hm? Did you not hear the first time? I hail from {FoShi.from}."
+	set {player_outline} = true
 	Player (Sad): "...Got it."
+	set {FoShi.foshi_outline} = true
 	FoShi (Happy): "Spiritually, I come from the stream of rebirth—old energy in a new body; and biologically, I come from my parents."
 	FoShi (Default): "However, I see that none of these are the answers that you seek. I understand. You wish to know my home, yes?"
 	FoShi (Default): "Well, I have traveled far and wide these lonesome lands, seen all that humanity has become—dictators, cruelty masquerading as kindness, exclusivity of others…"
 	FoShi (Default): "In recent times, I have not called a place home; rather, the world has become my home.”
-	set {FoShi.foshi_outline} = true
+	set {player_outline} = true
 	Player (Confused): "You, you do talk a lot, don't you...?"
 	set {FoShi.foshi_outline} = true
 	FoShi (Default): "I simply seek to give you an accurate picture of who I am."
