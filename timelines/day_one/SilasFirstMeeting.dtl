@@ -13,6 +13,8 @@ set {show_player} = false
 - Minerva wouldn't be too happy if I denied this guy shelter.
 [i]You open the door. the boy seems delighted.[/i]
 [background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
+set {Silas.show_silas} = true
+set {show_player} = true
 audio "res://assets/MusicAndSFX/door open.wav"
 set {Silas.name} = "S????"
 set {Silas.silas_outline} = true

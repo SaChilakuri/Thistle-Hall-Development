@@ -30,6 +30,7 @@ wait_time = 1.1
 one_shot = true
 
 [node name="ColorRect2" type="ColorRect" parent="." unique_id=1693192908]
+z_index = -10
 offset_left = -654.0
 offset_top = -394.0
 offset_right = 707.0

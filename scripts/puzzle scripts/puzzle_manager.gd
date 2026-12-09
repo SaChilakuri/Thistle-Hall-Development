@@ -36,8 +36,8 @@ func _process(_delta: float) -> void:
 		count_label.text = "Puzzles: " + str(num_puzzles) + "/" + str(total_puzzles)
 
 		# If player jumps, remove 5 seconds from the timer
-		if Input.is_action_just_pressed("click"):
-			time -= 10
+		if Input.is_action_just_pressed("click") and time >= 6:
+			time -= 6
 
 func _next_puzzle():
 	# Purpose:
@@ -66,6 +66,7 @@ func _on_puzzle_complete():
 	print(total_puzzles)
 	if num_puzzles > total_puzzles - 1:
 		timer.stop()
+		$Curious.play()
 		display_message("Puzzles solved!")
 		await get_tree().create_timer(3).timeout
 		$Fade/ColorRect/AnimationPlayer.play("fade_in")

@@ -37,9 +37,10 @@ var memory_log : Dictionary[int, Memory]= {
 var journal_after_timeline = false
 var puzzle_after_timeline = false
 var current_timeline = 'aaa'
-var timeline_count = 2
+var timeline_count = 4
 var tutorial_puzzle = true
 var new_timeline = false
+var clear_journal = false
 
 var important_choices = {
 	"FoShiKickedOut" = null,
