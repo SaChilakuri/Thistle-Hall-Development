@@ -41,18 +41,21 @@ func _ready() -> void:
 	Dialogic.timeline_ended.connect(_on_timeline_ended)
 
 func _on_timeline_ended():
+	print(GameManager.new_timeline)
 	if GameManager.journal_after_timeline == true:
 		_journal_time()
 	elif GameManager.puzzle_after_timeline == true:
 		_puzzle_time()
 	else:
-		if GameManager.new_timeline == true:
+		if GameManager.timeline_count != timeline_chains[GameManager.current_timeline].size() - 1:
+			GameManager.timeline_count += 1
+		elif GameManager.new_timeline:
 			GameManager.new_timeline = false
 			GameManager.timeline_count = 0
-			Dialogic.start(timeline_chains[GameManager.current_timeline][GameManager.timeline_count])
-		elif GameManager.timeline_count != timeline_chains[GameManager.current_timeline].size() - 1:
-			GameManager.timeline_count += 1
-			Dialogic.start(timeline_chains[GameManager.current_timeline][GameManager.timeline_count])		
+		print('TIMELINE MANAGER COUNT')
+		print(GameManager.current_timeline)
+		print(GameManager.timeline_count)
+		Dialogic.start(timeline_chains[GameManager.current_timeline][GameManager.timeline_count])
 
 func _journal_time():
 	#Starts up the journal
@@ -81,10 +84,14 @@ func _on_journal_finished(journal):
 
 func _on_puzzle_finished():
 	print('_on_puzzle_finished')
+	if GameManager.tutorial_puzzle:
+		GameManager.tutorial_puzzle = false
 	_on_timeline_ended()
 
 func _on_puzzle_failed():
 	print('failed puzzle :(')
+	if GameManager.tutorial_puzzle:
+		Dialogic.start("res://timelines/day_one/FailedPuzzleTutorial.dtl")
 	_on_timeline_ended()
 
 

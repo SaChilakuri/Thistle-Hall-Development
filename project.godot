@@ -37,6 +37,7 @@ directories/dch_directory={
 "Silas": "res://assets/Characters/Silas/Silas.dch"
 }
 directories/dtl_directory={
+"FailedPuzzleTutorial": "res://timelines/day_one/FailedPuzzleTutorial.dtl",
 "MinervaFirstMeeting": "res://timelines/day_one/MinervaFirstMeeting.dtl",
 "SilasFirstMeeting": "res://timelines/day_one/SilasFirstMeeting.dtl",
 "after_puzzle_tutorial_complete": "res://timelines/day_one/after_puzzle_tutorial_complete.dtl",

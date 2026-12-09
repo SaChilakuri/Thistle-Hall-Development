@@ -30,7 +30,7 @@ func _process(_delta: float) -> void:
 			tutorial.visible = false
 			puzzle_switch = false
 			_next_puzzle()
-	else:
+	elif not puzzle_switch:
 		timer_label.text = "Time Remaining: " + str(time)
 		count_label.text = "Puzzles: " + str(num_puzzles) + "/" + str(total_puzzles)
 
@@ -71,6 +71,7 @@ func _on_puzzle_complete():
 		timer_label.visible = false
 		count_label.visible = false
 		timer.stop()
+		queue_free()
 	else:
 		num_puzzles += 1
 		_next_puzzle.call_deferred()
@@ -85,10 +86,5 @@ func _on_timer_timeout() -> void:
 	if time > 0:
 		time -= 1
 	else:
-		print('L')
 		emit_signal("puzzles_failed")
-		timer_label.visible = false
-		count_label.visible = false
-		if tutorial_puzzle:
-			print("ok try again lol")
-		timer.stop()
+		queue_free()
