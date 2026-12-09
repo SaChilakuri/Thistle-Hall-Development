@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b2lcsoi34b3o3"
-path="res://.godot/imported/minveranfoshi_peephole.png-722b0f21239e3f6c0a5de1a2ff050706.ctex"
+path="res://.godot/imported/minveranfoshi_peephole.png-0f426c270b734c95976f8cdaac3dc25c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Characters/Minerva/minerva_portraits/minveranfoshi_peephole.png"
-dest_files=["res://.godot/imported/minveranfoshi_peephole.png-722b0f21239e3f6c0a5de1a2ff050706.ctex"]
+source_file="res://assets/Characters/Minerva/minveranfoshi_peephole.png"
+dest_files=["res://.godot/imported/minveranfoshi_peephole.png-0f426c270b734c95976f8cdaac3dc25c.ctex"]
 
 [params]
 

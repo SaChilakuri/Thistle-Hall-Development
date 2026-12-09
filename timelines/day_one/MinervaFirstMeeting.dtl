@@ -5,16 +5,18 @@ set {show_player} = true
 audio "res://assets/MusicAndSFX/door knock.wav" [volume="6.0"]
 [i]You hear a knocking at the door, curious, you head over to the door...
 [i]Looking through the peephole of the front door, you see a girl and a man standing in the pouring rain...[/i]
-set {Minerva.minerva_outline} = true
+set {show_player} = false
+[background arg="res://assets/Characters/Minerva/minveranfoshi_peephole.png" fade="0.0"]
 Minerva (Angry): "Hey, let us in! I know there's someone here, I can see that lamp in the window!"
-set {Minerva.minerva_outline} = false
 [i]You look over to the left and sure enough, a bright lamp sits on the windowsill. You don't remember putting it there...
 [i]The girl continues pounding on the door...
 - They can stay as long as they need to.
 	audio "res://assets/MusicAndSFX/door open.wav"
 	[i]You open the door.[/i]
+	[background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
 	set {Minerva.show_minerva} = true
 	set {FoShi.show_foshi} = true
+	set {show_player} = true
 	set {Minerva.minerva_outline} = true
 	Minerva (Happy): "Oh thank God, somebody else. Do you know how long we've been alone out there? Regardless, thank you for letting us in."
 	audio "res://assets/MusicAndSFX/door close.wav"
@@ -24,9 +26,11 @@ set {Minerva.minerva_outline} = false
 - It's pouring. It would be polite to let them stay until it lets up.
 	audio "res://assets/MusicAndSFX/door open.wav"
 	[i]You open the door.[/i]
+	[background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
 	set {Minerva.show_minerva} = true
 	set {FoShi.show_foshi} = true
 	set {Minerva.minerva_outline} = true
+	set {show_player} = true
 	Minerva (Happy): "Oh thank God, somebody else. Do you know how long we've been alone out there? Regardless, thank you for letting us in."
 	audio "res://assets/MusicAndSFX/door close.wav"
 	set {player_outline} = true
@@ -35,8 +39,10 @@ set {Minerva.minerva_outline} = false
 - She knows you're in here, it would be stupid to pretend otherwise.
 	audio "res://assets/MusicAndSFX/door open.wav"
 	[i]You open the door.
+	[background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
 	set {Minerva.show_minerva} = true
 	set {FoShi.show_foshi} = true
+	set {show_player} = true
 	set {Minerva.minerva_outline} = true
 	Minerva (Happy): "Oh thank God, somebody else. Do you know how long we've been alone out there? Regardless, thank you for letting us in."
 	audio "res://assets/MusicAndSFX/door close.wav"

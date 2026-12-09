@@ -3,13 +3,16 @@ set {show_player} = true
 audio ambience "res://assets/MusicAndSFX/ambience1.wav"
 audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav" [volume="6.0" loop="true"]
 audio "res://assets/MusicAndSFX/door knock.wav"
-[i]You peek through the peephole. There is a boy standing in the rain. He's soaked. He knocks again and glances behind himself, like he's scared hes being followed.[/i]
+[i]For the second time today, you hear a knock on the door. You peek through the peephole...
+set {show_player} = false
+[background arg="res://assets/Characters/Silas/silas_portraits/silas_peephole.png" fade="0.0"]
+[i]There is a boy standing in the rain. He's soaked. He knocks again and glances behind himself, like he's scared hes being followed.[/i]
 [i]He knocks once more.[/i]
 - Open the door. He's drenched.
 - You already let two people in, what's one more?
 - Minerva wouldn't be too happy if I denied this guy shelter.
-set {Silas.show_silas} = true
 [i]You open the door. the boy seems delighted.[/i]
+[background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
 audio "res://assets/MusicAndSFX/door open.wav"
 set {Silas.name} = "S????"
 set {Silas.silas_outline} = true
