@@ -18,22 +18,17 @@ var timeline_chains = {
 	'aaa' : ["res://timelines/day_one/exposition_puzzle_tutorial.dtl", "res://timelines/day_one/after_puzzle_tutorial_complete.dtl", "res://timelines/day_one/MinervaFirstMeeting.dtl", 
 		"res://timelines/day_one/SilasFirstMeeting.dtl", "res://timelines/day_one/big_fight_day_1.dtl"],
 	# SPLIT ONE - Kicking Fo'Shi out or not
-	'aaB' : ["res://timelines/day_one/foshi_talk_end1.dtl", "res://timelines/day_two/day_two_minerva_post_group_silas_gone.dtl", 
-		"res://timelines/day_two/day_two_minerva_rain_midday_silas_gone.dtl"],
-	'aaC' : ["res://timelines/day_one/silas_talk_end1.dtl", "res://timelines/day_two/day_two_minerva_post_group_foshi_gone.dtl", 
-		"res://timelines/day_two/day_two_minerva_rain_midday_foshi_gone.dtl"],
-	# DAY 2
-	'Caa': ["res://timelines/day_two/day_two_beginning_group_convo_foshi_gone.dtl","res://timelines/day_two/day_two_minerva_rain_midday_foshi_gone.dtl","res://timelines/day_two/day_two_nathan_welcome.dtl"],
-	'Baa': ["res://timelines/day_two/day_two_beginning_group_convo_silas_gone.dtl","res://timelines/day_two/day_two_minerva_rain_midday_silas_gone.dtl","res://timelines/day_two/day_two_nathan_welcome.dtl"],
-	# SPLIT 3 - Let Nathan in or turn him away
-	'BMN':["res://timelines/day_two/day_two_minerva_and_nathan_first_meeting.dtl", "",""],
-	'BMG':["",],
-	'BGN':["res://timelines/day_two/day_two_nathan_garden.dtl",],
-	'BGG':["",],
-	'CMN':["res://timelines/day_two/day_two_minerva_and_nathan_first_meeting.dtl",],
-	'CMG':["",],
-	'CGN':["res://timelines/day_two/day_two_nathan_garden.dtl",""],
-	'CGG':["",],
+	'aaB' : ["res://timelines/day_one/foshi_talk_end1.dtl","res://timelines/day_two/day_two_beginning_group_convo_silas_gone.dtl","res://timelines/day_two/day_two_minerva_post_group_silas_gone.dtl","res://timelines/day_two/day_two_pre_departure_foshi.dtl","res://timelines/day_two/day_two_minerva_rain_midday_silas_gone.dtl","res://timelines/day_two/day_two_nathan_welcome.dtl"],
+	'aaC' : ["res://timelines/day_one/silas_talk_end1.dtl","res://timelines/day_two/day_two_beginning_group_convo_foshi_gone.dtl","res://timelines/day_two/day_two_minerva_post_group_foshi_gone.dtl","res://timelines/day_two/day_two_silas_post_group.dtl","res://timelines/day_two/day_two_minerva_rain_midday_foshi_gone.dtl","res://timelines/day_two/day_two_nathan_welcome.dtl"],
+	# SPLIT 2,3 - Let Minerva Leave, Let Nathan in or turn him away
+	'BMN':["res://timelines/day_two/day_two_minerva_and_nathan_first_meeting.dtl", "res://timelines/day_two/two_gets_back/day_two_silas_back_again_end.dtl","res://timelines/day_two/day_two_minerva_after_monster_encounter.dtl","res://timelines/day_two/day_two_silas_back_is_number_one.dtl","res://timelines/day_two/day_two_foshi_after_group_silas_gone.dtl",],
+	'BMG':["res://timelines/day_two/two_gets_back/day_two_silas_back_again_end_no_nathan.dtl","res://timelines/day_two/day_two_minerva_after_monster_encounter.dtl","res://timelines/day_two/day_two_silas_back_is_number_one.dtl","res://timelines/day_two/day_two_foshi_after_group_silas_gone.dtl",],
+	'BGN':["res://timelines/day_two/day_two_nathan_garden.dtl","res://timelines/day_two/two_gets_back/day_two_silas_back_again_end_no_minerva.dtl","res://timelines/day_two/day_two_minerva_after_monster_encounter.dtl","res://timelines/day_two/day_two_silas_back_is_number_one.dtl","res://timelines/day_two/day_two_foshi_after_group_silas_gone.dtl",],
+	'BGG':["res://timelines/day_two/two_gets_back/day_two_silas_back_again_end_no_minerva_no_nathan.dtl","res://timelines/day_two/day_two_minerva_after_monster_encounter.dtl","res://timelines/day_two/day_two_silas_back_is_number_one.dtl","res://timelines/day_two/day_two_foshi_after_group_silas_gone.dtl",],
+	'CMN':["res://timelines/day_two/day_two_minerva_and_nathan_first_meeting.dtl","res://timelines/day_two/two_gets_back/day_two_foshi_back_again_end.dtl","res://timelines/day_two/day_two_minerva_after_monster_encounter.dtl","res://timelines/day_two/day_two_foshi_after_group_foshi_gone.dtl","res://timelines/day_two/day_two_silas_back_is_number_two.dtl"],
+	'CMG':["res://timelines/day_two/two_gets_back/day_two_foshi_back_again_end_no_nathan.dtl","res://timelines/day_two/day_two_minerva_after_monster_encounter.dtl","res://timelines/day_two/day_two_foshi_after_group_foshi_gone.dtl","res://timelines/day_two/day_two_silas_back_is_number_two.dtl"],
+	'CGN':["res://timelines/day_two/day_two_nathan_garden.dtl","res://timelines/day_two/two_gets_back/day_two_foshi_back_again_end_no_minerva.dtl","res://timelines/day_two/day_two_minerva_after_monster_encounter.dtl","res://timelines/day_two/day_two_foshi_after_group_foshi_gone.dtl","res://timelines/day_two/day_two_silas_back_is_number_two.dtl"],
+	'CGG':["res://timelines/day_two/two_gets_back/day_two_foshi_back_again_end_no_nathan_minerva.dtl","res://timelines/day_two/day_two_minerva_after_monster_encounter.dtl","res://timelines/day_two/day_two_foshi_after_group_foshi_gone.dtl","res://timelines/day_two/day_two_silas_back_is_number_two.dtl"],
 }
 
 func _ready() -> void:

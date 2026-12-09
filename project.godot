@@ -41,7 +41,8 @@ directories/dtl_directory={
 "MinervaFirstMeeting": "res://timelines/day_one/MinervaFirstMeeting.dtl",
 "SilasFirstMeeting": "res://timelines/day_one/SilasFirstMeeting.dtl",
 "after_puzzle_tutorial_complete": "res://timelines/day_one/after_puzzle_tutorial_complete.dtl",
-"big_fight_day_1": "res://timelines/day_one/big_fight_day_1.dtl",
+"arrival-post-group-convo-glue": "res://timelines/day_two/arrival-post-group-convo-glue.dtl",
+"big_fight_day_1": "res://timelines/big_fight_day_1.dtl",
 "day_two_beginning_group_convo_foshi_gone": "res://timelines/day_two/day_two_beginning_group_convo_foshi_gone.dtl",
 "day_two_beginning_group_convo_silas_gone": "res://timelines/day_two/day_two_beginning_group_convo_silas_gone.dtl",
 "day_two_foshi_after_group_foshi_gone": "res://timelines/day_two/day_two_foshi_after_group_foshi_gone.dtl",
@@ -70,6 +71,7 @@ directories/dtl_directory={
 "exposition_puzzle_tutorial": "res://timelines/day_one/exposition_puzzle_tutorial.dtl",
 "foshi_meeting": "res://timelines/day_one/foshi_meeting.dtl",
 "foshi_talk_end1": "res://timelines/day_one/foshi_talk_end1.dtl",
+"pre-departure glue": "res://timelines/day_two/pre-departure glue.dtl",
 "silas_talk_end1": "res://timelines/day_one/silas_talk_end1.dtl"
 }
 layout/style_directory={
@@ -144,6 +146,7 @@ variables={
 "foshi_silas_monster2": false,
 "foshi_where_from1_1": 0.0,
 "foshi_who1_1": 0.0,
+"left_day_1": "0.0",
 "minerva_day_2_leave": false,
 "nathan_charming_asked": false,
 "nathan_day_2_let_in": false,

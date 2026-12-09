@@ -60,6 +60,7 @@ set {Minerva.minerva_outline} = false
 - He stays.
  [signal arg="aaB"]
  set {player_outline} = true
+ set {Timeline_Managment.left_day_1} = "Silas"
  Player (Angry): "He stays... you can't just kick him out because of his past mistakes..."
  set {Silas.silas_outline} = true
  Silas (Angry): "Oh fuck you! You don't even know this guy and you're siding with him?!"
@@ -112,6 +113,7 @@ set {Minerva.minerva_outline} = false
 - He is right. He can't stay here.
  [signal arg="aaC"]
  set {player_outline} = true
+ set {Timeline_Managment.left_day_1} = "Fo'Shi"
  Player (Angry): "I can't let someone who has destroyed the home of others stay here. You need to leave."
  set {FoShi.foshi_outline} = true
  FoShi (Sad): "Very well. The myriad roads of life converge more than once. I believe we will meet again, friends."

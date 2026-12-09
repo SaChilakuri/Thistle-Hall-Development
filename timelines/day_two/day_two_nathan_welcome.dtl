@@ -210,3 +210,25 @@ if {Nathan.turned_away} == false:
 		Nathan (Happy): "Aw hell yeah man! You're a real lifesaver!"
 		set {Nathan.nathan_outline} = false
 		Nathan: [i]{Nathan.name} plops down into one of the chairs in the lobby and proceeds to make himself comfortable.[/i]
+if {Timeline_Managment.left_day_1} == "Silas":
+	if {Timeline_Managment.minerva_day_2_leave} == false:
+		if {Timeline_Managment.nathan_day_2_let_in} == true:
+			[signal arg="BMN"]
+		else:
+			[signal arg="BMG"]
+	else:
+		if {Timeline_Managment.nathan_day_2_let_in} == true:
+			[signal arg="BGN"]
+		else:
+			[signal arg="BGG"]
+else:
+	if {Timeline_Managment.minerva_day_2_leave} == false:
+		if {Timeline_Managment.nathan_day_2_let_in} == true:
+			[signal arg="CMN"]
+		else:
+			[signal arg="CMG"]
+	else:
+		if {Timeline_Managment.nathan_day_2_let_in} == true:
+			[signal arg="CGN"]
+		else:
+			[signal arg="CGG"]
