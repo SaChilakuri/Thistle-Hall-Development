@@ -25,6 +25,9 @@ func _ready() -> void:
 	num_learnable = int(GameManager.learnt_mem_codes_today.size() / 2 + 1) 
 	if GameManager.learnt_mem_codes_today == []:
 		num_learnable = 0
+		learnt_label.visible = true
+		learnt_label.text = "You have no memories to learn today..."
+		learnt_label_timer.start()
 	_update_memories_to_learn_label()
 
 func create_journal_button(memory_code: int, side: String = "left"):

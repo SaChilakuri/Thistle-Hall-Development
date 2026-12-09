@@ -52,7 +52,7 @@ audio "res://assets/MusicAndSFX/door knock.wav"
 		set {memory_option} = true
 		FoShi: "First, I would like to ask you if you have any questions for me."
 		set {FoShi.foshi_outline} = false
-		- What does your name mean? | [if {FoShi.name} != "F?????"] [else="disable" alt_text="You don't have this memory..."]
+		- What does your name mean? | [if {FoShi.name} == "Fo'Shi"] [else="disable" alt_text="You don't have this memory..."]
 			audio "res://assets/MusicAndSFX/memory get.wav"
 			set {player_outline} = true
 			Player (Confused): "What does your name mean?"

@@ -44,6 +44,7 @@ set {Minerva.minerva_outline} = false
 	set {Minerva.minerva_outline} = true
 	Minerva (Default): "I suppose you're right. He'll probably be fine until {FoShi.name} finds him."
 	set {Minerva.minerva_outline} = false
+set {memory_option} = true
 set {Minerva.minerva_outline} = true
 Minerva: "Kind of random, but do you have any yarn? I've been fresh out of luck anywhere for finding it."
 set {Minerva.minerva_outline} = false
@@ -74,6 +75,7 @@ set {Minerva.minerva_outline} = false
 	set {Minerva.minerva_outline} = true
 	Minerva (Sad): "I guess that makes sense. It's not really a common thing to have lying around."
 	set {Minerva.minerva_outline} = false
+set {memory_option} = false
 [i]The two of you fall into silence.[/i]
 set {Minerva.minerva_outline} = true
 Minerva (Default): "I just remembered, I saw probably one of your journals in the corner of the lobby, hidden behind that plant by the door."

@@ -1,8 +1,6 @@
 extends CharacterBody2D
-@onready var player_sprite: Sprite2D = $Sprite2D
 @onready var player: CharacterBody2D = $"."
 @onready var puzzle_scene: Node2D = get_parent() as Node2D
-@onready var hover_sprite: Panel = $Control/Panel
 
 const SPEED = 500
 const JUMP_VELOCITY = -400.0
@@ -31,7 +29,7 @@ func _physics_process(_delta: float) -> void:
 		
 		var y_direction := Input.get_axis("player_up", "player_down")
 		if y_direction == 1:
-			$AnimatedSprite2D.play("Idle")
+			$AnimatedSprite2D.play("Forward")
 		elif y_direction == -1:
 			$AnimatedSprite2D.play("Back")
 		if y_direction:

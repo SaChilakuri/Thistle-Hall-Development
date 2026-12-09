@@ -109,3 +109,4 @@ set {FoShi.foshi_outline} = true
 FoShi (Happy): "To frogs in wells, flowers in gardens, and hermits on mountains\: We are not tired, the peak and I, nor I of him, nor he of me!"
 set {FoShi.foshi_outline} = false
 [i]He drinks. You do too.[/i]
+[signal arg="END_GAME"]

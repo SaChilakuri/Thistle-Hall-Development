@@ -50,13 +50,14 @@ label Questions
  FoShi (Default): "Tonight, I shall drink to frogs in wells, flowers in gardens, and hermits on mountains."
  FoShi (Happy): "Across moonlight, our hearts will beat as one. Do you care to join me, friend?"
  set {player_outline} = true
- Player (Default): "Aren’t monks not supposed to drink?"
+ Player (Default): "Aren’t monks not supposed to drink..?"
  set {FoShi.foshi_outline} = true
  FoShi (Default): "Indeed, alcohol clouds judgement and leads to negative karma acquisition."
  FoShi (Happy): However, all nearby are friends to whom I bear only praise; no malice should arise from goodwill.
  FoShi (Happy): Moreover, no toast is made complete without wine. So? Care to join?
  set {FoShi.foshi_outline} = false
  - "Yeah, sure."
+  [signal arg="MLD"]
   set {player_outline} = true
   Player: "Yeah, sure."
   set {FoShi.foshi_outline} = true
@@ -64,6 +65,7 @@ label Questions
   set {FoShi.foshi_outline} = false
   set {FoShi.moonlight_drinking_accepted} = true
  - "Nah, I don't drink."
+  [signal arg="GAME_END"]
   set {player_outline} = true
   Player: "Nah, I don't drink."
   set {FoShi.foshi_outline} = true

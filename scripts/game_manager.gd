@@ -41,6 +41,7 @@ var timeline_count = 0
 var tutorial_puzzle = true
 var new_timeline = false
 var clear_journal = false
+var end_game = false
 
 var important_choices = {
 	"FoShiKickedOut" = null,
@@ -75,6 +76,9 @@ func _on_dialogic_signal(signal_arg: String):
 		print("memory code: " + signal_arg)
 		learn_memory(mem_code_int)
 		print(learnt_mem_codes_today)
+	elif signal_arg == "END_GAME":
+		print("end game signal received")
+		end_game = true
 	elif signal_arg == "journal":
 		journal_after_timeline = true
 		print("journal" + str(journal_after_timeline))

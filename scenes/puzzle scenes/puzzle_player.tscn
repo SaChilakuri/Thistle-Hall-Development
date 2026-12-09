@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://debf07nuvr4ll"]
 
 [ext_resource type="Script" uid="uid://b36fcfrkogmwe" path="res://scripts/puzzle scripts/player_puzzle.gd" id="1_hgwrv"]
+[ext_resource type="Texture2D" uid="uid://cuhq7h40jfi1k" path="res://assets/Puzzle/player_move/front_walk.png" id="3_cqu00"]
 [ext_resource type="Texture2D" uid="uid://dl51xsb5mx6bw" path="res://assets/Puzzle/player_move/back_walk.png" id="3_d7u2f"]
 [ext_resource type="Texture2D" uid="uid://bsflelo4x2kqg" path="res://assets/Puzzle/player_move/stand_front.png" id="4_cqu00"]
 [ext_resource type="Texture2D" uid="uid://ckl8pwq08nedi" path="res://assets/Puzzle/player_move/go_left.png" id="5_cmra1"]
@@ -17,6 +18,14 @@ animations = [{
 }],
 "loop": 1,
 "name": &"Back",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_cqu00")
+}],
+"loop": 1,
+"name": &"Forward",
 "speed": 5.0
 }, {
 "frames": [{
@@ -55,4 +64,4 @@ shape = SubResource("RectangleShape2D_kgjkr")
 position = Vector2(9.536743e-07, -15)
 scale = Vector2(0.73999995, 0.73999995)
 sprite_frames = SubResource("SpriteFrames_xadyu")
-animation = &"Idle"
+animation = &"Forward"
