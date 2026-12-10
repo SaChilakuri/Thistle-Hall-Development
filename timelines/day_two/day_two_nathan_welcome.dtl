@@ -1,3 +1,4 @@
+[background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
 audio ambient "res://assets/MusicAndSFX/ambience1.wav"
 audio "res://assets/MusicAndSFX/door knock.wav"
 set {show_player} = true

@@ -1,4 +1,5 @@
 audio ambient "res://assets/MusicAndSFX/ambience1.wav"
+[background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
 set {Minerva.show_minerva} = true
 set {Nathan.show_nathan} = true
 set {show_player} = true
@@ -67,7 +68,7 @@ set {Nathan.nathan_outline} = false
 	set {Nathan.nathan_outline} = true
 	Nathan (Sad): "Aaaand you're not listening to me. I get it. I know when I'm not wanted..."
 	set {Nathan.nathan_outline} = false
-	set {Minerva.show_minerva} = false
+	set {Nathan.show_nathan} = false
 	[i]{Nathan.name} walks off with exaggerated sadness, glancing back at {Minerva.name} every so often before slumping down in a chair, overdoing his moping.[/i]
 	set {Minerva.show_minerva} = false
 	[i]{Minerva.name} lets out a small quiet laugh at his behavior before shaking her head and walking away.[/i]

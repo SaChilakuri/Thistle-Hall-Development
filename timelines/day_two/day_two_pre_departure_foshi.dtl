@@ -1,3 +1,4 @@
+[background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
 audio ambient "res://assets/MusicAndSFX/the emotional one.wav"
 set {show_player} = true
 [i]You knock on the door to {FoShi.name}’s room. {FoShi.name}’s voice comes from inside the room, muffled by the dense wooden door.[/i]
