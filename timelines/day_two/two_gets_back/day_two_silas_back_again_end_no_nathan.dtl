@@ -1,32 +1,39 @@
 audio ambient "res://assets/MusicAndSFX/spooky1.mp3"
+[background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
 set {show_player} = true
+audio "res://assets/MusicAndSFX/door knock.wav"
 [i]There is a frantic knocking on the front door just after the sun lowers over the horizon. You look outside to see {Silas.name} and {FoShi.name} standing just outside. You let them in.[/i]
+audio "res://assets/MusicAndSFX/door open.wav"
 set {Silas.show_silas} = true
 set {FoShi.show_foshi} = true
 [i]{Silas.name} rushes into the hall, clearly anxious to be back, and glad that he's not outside anymore. {FoShi.name} follows, moving slower and more carefully.[/i]
+audio "res://assets/MusicAndSFX/door close.wav"
 set {Minerva.show_minerva} = true
 [i]{Minerva.name} comes over quickly at the arrival of the two.[/i]
-set {foshi_outline} = true
+set {FoShi.foshi_outline} = true
 FoShi (Happy): "My friends, I found Brother {Silas.name}. Indeed, that fills my heart with joy. I found him in a nearby grocery store."
-set {silas_outline} = true
+set {Silas.silas_outline} = true
 Silas (Scared): "There was this huge monster that was chasing me, it had to be at least 8 feet tall or something, it was massive! It was super pale and like a horse or some other animal, I don't know, I didn't get a good look at it before running away."
 Silas (Scared): "It was fucking terrifying... it had some human faces that kept looking at me."
-set {silas_outline} = false
+set {Silas.silas_outline} = false
 [i]{Minerva.name} gasps.[/i]
-set {minerva_outline} = true
+set {Minerva.minerva_outline} = true
 Minerva (Scared): "That's horrible! How did you get away?"
-set {silas_outline} = true
+set {Silas.silas_outline} = true
 Silas (Sad): "I was lucky. {FoShi.name} showed up just in time; the monster left just as he arrived."
-set {minerva_outline} = true
+set {Minerva.minerva_outline} = true
 Minerva (Happy): "Thank goodness {FoShi.name} showed up right in time."
-set {minerva_outline} = false
+set {Minerva.minerva_outline} = false
 [i]{Minerva.name} rushes to grab a first aid kid and looks over {FoShi.name} and {Silas.name} for any injuries.[/i]
-set {foshi_outline} = true
+set {FoShi.foshi_outline} = true
 FoShi (Happy): “Regardless of the existence of the monster, I am relieved to have found you so soon, Silas. It is better for us all to be united than separated.”
-set {minerva_outline} = true
+set {Minerva.minerva_outline} = true
 Minerva (Happy): "I'm thankful as well. I'm also glad that neither of you have any injuries."
-set {minerva_outline} = false
+set {Minerva.minerva_outline} = false
 set {Minerva.show_minerva} = false
 set {FoShi.show_foshi} = false
 set {Silas.show_silas} = false
 [i]{Minerva.name} leaves to put the first aid kit away. {Silas.name} and {FoShi.name} both go off to somewhere in the building.[/i]
+[i]A monster...?
+audio ambient "res://assets/MusicAndSFX/passing time.wav"
+[wait time="4.0"]
