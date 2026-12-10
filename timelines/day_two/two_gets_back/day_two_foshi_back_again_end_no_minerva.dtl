@@ -1,3 +1,4 @@
+[background arg="res://assets/Unsorted/clear_night_lobbyfirstperson.png" fade="0.0"]
 audio ambient "res://assets/MusicAndSFX/spooky1.mp3"
 set {show_player} = true
 [i]There is a frantic knocking on the front door just after the sun lowers over the horizon. You look outside to see {Silas.name} and {FoShi.name} standing just outside. You let them in.[/i]

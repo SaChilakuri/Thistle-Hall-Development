@@ -97,3 +97,5 @@ set {Nathan.nathan_outline} = false
 [i]{Nathan.name} turns back to the plot, picking up a seed bag and the trowel. He begins digging at the dirt. Once a large enough hole has been dug, he gingerly places one seed into the hole then carefully covers it.[/i]
 set {Nathan.show_nathan} = false
 [i]He gives the spot one final pat before beginning to dig the next hole. You leave.[/i]
+audio SFX "res://assets/MusicAndSFX/passing time.wav"
+[wait time="6.0"]

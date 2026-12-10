@@ -220,41 +220,37 @@ if {Timeline_Managment.left_day_1} == "Silas":
 	if {Timeline_Managment.minerva_day_2_leave} == false:
 		if {Timeline_Managment.nathan_day_2_let_in} == true:
 			[signal arg="BMN"]
-			[i]You feel like leaving to your room to journal...
-			audio ambient "res://assets/MusicAndSFX/falling asleep.wav"
-			[signal arg="journal"]
-			[wait time="4.0"]
 		else:
 			[signal arg="BMG"]
+			audio "res://assets/MusicAndSFX/passing time.wav"
+			[wait time="6.0"]
 	else:
 		if {Timeline_Managment.nathan_day_2_let_in} == true:
-			[i]You feel like leaving to your room to journal...
+			[i]You feel like leaving to your room to journal...[/i]
 			audio ambient "res://assets/MusicAndSFX/falling asleep.wav"
 			[signal arg="journal"]
 			[signal arg="BGN"]
 			[wait time="4.0"]
 		else:
 			[signal arg="BGG"]
+			audio "res://assets/MusicAndSFX/passing time.wav"
+			[wait time="6.0"]
 else:
 	if {Timeline_Managment.minerva_day_2_leave} == false:
 		if {Timeline_Managment.nathan_day_2_let_in} == true:
-			[i]You feel like leaving to your room to journal...
-			audio ambient "res://assets/MusicAndSFX/falling asleep.wav"
 			[signal arg="CMN"]
-			[signal arg="journal"]
-			[wait time="4.0"]
 		else:
 			[signal arg="CMG"]
-			[i]You feel like leaving to your room to journal...
-			audio ambient "res://assets/MusicAndSFX/falling asleep.wav"
-			[signal arg="journal"]
-			[wait time="4.0"]
+			audio "res://assets/MusicAndSFX/passing time.wav"
+			[wait time="6.0"]
 	else:
 		if {Timeline_Managment.nathan_day_2_let_in} == true:
-			[i]You feel like leaving to your room to journal...
+			[i]You feel like leaving to your room to journal...[/i]
 			audio ambient "res://assets/MusicAndSFX/falling asleep.wav"
 			[signal arg="journal"]
 			[signal arg="CGN"]
 			[wait time="4.0"]
 		else:
 			[signal arg="CGG"]
+			audio "res://assets/MusicAndSFX/passing time.wav"
+			[wait time="6.0"]

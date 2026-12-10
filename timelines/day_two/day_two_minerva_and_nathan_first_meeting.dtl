@@ -72,5 +72,7 @@ set {Nathan.nathan_outline} = false
 	[i]{Nathan.name} walks off with exaggerated sadness, glancing back at {Minerva.name} every so often before slumping down in a chair, overdoing his moping.[/i]
 	set {Minerva.show_minerva} = false
 	[i]{Minerva.name} lets out a small quiet laugh at his behavior before shaking her head and walking away.[/i]
-audio "res://assets/MusicAndSFX/passing time.wav"
-[wait time="6.0"]
+[i]You feel like leaving to your room to journal...[/i]
+audio ambient "res://assets/MusicAndSFX/falling asleep.wav"
+[wait time="4.0"]
+[signal arg="journal"]

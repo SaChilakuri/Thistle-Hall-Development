@@ -93,3 +93,5 @@ Silas (Happy): "Well, I'll let you get back to doing whatever you were doing the
 set {Silas.silas_outline} = false
 set {Silas.show_silas} = false
 [i]He turns back to the book he was reading, leaving you to go about your business.[/i]
+audio "res://assets/MusicAndSFX/passing time.wav"
+[wait time="6.0"]

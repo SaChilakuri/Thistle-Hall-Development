@@ -16,6 +16,7 @@ set {Silas.silas_outline} = false
 	Player (Sad): "I know the monster exists... I know for certain."
 	set {Silas.silas_outline} = true
 	Silas (Scared): ...
+	set {Silas.silas_outline} = false
 - "I believe you."
 	set {player_outline} = true
 	Player (Sad): "I believe you. I've heard the others say that they've heard stories about some kind of monster..."
