@@ -1,0 +1,10 @@
+audio ambient "res://assets/MusicAndSFX/ambience1.wav"
+[background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
+set {show_player} = true
+[i]After {Minerva.name} told you about that journal you left in the hall, you decided to look for it.[/i]
+[i]You check behind the plant, and sure enough, a small journal lies on the floor.[/i]
+[i]You grab it and read through the pages.[/i]
+set {show_player} = false
+audio "res://assets/MusicAndSFX/falling asleep.wav"
+[wait time="4.0"]
+[signal arg="puzzle"]

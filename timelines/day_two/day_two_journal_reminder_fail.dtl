@@ -1,0 +1,5 @@
+[background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
+audio "res://assets/MusicAndSFX/ambience1.wav"
+set {show_player} = true
+[i]You can't seem to remember anything from this journal. It seems like everything in here is a jumbled mess of words without much substance...[/i]
+set {show_player} = false
