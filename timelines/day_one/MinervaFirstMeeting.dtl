@@ -66,7 +66,7 @@ label inital_convo
 	set {FoShi.foshi_outline} = true
 	FoShi (Default): “A monk is all I am and all I aspire to be, for a monk is he who seeks peace in the turbulence of life, and peace can never be fully attained."
 	FoShi (Default): "Indeed, though I know peace, I also know that I do not know peace; after all, there is an infinite distance between peace and life."
-	FoShi (Default): "This distance is never able to be crossed in a lifetime alone unless one transcends the dimension on which life, death, and the body exists; in other words—enlightenment."
+	FoShi (Default): "This distance is never able to be crossed in a lifetime alone unless one transcends the dimension on which life, death, and the body exists; in other words-enlightenment."
 	set {player_outline} = true
 	Player (Confused): "I was kinda just asking for your name..."
 	set {FoShi.foshi_outline} = true
@@ -96,9 +96,9 @@ label inital_convo
 	set {player_outline} = true
 	Player (Sad): "...Got it."
 	set {FoShi.foshi_outline} = true
-	FoShi (Happy): "Spiritually, I come from the stream of rebirth—old energy in a new body; and biologically, I come from my parents."
+	FoShi (Happy): "Spiritually, I come from the stream of rebirth-old energy in a new body; and biologically, I come from my parents."
 	FoShi (Default): "However, I see that none of these are the answers that you seek. I understand. You wish to know my home, yes?"
-	FoShi (Default): "Well, I have traveled far and wide these lonesome lands, seen all that humanity has become—dictators, cruelty masquerading as kindness, exclusivity of others…"
+	FoShi (Default): "Well, I have traveled far and wide these lonesome lands, seen all that humanity has become-dictators, cruelty masquerading as kindness, exclusivity of others…"
 	FoShi (Default): "In recent times, I have not called a place home; rather, the world has become my home.”
 	set {player_outline} = true
 	Player (Confused): "You, you do talk a lot, don't you...?"
@@ -127,7 +127,8 @@ label inital_convo
 	set {player_outline} = true
 	Player (Default): "What have you been doing recently?"
 	set {FoShi.foshi_outline} = true
-	FoShi (Sad): “There was a moment, months ago, when I… became a monster. I tell myself it was not me in control that night, but… ahem! I wish to rid myself of the karma accrued that day."
+	FoShi (Sad): “There was a moment, months ago, when I… became a monster.
+	FoShi (Sad): I tell myself it was not me in control that night, but… ahem! I wish to rid myself of the karma accrued that day."
 	FoShi (Angry): “It was a night of crimson. I will not speak more of it.”
 	set {FoShi.foshi_outline} = false
 	set {Timeline_Managment.foshi_current_doing1_1} = 1.0
