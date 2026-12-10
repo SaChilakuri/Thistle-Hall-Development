@@ -53,7 +53,7 @@ directories/dtl_directory={
 "day_two_foshi_back_again_end_no_nathan_minerva": "res://timelines/day_two/two_gets_back/day_two_foshi_back_again_end_no_nathan_minerva.dtl",
 "day_two_journal_reminder": "res://timelines/day_two/day_two_journal_reminder.dtl",
 "day_two_journal_reminder_fail": "res://timelines/day_two/day_two_journal_reminder_fail.dtl",
-"day_two_journal_reminder_succeed": "res://day_two_journal_reminder_succeed.dtl",
+"day_two_journal_reminder_succeed": "res://timelines/day_two/day_two_journal_reminder_succeed.dtl",
 "day_two_minerva_after_monster_encounter": "res://timelines/day_two/day_two_minerva_after_monster_encounter.dtl",
 "day_two_minerva_and_nathan_first_meeting": "res://timelines/day_two/day_two_minerva_and_nathan_first_meeting.dtl",
 "day_two_minerva_post_group_foshi_gone": "res://timelines/day_two/day_two_minerva_post_group_foshi_gone.dtl",
