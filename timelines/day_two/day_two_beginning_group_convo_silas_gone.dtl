@@ -1,8 +1,10 @@
+[background arg="res://assets/Unsorted/sleepwoke.png" fade="0.0"]
 audio ambient "res://assets/MusicAndSFX/ambience1.wav"
 audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav"
 set {show_player} = true
 [i]You wake up from a deep sleep. There is faint chatter coming from the lobby, and you can smell pancakes.[/i]
 audio "res://assets/MusicAndSFX/door open.wav"
+[background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
 set {Minerva.show_minerva} = true
 set {FoShi.show_foshi} = true
 [i]You make your way out of your room to see {Minerva.name} and {FoShi.name} sitting at the big table in the room. They are eating pancakes. {Minerva.name} turns to you as you enter.[/i]
@@ -22,14 +24,15 @@ set {Minerva.minerva_outline} = false
 - Stay silent and sit down.
 	[i]You stay silent and sit down at the table as the two of them continue eating.[/i]
 set {Minerva.minerva_outline} = true
-Minerva: "So {Fo'Shi.name} is going to be going out to look for {Silas.name} after the rain lets up."
+Minerva: "So {FoShi.name} is going to be going out to look for {Silas.name} after the rain lets up."
 set {FoShi.foshi_outline} = true
 FoShi (Happy): “I am decently acquainted with our surroundings. I have in mind a few locations where Silas might have gone.”
 set {FoShi.foshi_outline} = false
 [i]Nobody speaks for a little bit. The sound of rain tapping on the windows fills the room quietly. {FoShi.name} lets out a sigh.[/i]
 set {FoShi.foshi_outline} = true
 FoShi (Sad): "I find the departure of Silas particularly awful. The emotions he holds will no doubt form a heart demon that will hinder any progress toward inner peace.”
-FoShi (Sad): “I have seen it happen before; before, in the dead of night, survivors from groups my former gang raided would attack us. I know how moonlight glints off of maddened eyes, and that is not how I wish to behold our friend Silas.”
+FoShi (Sad): “I have seen it happen before; before, in the dead of night, survivors from groups my former gang raided would attack us."
+FoShi (Sad): "I know how moonlight glints off of maddened eyes, and that is not how I wish to behold our friend Silas.”
 set {Minerva.minerva_outline} = true
 Minerva (Sad): "I agree. I hope he's okay out there."
 set {Minerva.minerva_outline} = false

@@ -106,7 +106,8 @@ audio "res://assets/MusicAndSFX/door knock.wav"
 		set {FoShi.foshi_outline} = true
 		FoShi (Default): "Well, I have become quite tired now, so I will leave. Have a good night."
 		set {FoShi.foshi_outline} = false
-		[i]{FoShi.name} leaves your room, and returns to the room he is staying in. You close the door and go back to bed.[/i]
+		set {FoShi.show_foshi} = false
+		[i]{FoShi.name} leaves and returns to the room he is staying in. You return to your own room, close the door and go back to bed.[/i]
 		[i]You manage to fall asleep quite soon after {FoShi.name} leaves.[/i]
 	- "I would like to go to bed now."
 		set {player_outline} = true

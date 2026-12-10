@@ -119,8 +119,9 @@ audio "res://assets/MusicAndSFX/door knock.wav"
 		Silas (Happy): "For me, I'd say that I just want to live a life that I enjoy. I don't really care too much about forming a society. I'd rather just be happy with wher I'm at."
 		set {Silas.silas_outline} = false
 		[i]The conversation drifts off into discussions of random things, though you can't really say too much about specific things.[/i]
+		set {Silas.show_silas} = false
 		[i]Eventually, {Silas.name}'s exaustion catches up to him. He wishes you a good night and returns to his room.[/i]
-		[i]You fall asleep without much effort.[/i]
+		[i]You go back to your room and fall asleep without much effort.[/i]
 	- "I'm pretty tired. Maybe some other time."
 		set {player_outline} = true
 		Player (Default): "I'm pretty tired. Maybe some other time."

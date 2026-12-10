@@ -10,7 +10,7 @@ set {show_player} = false
 [i]He knocks once more.[/i]
 - Open the door. He's drenched.
 - You already let two people in, what's one more?
-- Minerva wouldn't be too happy if I denied this guy shelter.
+- {Minerva.name} wouldn't be too happy if I denied this guy shelter.
 [i]You open the door. the boy seems delighted.[/i]
 [background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
 set {Silas.show_silas} = true
@@ -21,14 +21,14 @@ set {Silas.silas_outline} = true
 Silas (Happy): "Finally! I've been looking for somebody else for weeks! I'm {Silas.name}, by the way."
 [signal arg="2000"]
 audio "res://assets/MusicAndSFX/curious.wav"
-- It's nice to meet you.
+- "It's nice to meet you."
 	audio "res://assets/MusicAndSFX/door close.wav"
 	set {player_outline} = true
 	Player (Default): "It's, um,  nice to meet you."
 	set {Silas.silas_outline} = true
 	Silas (Happy): "Yeah! It's really nice to meet you too! Would I be able to stay here for a little bit? Until the rain passes by, at least."
 	set {Silas.silas_outline} = false
-	- You can stay as long as you want
+	- "You can stay as long as you want."
 		set {player_outline} = true
 		Player (Default): "You can stay as long as you want. I've already got one other person here for the storm, and the more the m-merrier."
 		set {Silas.silas_outline} = true
@@ -38,20 +38,20 @@ audio "res://assets/MusicAndSFX/curious.wav"
 		set {Silas.silas_outline} = true
 		Silas (Sad): "Sorry, I was just making sure that I wouldn't be overstaying my welcome or anything."
 		set {Silas.silas_outline} = false
-	- I don't see why not.
+	- "I don't see why not."
 		set {player_outline} = true
 		Player (Default): "I don't see why not... Other people are already staying here for the storm, so I guess one more couldn't hurt."
 		set {Silas.silas_outline} = true
 		Silas (Happy): "Really? Thank you so much!"
 		set {Silas.silas_outline} = false
-	- Just until the rain passes.
+	- "Just until the rain passes."
 		set {player_outline} = true
 		Player (Sad): "You can stay until the rain passes. It's probably not great to be sitting in the rain."
 		set {Silas.silas_outline} = true
 		Silas (Happy): "Thank you so much! I'll try to stay out of the way until then."
 		set {Silas.silas_outline} = false
 		set {Timeline_Managment.SilasInt1_1Leave} = 1.0
-- He can stay until the rain passes.
+- "He can stay until the rain passes."
 	audio "res://assets/MusicAndSFX/door close.wav"
 	set {player_outline} = true
 	Player (Default): "Come on in... You can stay here until the rain passes... whenever that is..."
@@ -70,7 +70,7 @@ Silas (Default): "It's really cool anyway."
 set {Silas.silas_outline} = true
 [i]{Silas.name} sits down at a table and looks out the front window before looking in his bag. He takes out a book and begins reading.[/i]
 label Silas Convo
-- Where are you from? | [if {Timeline_Managment.SilasInt1_1WhereFrom} == 0.0] [else="hide"]
+- "Where are you from?" | [if {Timeline_Managment.SilasInt1_1WhereFrom} == 0.0] [else="hide"]
 	set {player_outline} = true
 	Player (Default): "Where are you from?"
 	set {Silas.silas_outline} = true
@@ -80,7 +80,7 @@ label Silas Convo
 	[signal arg="2001"]
 	audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
 	jump SilasFirstMeeting/Silas Convo
-- What do you like to do for fun? | [if {Timeline_Managment.SilasInt1_1Hobbies} == 0.0] [else="hide"]
+- "What do you like to do for fun?" | [if {Timeline_Managment.SilasInt1_1Hobbies} == 0.0] [else="hide"]
 	set {player_outline} = true
 	Player (Confused): "What do you like to do in your free time?"
 	set {Silas.silas_outline} = true
@@ -90,7 +90,7 @@ label Silas Convo
 	audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
 	set {Timeline_Managment.SilasInt1_1Hobbies} = 1.0
 	jump SilasFirstMeeting/Silas Convo
-- How long do you think you're going to stay? | [if {Timeline_Managment.SilasInt1_1Leave} == 0.0 and {Timeline_Managment.SilasInt1_1LeaveAsked} == 0.0] [else="hide"]
+- "How long do you think you're going to stay?" | [if {Timeline_Managment.SilasInt1_1Leave} == 0.0 and {Timeline_Managment.SilasInt1_1LeaveAsked} == 0.0] [else="hide"]
 	set {player_outline} = true
 	Player (Default): "How long do you think you're going to end up staying here for?"
 	set {Silas.silas_outline} = true
@@ -98,30 +98,30 @@ label Silas Convo
 	set {Silas.silas_outline} = false
 	set {Timeline_Managment.SilasInt1_1LeaveAsked} = 1.0
 	jump SilasFirstMeeting/Silas Convo
-- What book are you reading? | [if {Timeline_Managment.SilasInt1_1BookReading} == 0.0] [else="hide"]
+- "What book are you reading?" | [if {Timeline_Managment.SilasInt1_1BookReading} == 0.0] [else="hide"]
 	set {player_outline} = true
 	Player (Default): "What book is that...?"
 	set {Silas.silas_outline} = true
 	Silas (Default): "Oh, this? I'm reading Dracula right now. It's very good. Have you read it?"
-	- Yeah, I've read it.
+	- "Yeah, I've read it."
 		set {player_outline} = true
 		Player (Default): "I think I've read it..."
 		set {Silas.silas_outline} = true
 		Silas (Happy): "Awesome! I'm liking it a lot."
 		set {Silas.silas_outline} = false
-	- No, I haven't
+	- "No, I haven't."
 		set {player_outline} = true
 		Player (Sad): "No, I haven't read it, sorry..."
 		set {Silas.silas_outline} = true
 		Silas (Happy): "No need to apologize! You really should. Do you want to borrow my copy when I'm done with it?"
 		set {Silas.silas_outline} = false
-		- Sure.
+		- "Sure."
 			set {player_outline} = true
 			Player (Default): "Sure. Hopefully I can remember to read it..."
 			set {Silas.silas_outline} = true
 			Silas (Happy): "Cool! We can figure out how I'll get it to you later."
 			set {Silas.silas_outline} = false
-		- No thank you.
+		- "No thank you."
 			set {player_outline} = true
 			Player (Default): "No thank you. I don't really like reading..."
 			set {Silas.silas_outline} = true
@@ -142,4 +142,3 @@ label Silas Convo
 [i]Why are so many people showing up...? What's going on outside?
 audio "res://assets/MusicAndSFX/passing time.wav"
 [wait time="6.0"]
-[signal arg="journal"]

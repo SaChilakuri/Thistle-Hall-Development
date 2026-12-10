@@ -1,6 +1,8 @@
 [background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
 audio ambient "res://assets/MusicAndSFX/ambience1.wav"
 audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav"
+set {show_player} = true
+set {Minerva.show_minerva} = true
 [i]You approach {Minerva.name}. After that big conversation earlier between you, her and {FoShi.name}, things seemed to have cooled off a little bit.[/i]
 set {Minerva.minerva_outline} = true
 Minerva (Happy): "Hey. How are you doing?"

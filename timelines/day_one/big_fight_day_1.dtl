@@ -74,7 +74,7 @@ set {Minerva.minerva_outline} = false
  [i]{Silas.name} storms off to his room before coming back out with his backpack.[/i]
  audio "res://assets/MusicAndSFX/door open.wav"
  [i]{Silas.name} opens the door...
- Silas (Angry): "Fuck you, Minerva."
+ Silas (Angry): "Fuck you, {Minerva.name}."
  set {Silas.silas_outline} = false
  set {Silas.show_silas} = false
  [i]Silas leaves... not looking back at all.
@@ -89,6 +89,7 @@ set {Minerva.minerva_outline} = false
  set {Minerva.minerva_outline} = true
  Minerva (Angry): "Ugh! Why did this have to happen?! Everything was fine!"
  set {Minerva.minerva_outline} = false
+ set {Minerva.show_minerva} = false
  [i]{Minerva.name} stands up and goes to her room, slamming the door. {FoShi.name} sighs.[/i]
  set {FoShi.foshi_outline} = true
  FoShi (Sad): "This is my fault. I apologize."
@@ -109,6 +110,7 @@ set {Minerva.minerva_outline} = false
  set {FoShi.foshi_outline} = true
  FoShi (Sad): "Thank you. Then, I will head to my room. Good night."
  set {FoShi.foshi_outline} = false
+ set {FoShi.show_foshi} = false
  [i]{FoShi.name} departs, leaving you alone in the silent lobby. You decide that you should probably go to bed too. You're tired.[/i]
 - He is right. He can't stay here.
  [signal arg="aaC"]
