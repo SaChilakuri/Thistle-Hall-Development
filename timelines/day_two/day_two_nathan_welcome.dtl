@@ -2,7 +2,13 @@
 audio ambient "res://assets/MusicAndSFX/ambience1.wav"
 audio "res://assets/MusicAndSFX/door knock.wav"
 set {show_player} = true
+<<<<<<< Updated upstream
 [i]A knocking comes at the front door, quick and without pause. You look through the peephole.[/i]
+=======
+[i]A knock comes at the front door, quick and without pause. You look through the peephole.[/i]
+set {show_player} = false
+[background arg="res://assets/Characters/Nathan/nathan_portraits/nathan_peephole.png" fade="0.0"]
+>>>>>>> Stashed changes
 [i]Outside stands a man with blonde hair, his posture slant and a smirk on his face.[/i]
 [i]You sigh and open the door. You can always turn him down, but you probably should at least hear him out.[/i]
 set {Nathan.show_nathan} = true
