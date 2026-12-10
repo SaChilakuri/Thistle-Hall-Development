@@ -235,16 +235,7 @@ Player (Sad): "...I'm actually not sure."
 set {player_outline} = false
 [i]{Minerva.name} gives you a strange look, but lets it go. You go make breakfast, breaking out some pancake mix you suppose you'd been saving for an occasion like this.[/i]
 [i]You silently leave and make yourself breakfast. It's nothing special, just some canned fruit and some cereal.[/i]
-if {Timeline_Managment.MinervaInt1_1Who} == 1.0:
-	[i]{Minerva.name} leaves you on your own... you have a sudden urge to journal...
-	audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
-	[signal arg="journal"]
-elif {Timeline_Managment.MinervaInt1_1WhereFrom} == 1.0:
-	[i]{Minerva.name} leaves you on your own... you have a sudden urge to journal...
-	audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
-	[signal arg="journal"]
-elif {Timeline_Managment.MinervaInt1_1Hobbies} == 1.0:
-	[i]{Minerva.name} leaves you on your own... you have a sudden urge to journal...
-	audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
-	[signal arg="journal"]
+[i]{Minerva.name} leaves you on your own... you have a sudden urge to journal...
+audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
 set {Minerva.show_minerva} = false
+[signal arg="journal"]
