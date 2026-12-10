@@ -10,3 +10,4 @@ set {vig_enabled} = false
 audio "res://assets/MusicAndSFX/passing time.wav"
 [i]It seems the journal holds onto memories you've lost...
 [wait time="4.0"]
+[signal arg="puzzle"]

@@ -20,7 +20,11 @@ func _ready() -> void:
 	# Start the timer and create the first puzzle
 	timer_label.visible = false
 	count_label.visible = false
-	tutorial.visible = true
+	if tutorial_puzzle:
+		tutorial.visible = true
+	else:
+		puzzle_switch = false
+		_next_puzzle()
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -65,14 +69,15 @@ func _on_puzzle_complete():
 	if num_puzzles > total_puzzles - 1:
 		timer.stop()
 		$Curious.play()
+		if tutorial_puzzle:
+			tutorial_puzzle = false
+		print(tutorial_puzzle)
 		display_message("Puzzles solved!")
 		await get_tree().create_timer(3).timeout
 		$Fade/ColorRect/AnimationPlayer.play("fade_in")
 		await get_tree().create_timer(1.5).timeout
 		emit_signal("puzzles_solved")
 		Dialogic.VAR.set_variable("Timeline_Managment.journal_reminder_success",true)
-		if tutorial_puzzle:
-			tutorial_puzzle = false
 		timer_label.visible = false
 		count_label.visible = false
 		queue_free()
