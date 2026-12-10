@@ -1,3 +1,4 @@
+[background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
 audio ambient "res://assets/MusicAndSFX/ambience1.wav"
 set {show_player} = true
 [i]You enter the Thistle Hall garden. The glass roof is broken, letting in sunlight and fresh air. The walls are old but sturdy.[/i]

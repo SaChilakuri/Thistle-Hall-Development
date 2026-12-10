@@ -111,3 +111,5 @@ label Questions
 	FoShi (Happy): "Very well. I shall be out front, sitting on the welcome rock."
 	set {FoShi.foshi_outline} = false
 set {FoShi.show_foshi} = false
+audio "res://assets/MusicAndSFX/passing time.wav"
+[wait time="6.0"]
