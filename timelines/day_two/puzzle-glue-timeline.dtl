@@ -1,0 +1,4 @@
+if {Timeline_Managment.journal_reminder_success} == true:
+	jump day_two_journal_reminder_succeed/
+else:
+	jump day_two_journal_reminder_fail/

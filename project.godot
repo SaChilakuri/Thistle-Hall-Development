@@ -76,6 +76,7 @@ directories/dtl_directory={
 "foshi_meeting": "res://timelines/day_one/foshi_meeting.dtl",
 "foshi_talk_end1": "res://timelines/day_one/foshi_talk_end1.dtl",
 "pre-departure glue": "res://timelines/day_two/pre-departure glue.dtl",
+"puzzle-glue-timeline": "res://timelines/day_two/puzzle-glue-timeline.dtl",
 "silas_talk_end1": "res://timelines/day_one/silas_talk_end1.dtl"
 }
 layout/style_directory={
@@ -150,6 +151,7 @@ variables={
 "foshi_silas_monster2": false,
 "foshi_where_from1_1": 0.0,
 "foshi_who1_1": 0.0,
+"journal_reminder_success": false,
 "left_day_1": "0.0",
 "minerva_day_2_leave": false,
 "nathan_charming_asked": false,

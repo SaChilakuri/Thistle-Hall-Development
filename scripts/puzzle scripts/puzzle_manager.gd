@@ -20,14 +20,12 @@ func _ready() -> void:
 	# Start the timer and create the first puzzle
 	timer_label.visible = false
 	count_label.visible = false
-	if tutorial_puzzle:
-		tutorial.visible = true
-	else:
-		_next_puzzle()
+	tutorial.visible = true
+
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
-	if tutorial_puzzle and Input.is_action_just_pressed("click") and puzzle_switch:
+	if Input.is_action_just_pressed("click") and puzzle_switch:
 			tutorial.visible = false
 			puzzle_switch = false
 			_next_puzzle()
@@ -72,6 +70,7 @@ func _on_puzzle_complete():
 		$Fade/ColorRect/AnimationPlayer.play("fade_in")
 		await get_tree().create_timer(1.5).timeout
 		emit_signal("puzzles_solved")
+		Dialogic.VAR.set_variable("Timeline_Managment.journal_reminder_success",true)
 		if tutorial_puzzle:
 			tutorial_puzzle = false
 		timer_label.visible = false
@@ -96,6 +95,7 @@ func _on_timer_timeout() -> void:
 		$Fade/ColorRect/AnimationPlayer.play("fade_in")
 		await get_tree().create_timer(1.5).timeout
 		emit_signal("puzzles_failed")
+		Dialogic.VAR.set_variable("Timeline_Managment.journal_reminder_success",false)
 		queue_free()
 
 func display_message(message: String) -> void:
