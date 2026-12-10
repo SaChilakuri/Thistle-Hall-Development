@@ -1,6 +1,5 @@
 [background arg="res://assets/Unsorted/sleepwoke.png" fade="0.0"]
 set {vig_enabled} = false
-set {FoShi.name} = "F?????"
 audio ambience "res://assets/MusicAndSFX/the emotional one.wav"
 audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav"
 audio "res://assets/MusicAndSFX/door knock.wav"
@@ -125,5 +124,5 @@ audio "res://assets/MusicAndSFX/door knock.wav"
 		jump Door Open
 	- Still ignore him
 		[i]He stops knocking. You eventually fall asleep.[/i]
-audio "res://assets/MusicAndSFX/passing time.wav"
+audio ambience "res://assets/MusicAndSFX/passing time.wav"
 [wait time="6.0"]
