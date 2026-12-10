@@ -62,6 +62,7 @@ audio "res://assets/MusicAndSFX/door knock.wav"
 		set {Silas.silas_outline} = true
 		Silas (Angry): "Then I'm going out to look for him tomorrow."
 		set {Silas.silas_outline} = false
+	set {memory_option} = true
 	[i]{Silas.name} sighs and changes the topic.[/i]
 	set {Silas.silas_outline} = true
 	Silas (Sad): "I miss home."
@@ -82,6 +83,7 @@ audio "res://assets/MusicAndSFX/door knock.wav"
 		Silas (Happy): "Yeah, it is. It's really nice in {Silas.from}, you should go sometime."
 		set {Silas.silas_outline} = false
 	set {Silas.silas_outline} = true
+	set {memory_option} = false
 	Silas (Sad): "Anyway, I kinda just wanted someone to talk to, and since you don't really seem to hate me like {Minerva.name} does, I figured I might as well, right?"
 	set {Silas.silas_outline} = false
 	- "I'm willing to talk for a bit."

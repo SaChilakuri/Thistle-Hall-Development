@@ -13,8 +13,8 @@ script = ExtResource("1_al82v")
 
 [node name="ClearNightLobbyfirstperson" type="Sprite2D" parent="." unique_id=166923213]
 z_index = -1
-position = Vector2(731.13336, 322.5)
-scale = Vector2(4.3000007, 4.299999)
+position = Vector2(734.39996, 324)
+scale = Vector2(4.3200006, 4.319999)
 texture = ExtResource("6_g618n")
 
 [node name="Label" type="Label" parent="." unique_id=326226320]
