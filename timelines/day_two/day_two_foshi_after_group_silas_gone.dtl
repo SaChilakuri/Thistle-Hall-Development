@@ -74,13 +74,11 @@ label Questions
   [i]You ignore his question.[/i]
   set {FoShi.moonlight_drinking_accepted} = false
  set {Timeline_Managment.foshi_finding_outside2} = true
- jump Questions
-- "Goodbye."
- set {player_outline} = true
- Player (Default): "I have some things to do. I’ll catch you later."
- set {player_outline} = false
- [i]{FoShi.name} nods, giving you a smile.[/i]
- set {FoShi.foshi_outline} = true
- FoShi (Happy): "Very well. I shall be out front, sitting on the welcome rock."
- set {FoShi.foshi_outline} = false
+set {player_outline} = true
+Player (Default): "Well... I have some things to do. I’ll catch you later."
+set {player_outline} = false
+[i]{FoShi.name} nods, giving you a smile.[/i]
+set {FoShi.foshi_outline} = true
+FoShi (Happy): "Very well. I shall be out front, sitting on the welcome rock."
+set {FoShi.foshi_outline} = false
 set {FoShi.show_foshi} = false

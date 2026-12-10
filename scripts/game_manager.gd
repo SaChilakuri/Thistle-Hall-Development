@@ -36,7 +36,7 @@ var memory_log : Dictionary[int, Memory]= {
 
 var journal_after_timeline = false
 var puzzle_after_timeline = false
-var current_timeline = 'aaa'
+var current_timeline = 'BMN'
 var timeline_count = 0
 var tutorial_puzzle = true
 var new_timeline = false
@@ -56,7 +56,6 @@ var important_choices = {
 var learnt_mem_codes_today = []
 
 func _ready() -> void:
-	#TitleMusic.play()
 	Dialogic.signal_event.connect(_on_dialogic_signal)
 
 func _on_dialogic_signal(signal_arg: String):

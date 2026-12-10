@@ -18,8 +18,8 @@ z_index = 1
 wait_time = 1.1
 
 [node name="ClearNightLobbyfirstperson" type="Sprite2D" parent="." unique_id=244934249]
-position = Vector2(730, 326.00003)
-scale = Vector2(4.2933335, 4.293333)
+position = Vector2(734.5333, 323.99997)
+scale = Vector2(4.32, 4.3199997)
 texture = ExtResource("3_aso40")
 
 [node name="Label" type="Label" parent="." unique_id=440619346]

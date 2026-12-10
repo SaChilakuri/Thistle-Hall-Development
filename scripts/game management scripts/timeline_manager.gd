@@ -3,6 +3,7 @@ extends Node2D
 var choices_dict = GameManager.important_choices
 const JOURNAL = preload("uid://cndkumqu0y6mu")
 const PUZZLE_MANAGER = preload("uid://dt3qty3p6wc37")
+const THANK_YOU = preload("uid://dmpnfcdqlvngp")
 @onready var tyforplaying: Label = $tyforplaying
 
 # timeline_manager.gd Descrption:
@@ -23,12 +24,13 @@ var timeline_chains = {
 	# SPLIT 2,3 - Let Minerva Leave, Let Nathan in or turn him away
 	'BMN':["res://timelines/day_two/day_two_minerva_and_nathan_first_meeting.dtl", "res://timelines/day_two/two_gets_back/day_two_silas_back_again_end.dtl","res://timelines/day_two/day_two_minerva_after_monster_encounter.dtl","res://timelines/day_two/day_two_silas_back_is_number_one.dtl","res://timelines/day_two/day_two_foshi_after_group_silas_gone.dtl",],
 	'BMG':["res://timelines/day_two/two_gets_back/day_two_silas_back_again_end_no_nathan.dtl","res://timelines/day_two/day_two_minerva_after_monster_encounter.dtl","res://timelines/day_two/day_two_silas_back_is_number_one.dtl","res://timelines/day_two/day_two_foshi_after_group_silas_gone.dtl",],
-	'BGN':["res://timelines/day_two/day_two_nathan_garden.dtl","res://timelines/day_two/two_gets_back/day_two_silas_back_again_end_no_minerva.dtl","res://timelines/day_two/day_two_minerva_after_monster_encounter.dtl","res://timelines/day_two/day_two_silas_back_is_number_one.dtl","res://timelines/day_two/day_two_foshi_after_group_silas_gone.dtl",],
+	'BGN':["res://timelines/day_two/day_two_nathan_garden.dtl","res://timelines/day_two/two_gets_back/day_two_silas_back_again_end_no_minerva.dtl","res://timelines/day_two/day_two_minerva_after_monster_encounter.dtl","res://timelines/day_two/day_two_silas_back_is_number_one.dtl","res://timelines/day_two/day_two_foshi_after_group_silas_gone.dtl",], #GAME ENDS IF DONT DRINK W/ FOSHI, GO TO MIDNIGHT DRINKING IF DO
 	'BGG':["res://timelines/day_two/two_gets_back/day_two_silas_back_again_end_no_minerva_no_nathan.dtl","res://timelines/day_two/day_two_minerva_after_monster_encounter.dtl","res://timelines/day_two/day_two_silas_back_is_number_one.dtl","res://timelines/day_two/day_two_foshi_after_group_silas_gone.dtl",],
 	'CMN':["res://timelines/day_two/day_two_minerva_and_nathan_first_meeting.dtl","res://timelines/day_two/two_gets_back/day_two_foshi_back_again_end.dtl","res://timelines/day_two/day_two_minerva_after_monster_encounter.dtl","res://timelines/day_two/day_two_foshi_after_group_foshi_gone.dtl","res://timelines/day_two/day_two_silas_back_is_number_two.dtl"],
 	'CMG':["res://timelines/day_two/two_gets_back/day_two_foshi_back_again_end_no_nathan.dtl","res://timelines/day_two/day_two_minerva_after_monster_encounter.dtl","res://timelines/day_two/day_two_foshi_after_group_foshi_gone.dtl","res://timelines/day_two/day_two_silas_back_is_number_two.dtl"],
 	'CGN':["res://timelines/day_two/day_two_nathan_garden.dtl","res://timelines/day_two/two_gets_back/day_two_foshi_back_again_end_no_minerva.dtl","res://timelines/day_two/day_two_minerva_after_monster_encounter.dtl","res://timelines/day_two/day_two_foshi_after_group_foshi_gone.dtl","res://timelines/day_two/day_two_silas_back_is_number_two.dtl"],
 	'CGG':["res://timelines/day_two/two_gets_back/day_two_foshi_back_again_end_no_nathan_minerva.dtl","res://timelines/day_two/day_two_minerva_after_monster_encounter.dtl","res://timelines/day_two/day_two_foshi_after_group_foshi_gone.dtl","res://timelines/day_two/day_two_silas_back_is_number_two.dtl"],
+	'MLD' : ["res://timelines/day_two/day_two_moonlight_drinking.dtl"],
 }
 
 func _ready() -> void:
@@ -40,6 +42,8 @@ func _on_timeline_ended():
 		_journal_time()
 	elif GameManager.puzzle_after_timeline == true:
 		_puzzle_time()
+	elif GameManager.end_game == true:
+		get_tree().change_scene_to_file(THANK_YOU.resource_path)
 	else:
 		if GameManager.new_timeline:
 			GameManager.new_timeline = false

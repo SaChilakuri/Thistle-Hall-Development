@@ -99,3 +99,4 @@ set {Silas.silas_outline} = false
 		[i]You shrug again.[/i]
 set {Silas.show_silas} = true
 [i]{Silas.name} walks off to his room and closes the door.[/i]
+[signal arg="END_GAME"]
