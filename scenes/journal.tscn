@@ -88,8 +88,8 @@ mouse_filter = 2
 
 [node name="ThBg" type="Sprite2D" parent="." unique_id=349143189]
 z_index = 2
-position = Vector2(556.44434, 313)
-scale = Vector2(3.722222, 3.722222)
+position = Vector2(541.3332, 304.5)
+scale = Vector2(3.8166668, 3.8166668)
 texture = ExtResource("5_l4kfj")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=710960125]
