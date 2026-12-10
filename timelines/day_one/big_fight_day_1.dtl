@@ -77,7 +77,7 @@ set {Minerva.minerva_outline} = false
  Silas (Angry): "Fuck you, {Minerva.name}."
  set {Silas.silas_outline} = false
  set {Silas.show_silas} = false
- [i]Silas leaves... not looking back at all.
+ [i]He leaves... not looking back at all.
  audio "res://assets/MusicAndSFX/door close.wav" [volume="6.0"]
  [i]Nobody talks for a while. {Minerva.name} slumps down in her chair. After a little bit, {FoShi.name} rises.[/i]
  set {FoShi.foshi_outline} = true

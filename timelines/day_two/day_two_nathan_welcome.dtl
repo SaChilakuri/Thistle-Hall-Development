@@ -245,5 +245,6 @@ else:
 			[signal arg="CGN"]
 		else:
 			[signal arg="CGG"]
-audio ambient "res://assets/MusicAndSFX/passing time.wav" [volume="6.0"]
-[wait time="6.0"]
+audio ambient "res://assets/MusicAndSFX/curious.wav"
+[signal arg="journal"]
+[wait time="4.0"]

@@ -64,7 +64,7 @@ label inital_convo
 	set {player_outline} = true
 	Player (Confused): "Who are you...?"
 	set {FoShi.foshi_outline} = true
-	FoShi (Default): “A monk is all I am and all I aspire to be, for a monk is he who seeks peace in the turbulence of life, and peace can never be fully attained."
+	FoShi (Default): "A monk is all I am and all I aspire to be, for a monk is he who seeks peace in the turbulence of life, and peace can never be fully attained."
 	FoShi (Default): "Indeed, though I know peace, I also know that I do not know peace; after all, there is an infinite distance between peace and life."
 	FoShi (Default): "This distance is never able to be crossed in a lifetime alone unless one transcends the dimension on which life, death, and the body exists; in other words-enlightenment."
 	set {player_outline} = true
@@ -88,7 +88,7 @@ label inital_convo
 	set {player_outline} = true
 	Player (Default): "Where are you from?"
 	set {FoShi.foshi_outline} = true
-	FoShi (Default): “A difficult question to answer. From a geographical view, {FoShi.from}. Mentally, I come from a state of anguish and reproach."
+	FoShi (Default): "A difficult question to answer. From a geographical view, {FoShi.from}. Mentally, I come from a state of anguish and reproach."
 	set {player_outline} = true
 	Player (Scared): "Uh, where?"
 	set {FoShi.foshi_outline} = true
@@ -127,9 +127,9 @@ label inital_convo
 	set {player_outline} = true
 	Player (Default): "What have you been doing recently?"
 	set {FoShi.foshi_outline} = true
-	FoShi (Sad): “There was a moment, months ago, when I… became a monster.
-	FoShi (Sad): I tell myself it was not me in control that night, but… ahem! I wish to rid myself of the karma accrued that day."
-	FoShi (Angry): “It was a night of crimson. I will not speak more of it.”
+	FoShi (Sad): "There was a moment, months ago, when I... became a monster."
+	FoShi (Sad): "I tell myself it was not me in control that night, but... ahem! I wish to rid myself of the karma accrued that day."
+	FoShi (Angry): "It was a night of crimson. I will not speak more of it."
 	set {FoShi.foshi_outline} = false
 	set {Timeline_Managment.foshi_current_doing1_1} = 1.0
 	jump inital_convo
