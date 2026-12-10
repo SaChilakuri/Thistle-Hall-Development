@@ -142,3 +142,4 @@ label Silas Convo
 [i]Why are so many people showing up...? What's going on outside?
 audio "res://assets/MusicAndSFX/passing time.wav"
 [wait time="6.0"]
+[signal arg="journal"]

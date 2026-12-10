@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ch47hf6avi44r"
-path="res://.godot/imported/back_stand.png-2c927d8b8a66601d27de668884b389bc.ctex"
+path="res://.godot/imported/back_stand.png-54263afd3d74f94a46680478285f7070.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Puzzle/player_move/back_stand.png"
-dest_files=["res://.godot/imported/back_stand.png-2c927d8b8a66601d27de668884b389bc.ctex"]
+source_file="res://assets/puzzle/player_move/back_stand.png"
+dest_files=["res://.godot/imported/back_stand.png-54263afd3d74f94a46680478285f7070.ctex"]
 
 [params]
 

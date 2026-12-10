@@ -26,7 +26,7 @@ func _ready() -> void:
 	if GameManager.learnt_mem_codes_today == []:
 		num_learnable = 0
 		learnt_label.visible = true
-		learnt_label.text = "You have no memories to learn today..."
+		learnt_label.text = "You have no memories to learn right now..."
 		learnt_label_timer.start()
 	_update_memories_to_learn_label()
 
@@ -84,6 +84,7 @@ func _on_label_timer_timeout() -> void:
 	# None
 	learnt_label.visible = false
 	if num_learnable == 0:
+		GameManager.learnt_mem_codes_today.clear()
 		$CanvasLayer/ColorRect/AnimationPlayer.play("fade_in")
 		await get_tree().create_timer(1).timeout
 		emit_signal("all_memories_learnt")

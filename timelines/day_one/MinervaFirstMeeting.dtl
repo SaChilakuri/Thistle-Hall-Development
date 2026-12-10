@@ -237,15 +237,13 @@ set {player_outline} = false
 if {Timeline_Managment.MinervaInt1_1Who} == 1.0:
 	[i]{Minerva.name} heads off to her room... you have a sudden urge to journal...
 	audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
-	[signal arg="journal"]
 elif {Timeline_Managment.MinervaInt1_1WhereFrom} == 1.0:
 	[i]{Minerva.name} heads off to her room... you have a sudden urge to journal...
 	audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
-	[signal arg="journal"]
 elif {Timeline_Managment.MinervaInt1_1Hobbies} == 1.0:
 	[i]{Minerva.name} heads off to her room... you have a sudden urge to journal...
 	audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
-	[signal arg="journal"]
 set {Minerva.show_minerva} = false
 audio "res://assets/MusicAndSFX/curious.wav"
 [wait time="4.0"]
+[signal arg="journal"]
