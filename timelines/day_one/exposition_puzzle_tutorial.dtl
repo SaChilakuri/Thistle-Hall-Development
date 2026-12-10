@@ -1,6 +1,6 @@
 [background arg="res://assets/Unsorted/sleepwoke.png" fade="0.0"]
 audio ambient "res://assets/MusicAndSFX/Waking up.mp3" [volume="-6.0" bus="Ambience" loop="true"]
-audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav" [volume="-6.0" bus="Ambience" loop="true"]
+audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav" [volume="6.0" bus="Ambience" loop="true"]
 set {vig_enabled} = true
 [i]A cold sweat wakes you up. You have a sudden, sinking feeling, that something terrible had just happened.
 [i]But... you can't figure out what...
@@ -16,6 +16,6 @@ set {show_player} = true
 [i]The journal... you open to its first page...
 [i]Looking at the page... it makes you dizzy...
 [i]You begin to lose consciousness...
-audio "res://assets/MusicAndSFX/falling asleep.wav"
+audio ambient "res://assets/MusicAndSFX/falling asleep.wav" [volume="0.0"]
 [wait time="4.0"]
 [signal arg="puzzle"]

@@ -5,10 +5,6 @@ var button_type = null
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	if GameManager.end_game:
-		DearFriendOfMine.play()
-	else:
-		TitleMusic.play()
 	$ColorRect.show()
 	$ColorRect/AnimationPlayer.play("fade_out")
 

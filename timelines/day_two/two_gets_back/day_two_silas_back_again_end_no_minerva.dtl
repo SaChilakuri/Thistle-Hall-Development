@@ -15,23 +15,23 @@ Silas (Scared): "It was fucking terrifying... it had some human faces that kept 
 set {silas_outline} = false
 [i]{Nathan.name} loudly snorts at {Silas.name}'s claim.[/i]
 set {nathan_outline} = true
-Nathan (Happy): “Monsters? Big dawg, we’re wayyyy past the age where we’d believe that shit. You either found some top-tier LSD or you’re a Stephen King wannabe, and if you are a Stephen King wannabe, you gotta up your game. I mean, come on, a horse-human? That’s a centaur dude!”
+Nathan (Happy): "Monsters? Big dawg, we're wayyyy past the age where we'd believe that shit. You either found some top-tier LSD or you're a Stephen King wannabe, and if you are a Stephen King wannabe, you gotta up your game. I mean, come on, a horse-human? That's a centaur dude!"
 set {nathan_outline} = false
 [i]{Nathan.name} continues to laugh at {Silas.name}, nobody else joins him.[/i]
 set {nathan_outline} = true
-Nathan (Happy): “Like I said, monsters aren’t real. Nobody’s believed that since they were, like, five! Or, wait… don’t tell me…”
+Nathan (Happy): "Like I said, monsters aren't real. Nobody's believed that since they were, like, five! Or, wait… don't tell me…"
 set {nathan_outline} = false
-[i]Nathan’s eyes widen with mock surprise. His hands fly up to cover his mouth as he lets out a gasp.[/i]
+[i]Nathan's eyes widen with mock surprise. His hands fly up to cover his mouth as he lets out a gasp.[/i]
 set {nathan_outline} = true
-Nathan (Happy): “You think monsters are real?”
+Nathan (Happy): "You think monsters are real?"
 set {nathan_outline} = false
 [i]Nobody says anything for a bit.[/i]
 set {silas_outline} = true
 Silas (Scared): "Guys, you have to believe me! Why would I lie about this? What do I have to gain?"
 set {nathan_outline} = true
-Nathan (Confused): “Yeah, yeah, whatever bro.”
+Nathan (Confused): "Yeah, yeah, whatever bro."
 set {foshi_outline} = true
-FoShi (Happy): “Regardless of the existence of the monster, I am relieved to have found you so soon, Silas. It is better for us all to be united than separated.”
+FoShi (Happy): "Regardless of the existence of the monster, I am relieved to have found you so soon, Silas. It is better for us all to be united than separated."
 set {foshi_outline} = false
 set {FoShi.show_foshi} = false
 set {Nathan.show_nathan} = false

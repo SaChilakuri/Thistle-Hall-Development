@@ -1,6 +1,6 @@
 [background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
-audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav" [loop="true"]
-audio ambient "res://assets/MusicAndSFX/ambience1.wav" [volume="-5.0" loop="true"]
+audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav" [volume="6.0" loop="true"]
+audio ambient "res://assets/MusicAndSFX/ambience1.wav" [volume="-6.0" loop="true"]
 set {show_player} = true
 audio "res://assets/MusicAndSFX/door knock.wav" [volume="6.0"]
 [i]You hear a knocking at the door, curious, you head over to the door...
@@ -11,7 +11,7 @@ Minerva (Angry): "Hey, let us in! I know there's someone here, I can see that la
 [i]You look over to the left and sure enough, a bright lamp sits on the windowsill. You don't remember putting it there...
 [i]The girl continues pounding on the door...
 - They can stay as long as they need to.
-	audio "res://assets/MusicAndSFX/door open.wav"
+	audio "res://assets/MusicAndSFX/door open.wav" [volume="6.0"]
 	[i]You open the door.[/i]
 	[background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
 	set {Minerva.show_minerva} = true
@@ -19,12 +19,12 @@ Minerva (Angry): "Hey, let us in! I know there's someone here, I can see that la
 	set {show_player} = true
 	set {Minerva.minerva_outline} = true
 	Minerva (Happy): "Oh thank God, somebody else. Do you know how long we've been alone out there? Regardless, thank you for letting us in."
-	audio "res://assets/MusicAndSFX/door close.wav"
+	audio "res://assets/MusicAndSFX/door close.wav" [volume="6.0"]
 	set {player_outline} = true
 	Player (Happy): "Of course! It's the least I can do, given that it's pouring. Stay as long as you need to. I think I could use the company..."
 	set {Timeline_Managment.MinervaInt1_1Leave} = 0.0
 - It's pouring. It would be polite to let them stay until it lets up.
-	audio "res://assets/MusicAndSFX/door open.wav"
+	audio "res://assets/MusicAndSFX/door open.wav" [volume="6.0"]
 	[i]You open the door.[/i]
 	[background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
 	set {Minerva.show_minerva} = true
@@ -32,12 +32,12 @@ Minerva (Angry): "Hey, let us in! I know there's someone here, I can see that la
 	set {Minerva.minerva_outline} = true
 	set {show_player} = true
 	Minerva (Happy): "Oh thank God, somebody else. Do you know how long we've been alone out there? Regardless, thank you for letting us in."
-	audio "res://assets/MusicAndSFX/door close.wav"
+	audio "res://assets/MusicAndSFX/door close.wav" [volume="6.0"]
 	set {player_outline} = true
 	Player (Default): "Yeah, you can stay here until the rain lets up, whenever that is..."
 	set {Timeline_Managment.MinervaInt1_1Leave} = 1.0
 - She knows you're in here, it would be stupid to pretend otherwise.
-	audio "res://assets/MusicAndSFX/door open.wav"
+	audio "res://assets/MusicAndSFX/door open.wav" [volume="6.0"]
 	[i]You open the door.
 	[background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
 	set {Minerva.show_minerva} = true
@@ -45,7 +45,7 @@ Minerva (Angry): "Hey, let us in! I know there's someone here, I can see that la
 	set {show_player} = true
 	set {Minerva.minerva_outline} = true
 	Minerva (Happy): "Oh thank God, somebody else. Do you know how long we've been alone out there? Regardless, thank you for letting us in."
-	audio "res://assets/MusicAndSFX/door close.wav"
+	audio "res://assets/MusicAndSFX/door close.wav" [volume="6.0"]
 	set {player_outline} = true
 	Player (Angry): "Yeah. Just leave when the rain stops."
 	set {Timeline_Managment.MinervaInt1_1Leave} = 2.0
@@ -71,7 +71,7 @@ label inital_convo
 	Player (Confused): "I was kinda just asking for your name..."
 	set {FoShi.foshi_outline} = true
 	set {FoShi.name} = "F?????"
-	FoShi (Confused): "Oh? You just want my name? I am {FoShi.name}.”
+	FoShi (Confused): "Oh? You just want my name? I am {FoShi.name}."
 	set {player_outline} = true
 	Player (Confused): "Uh, could you repeat that for me?"
 	set {FoShi.foshi_outline} = true
@@ -113,13 +113,14 @@ label inital_convo
 	set {player_outline} = true
 	Player (Confused): "Is that a bald cap on your head?"
 	set {FoShi.foshi_outline} = true
-	FoShi (Happy): “Indeed. Hair is a detriment to the enlightenment of the soul. To wear baldness is to forsake pride, ego, and vanity. If you wish to begin your journey toward nirvana, I will lend you baldness.”
+	FoShi (Happy): "Indeed. Hair is a detriment to the enlightenment of the soul.
+	"To wear baldness is to forsake pride, ego, and vanity. If you wish to begin your journey toward nirvana, I will lend you baldness."
 	set {player_outline} = true
-	Player (Confused): “No thanks... but why a bald cap? Why not just go... bald?”
+	Player (Confused): "No thanks... but why a bald cap? Why not just go... bald?"
 	set {FoShi.foshi_outline} = true
-	FoShi (Default): “A barber is hard to find in these apocalyptic times. One must make do with what he can find. Are you sure you don’t want a bald cap? They are quite warm.”
+	FoShi (Default): "A barber is hard to find in these apocalyptic times. One must make do with what he can find. Are you sure you don’t want a bald cap? They are quite warm."
 	set {player_outline} = true
-	Player (Default): “I’m sure... thanks...”
+	Player (Default): "I'm sure... thanks..."
 	set {Timeline_Managment.foshi_bald1_1} = 1.0
 	jump inital_convo
 - "What have you been doing recently?" | [if {Timeline_Managment.foshi_current_doing1_1} == 0.0] [else="hide"]
@@ -233,19 +234,16 @@ Player (Sad): "...I'm actually not sure."
 set {player_outline} = false
 [i]{Minerva.name} gives you a strange look, but lets it go. You go make breakfast, breaking out some pancake mix you suppose you'd been saving for an occasion like this.[/i]
 [i]You silently leave and make yourself breakfast. It's nothing special, just some canned fruit and some cereal.[/i]
-[i]During your meal, {Minerva.name} asks about a room she could stay in for the time being. Regardless of the time she would be staying for, you figure it wouldn't be too much of a hassle; after all, you have plenty of empty rooms.[/i]
 if {Timeline_Managment.MinervaInt1_1Who} == 1.0:
-	[i]{Minerva.name} heads off to her room... you have a sudden urge to journal...
+	[i]{Minerva.name} leaves you on your own... you have a sudden urge to journal...
 	audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
 	[signal arg="journal"]
 elif {Timeline_Managment.MinervaInt1_1WhereFrom} == 1.0:
-	[i]{Minerva.name} heads off to her room... you have a sudden urge to journal...
+	[i]{Minerva.name} leaves you on your own... you have a sudden urge to journal...
 	audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
 	[signal arg="journal"]
 elif {Timeline_Managment.MinervaInt1_1Hobbies} == 1.0:
-	[i]{Minerva.name} heads off to her room... you have a sudden urge to journal...
+	[i]{Minerva.name} leaves you on your own... you have a sudden urge to journal...
 	audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
 	[signal arg="journal"]
 set {Minerva.show_minerva} = false
-audio "res://assets/MusicAndSFX/curious.wav"
-[wait time="4.0"]

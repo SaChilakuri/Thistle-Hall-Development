@@ -28,7 +28,7 @@ set {Silas.silas_outline} = true
 Silas (Angry): "I want him gone."
 set {Silas.silas_outline} = false
 set {Minerva.minerva_outline} = true
-Minerva (Angry): "You can't just make him leave because of what he was a part of in the past, he clearly cha—"
+Minerva (Angry): "You can't just make him leave because of what he was a part of in the past, he clearly cha-"
 set {Minerva.minerva_outline} = false
 [i]{Silas.name} is mad. At {Minerva.name}'s defense of {FoShi.name}, he snaps back, not holding his anger back anymore.[/i]
 set {Silas.silas_outline} = true
@@ -40,7 +40,7 @@ Silas (Angry): "I don't care! What he did to me can't be made up for!"
 set {Silas.silas_outline} = false
 [i]{FoShi.name} cuts in, trying to diffuse the tension in the room.
 set {FoShi.foshi_outline} = true
-FoShi (Sad): My friend—
+FoShi (Sad): My friend-
 set {Silas.silas_outline} = true
 Silas (Angry): "Don't call me that. I am not your friend."
 set {FoShi.foshi_outline} = true
@@ -67,7 +67,7 @@ set {Minerva.minerva_outline} = false
  set {Minerva.minerva_outline} = true
  Minerva (Sad): "They don't know you either."
  set {FoShi.foshi_outline} = true
- FoShi (Angry): "My friends, let us not allow our emotions to deprive us of our judgement. Why don't we—"
+ FoShi (Angry): "My friends, let us not allow our emotions to deprive us of our judgement. Why don't we-"
  set {Silas.silas_outline} = true
  Silas (Angry): "Stop talking! God!"
  set {Silas.silas_outline} = false

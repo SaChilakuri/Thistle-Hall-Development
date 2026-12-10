@@ -59,8 +59,8 @@ func _execute() -> void:
 		audio_settings_overrides["volume"] = volume
 	if set_fade_length:
 		audio_settings_overrides["fade_length"] = fade_length
-	if set_loop:
-		audio_settings_overrides["loop"] = loop
+	if set_loop or channel_name.is_empty():
+		audio_settings_overrides["loop"] = loop if set_loop else false
 	audio_settings_overrides["sync_channel"] = sync_channel
 	dialogic.Audio.update_audio(channel_name, file_path, audio_settings_overrides)
 

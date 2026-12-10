@@ -1,8 +1,7 @@
 [background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
-audio "res://assets/MusicAndSFX/spooky1.mp3"
+audio "res://assets/MusicAndSFX/spooky1.mp3" [volume="-6.0"]
 set {show_player} = true
 set {LearnOfMonster} = true
 [i]You remember it now. Why you can't remember things, why things are hard.[/i]
 [i]There's a monster. Pale, tall, animal-like with human faces, all staring, never blinking. It attacked you, it ate your memories, of course it ate your memories, why wouldn't it?[/i]
 [i]The reason why is so clear, but you can't make it out. That's all you could remember.[/i]
-set {show_player} = true

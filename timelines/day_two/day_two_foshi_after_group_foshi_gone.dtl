@@ -21,7 +21,7 @@ label Questions
 	set {player_outline} = false
 	[i]{FoShi.name} frowns. He scratches his head.[/i]
 	set {FoShi.foshi_outline} = true
-	FoShi (Default): "I don’t know why, but I decided to stay at the convenience store. However, I couldn’t sleep."
+	FoShi (Default): "I don't know why, but I decided to stay at the convenience store. However, I couldn't sleep."
 	FoShi (Default): "I spent the whole night awake, watching the windows. When dawn came…"
 	set {FoShi.foshi_outline} = false
 	[i]{FoShi.name} scratches his cheek awkwardly. He reaches inside his robes and pulls out a handful of cardboard tubes, each roughly the size of a finger joint.
@@ -61,27 +61,27 @@ label Questions
 	set {player_outline} = true
 	Player (Confused): "What is the outside like?"
 	set {player_outline} = false
-	[i]{FoShi.name}’s eyes regain most of their clarity. He rubs his chin as he wracks his brain.[/i]
+	[i]{FoShi.name}'s eyes regain most of their clarity. He rubs his chin as he wracks his brain.[/i]
 	set {FoShi.foshi_outline} = true
 	FoShi (Default): "Outside, huh…"
 	FoShi (Default): "It is strange. Devoid of all life, civilization feels eerie. Where there should be life, there is none. Yet strangely…"
 	set {FoShi.foshi_outline} = false
 	[i]{FoShi.name} smiles. It is the first smile out of him you have seen tonight. It seems he has fondly recalled something.[/i]
 	set {FoShi.foshi_outline} = false
-	FoShi (Happy): "You may find life where it shouldn’t be; squirrels hoarding acorns under bus stops, deer nibbling on front lawns."
+	FoShi (Happy): "You may find life where it shouldn't be; squirrels hoarding acorns under bus stops, deer nibbling on front lawns."
 	FoShi (Happy): "I have even found rabbits on sofas inside buildings."
 	set {FoShi.foshi_outline} = false
 	[i]{FoShi.name} pauses, his eyes taking on an enlightened quality.[/i]
 	set {FoShi.foshi_outline} = true
-	FoShi (Default): "Indeed, the world is meant for all beings, even if humans have “claimed” areas of land."
-	FoShi (Default): "I see now that I was narrow-sighted… indeed, what’s ours is theirs, and what’s theirs is ours…"
+	FoShi (Default): "Indeed, the world is meant for all beings, even if humans have "claimed" areas of land."
+	FoShi (Default): "I see now that I was narrow-sighted… indeed, what's ours is theirs, and what's theirs is ours…"
 	set {FoShi.foshi_outline} = false
 	[i]Suddenly, {FoShi.name} turns to you, eyes bright and excited.[/i]
 	[i]He reaches inside his robes and pulls out a bottle of mulberry wine, which he shows you proudly.[/i]
 	set {FoShi.foshi_outline} = true
 	FoShi (Happy): I found this mulberry wine in the convenience store. I think that tonight I shall drink to frogs in wells, flowers in gardens, and hermits on mountains. Across moonlight, our hearts will beat as one. Do you care to join me, friend?"
 	set {player_outline} = true
-	Player (Default): "Aren’t monks not supposed to drink?"
+	Player (Default): "Aren't monks not supposed to drink?"
 	set {FoShi.foshi_outline} = true
 	FoShi (Default): "Indeed, alcohol clouds judgement and leads to negative karma acquisition."
 	FoShi (Happy): "However, all nearby are friends to whom I bear only praise; no malice should arise from goodwill."
@@ -108,7 +108,7 @@ label Questions
 	jump Questions
 - "Goodbye."
 	set {player_outline} = true
-	Player (Default): "I have some things to do. I’ll catch you later."
+	Player (Default): "I have some things to do. I'll catch you later."
 	set {player_outline} = false
 	[i]{FoShi.name} nods, giving you a smile.[/i]
 	set {FoShi.foshi_outline} = true

@@ -1,5 +1,5 @@
 [background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
-audio ambient "res://assets/MusicAndSFX/ambience1.wav"
+audio ambient "res://assets/MusicAndSFX/ambience1.wav" [volume="-6.0" loop="true"]
 set {show_player} = true
 [i]You enter the Thistle Hall garden. The glass roof is broken, letting in sunlight and fresh air. The walls are old but sturdy.[/i]
 [i]Rows of plots line the ground, most empty, though some have small sprouts peeking through the earth.[/i]
@@ -14,16 +14,16 @@ set {Nathan.nathan_outline} = false
 [i]{Nathan.name} turns around at the sound of your voice. His eyes are glowing with a child-like innocence, excited and bright.[/i]
 [i]A lopsided grin hangs on his lips. He holds up a pile of dirt.[/i]
 set {Nathan.nathan_outline} = true
-Nathan (Happy): "Look at the color of it! Absolutely gorgeous—and look at how it crumbles!"
+Nathan (Happy): "Look at the color of it! Absolutely gorgeous-and look at how it crumbles!"
 set {Nathan.nathan_outline} = false
 [i]{Nathan.name} sifts through the dirt with his fingers. It turns into crumbly chunks.[/i]
-[i]You can see a few worms crawling over and between the chunks. Seeing the worms, {Nathan.name}’s eyes shimmer.[/i]
+[i]You can see a few worms crawling over and between the chunks. Seeing the worms, {Nathan.name}'s eyes shimmer.[/i]
 set {Nathan.nathan_outline} = true
 Nathan (Happy): "And these worms! So many, and so fat too. This soil is totally excellent. I could grow food for a thousand people in this soil."
 set {player_outline} = true
-Player (Default): "Really? It looks like regular dirt to me… and a thousand people? You’re exaggerating."
+Player (Default): "Really? It looks like regular dirt to me… and a thousand people? You're exaggerating."
 set {Minerva.minerva_outline} = true
-Nathan (Happy): "Oh, it’s one-hundred percent good soil. Come on, look! This color, this texture, the worms…"
+Nathan (Happy): "Oh, it's one-hundred percent good soil. Come on, look! This color, this texture, the worms…"
 set {Minerva.minerva_outline} = false
 [i]{Nathan.name} sighs in admiration, gazing at the soil… lovingly? After a split second, he straightens.[/i]
 [i]Remember his claim, he smiles sheepishly. He scratches his nose, leaving a splotch of dirt on the tip.[/i]
@@ -33,14 +33,14 @@ set {player_outline} = true
 Player (Confused): "…"
 set {Nathan.nathan_outline} = true
 Nathan (Confused): "Okay, maybe ten."
-Nathan (Happy): "But still, for the size of this garden? That’s incredible! Do you know what happened to this soil?"
+Nathan (Happy): "But still, for the size of this garden? That's incredible! Do you know what happened to this soil?"
 set {Nathan.nathan_outline} = false
 label Soil Question
 - "Maybe the last gardener was really good with soil."
 	set {player_outline} = true
 	Player (Confused): "Maybe the last gardener was really good with soil."
 	set {Nathan.nathan_outline} = true
-	Nathan (Default): "It’s possible, but I don’t see any cover crops, mulch, or anything else like that. I don’t think this can be the reason."
+	Nathan (Default): "It's possible, but I don't see any cover crops, mulch, or anything else like that. I don't think this can be the reason."
 	set {Nathan.nathan_outline} = false
 	jump Soil Question
 - "Perhaps the unharvested plants from last fall died over winter and composted."
@@ -53,8 +53,8 @@ label Soil Question
 	set {player_outline} = true
 	Player (Confused): "Could it be the direct sunlight from the broken roof?"
 	set {player_outline} = false
-	Nathan (Default): Nah, I don’t think so. In the first place, greenhouses are meant to boost plant growth.
-	Nathan (Default): Wouldn’t make much sense for this one to be worse than raw sunlight.
+	Nathan (Default): Nah, I don't think so. In the first place, greenhouses are meant to boost plant growth.
+	Nathan (Default): Wouldn't make much sense for this one to be worse than raw sunlight.
 	set {Nathan.nathan_outline} = false
 	jump Soil Question
 [i]{Nathan.name} returns to his spot by the plot. He glances at his pile of seed packets.[/i]
@@ -92,10 +92,10 @@ set {Nathan.nathan_outline} = false
 	set {player_outline} = false
 	set {Nathan.crop_planted} = "eggplants"
 set {Nathan.nathan_outline} = true
-Nathan (Happy): "Alright! Thanks for your help. I’ll get to planting those {Nathan.crop_planted} right away!"
+Nathan (Happy): "Alright! Thanks for your help. I'll get to planting those {Nathan.crop_planted} right away!"
 set {Nathan.nathan_outline} = false
 [i]{Nathan.name} turns back to the plot, picking up a seed bag and the trowel. He begins digging at the dirt. Once a large enough hole has been dug, he gingerly places one seed into the hole then carefully covers it.[/i]
 set {Nathan.show_nathan} = false
 [i]He gives the spot one final pat before beginning to dig the next hole. You leave.[/i]
-audio SFX "res://assets/MusicAndSFX/passing time.wav"
+audio ambient "res://assets/MusicAndSFX/passing time.wav" [volume="6.0"]
 [wait time="6.0"]

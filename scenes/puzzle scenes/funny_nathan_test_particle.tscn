@@ -13,7 +13,7 @@ gravity = Vector3(0, 98, 0)
 scale_min = 0.099999994
 scale_max = 0.5
 
-[node name="GPUParticles2D" type="GPUParticles2D" unique_id=113473142]
+[node name="CPUParticles2D" type="CPUParticles2D" unique_id=113473142]
 texture = ExtResource("1_syh7n")
 speed_scale = 0.85
 explosiveness = 1.0

@@ -1,5 +1,5 @@
 [background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
-audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav" [volume="0.0" bus="" loop="true"]
+audio ambient "res://assets/MusicAndSFX/rain loop indoor.wav" [volume="0.0" bus="" loop="true"]
 set {show_player} = true
 set {vig_enabled} = false
 [i]The journals... you remember now!
@@ -7,6 +7,6 @@ set {vig_enabled} = false
 [i]You see on the first page, a name enscribed across the entire page...
 [i]Ash... of course!
 [i]You know for certain... Ash is your name!
-audio "res://assets/MusicAndSFX/passing time.wav"
-[i]It seems the journal holds onto memories you've lost...
-[wait time="4.0"]
+[aa=4][i]It seems the journal holds onto the memories you've lost...
+audio ambient "res://assets/MusicAndSFX/passing time.wav"
+[wait time="6.0"]

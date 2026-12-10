@@ -1,6 +1,6 @@
 [background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
-audio ambient "res://assets/MusicAndSFX/ambience1.wav"
-audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav"
+audio ambient "res://assets/MusicAndSFX/ambience1.wav" [volume="-6.0" loop="true"]
+audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav" [volume="6.0" loop="true"]
 set {show_player} = true
 set {Silas.show_silas} = true
 [i]{Silas.name} sits by himself at the dining table, reading a book. His leg bounces nervously as you walk up to him.[/i]
@@ -61,11 +61,12 @@ set {Silas.silas_outline} = false
 [i]{Silas.name} fidgets with his hands for a little bit before speaking again.[/i]
 set {Silas.silas_outline} = true
 Silas (Happy): "I also wanted to say that I'm thankful to you for providing shelter and food. I was getting a little low on supplies and I wasn't really sure where I would find more."
+set {memory_option} = true
 Silas (Default): "I was also wondering if you know a recipe for tater tot casserole? I've been wanting to have it for a while but can't recall any."
 set {Silas.silas_outline} = false
-- "That's a midwest thing, right?" | [if {Silas.from} != "????"] [else="disable" alt_text="You don't have this memory..."]
+- "That's a midwest thing, right?" | [if {Silas.from} != "?????"] [else="disable" alt_text="You don't have this memory..."]
 	set {player_outline} = true
-	audio "res://assets/MusicAndSFX/memory get.wav"
+	audio "res://assets/MusicAndSFX/memory get.wav" [volume="6.0"]
 	Player (Happy): "That's a midwest thing, right? Oh yeah, you're from Wisconsin. Is it good?"
 	set {Silas.silas_outline} = true
 	Silas (Happy): "Yeah, it's really good! It doesn't even need a ton of ingredients either!"
@@ -80,6 +81,8 @@ set {Silas.silas_outline} = false
 	Player (Default): "Why that specifically? Sounds weird. Is that like a regional dish or something?"
 	set {Silas.silas_outline} = true
 	Silas (Shock): "Yeah it is. Didn't I tell you I'm from {Silas.from}?"
+	[signal arg="2001"]
+	audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
 	set {Silas.silas_outline} = false
 - "Can't say that I do."
 	set {player_outline} = true
@@ -93,5 +96,5 @@ Silas (Happy): "Well, I'll let you get back to doing whatever you were doing the
 set {Silas.silas_outline} = false
 set {Silas.show_silas} = false
 [i]He turns back to the book he was reading, leaving you to go about your business.[/i]
-audio "res://assets/MusicAndSFX/passing time.wav"
+audio ambient "res://assets/MusicAndSFX/passing time.wav" [volume="6.0"]
 [wait time="6.0"]

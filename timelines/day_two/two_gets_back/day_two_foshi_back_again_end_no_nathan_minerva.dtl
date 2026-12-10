@@ -7,11 +7,11 @@ set {FoShi.show_foshi} = true
 set {Silas.show_silas} = true
 [i]{Silas.name} follows, out of breath.[/i]
 set {FoShi.foshi_outline} = true
-FoShi (Happy): “My friend. Brother {Silas.name} has informed me my presence is welcome. Indeed, that fills my heart with joy.”
+FoShi (Happy): "My friend. Brother {Silas.name} has informed me my presence is welcome. Indeed, that fills my heart with joy."
 set {Silas.silas_outline} = true
 Silas (Shock): "I found him in a nearby grocery store. He was really scared when I found him, I think he wants to tell you why."
 set {FoShi.foshi_outline} = true
-FoShi (Scared): “My friends, there is a monster out there. From my sightings, it was tall—around 8 feet tall—and pale as the moon. It was shaped like a horse but without hair and with human-like features.”
+FoShi (Scared): "My friends, there is a monster out there. From my sightings, it was tall-around 8 feet tall-and pale as the moon. It was shaped like a horse but without hair and with human-like features."
 set {Silas.silas_outline} = true
 Silas (Happy): "I'm just glad that I found {FoShi.name} so soon. I don't know what could have happened to him if he'd been out there for much longer."
 set {Silas.silas_outline} = false

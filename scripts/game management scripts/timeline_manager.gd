@@ -35,6 +35,10 @@ var timeline_chains = {
 
 func _ready() -> void:
 	$ColorRect/transition_timer.start()
+	if OS.has_feature("web"):
+		Dialogic.dialog_ending_timeline.process()
+		var ending_clear_event: DialogicClearEvent = Dialogic.dialog_ending_timeline.events[0]
+		ending_clear_event.time = 0.0
 	Dialogic.timeline_ended.connect(_on_timeline_ended)
 
 func _on_timeline_ended():
@@ -53,7 +57,7 @@ func _on_timeline_ended():
 		print('TIMELINE MANAGER COUNT')
 		print(GameManager.current_timeline)
 		print(GameManager.timeline_count)
-		Dialogic.start(timeline_chains[GameManager.current_timeline][GameManager.timeline_count])
+		_start_timeline(timeline_chains[GameManager.current_timeline][GameManager.timeline_count])
 
 func _journal_time():
 	#Starts up the journal
@@ -67,9 +71,16 @@ func _puzzle_time():
 	#Starts up the puzzle
 	var puzzle = PUZZLE_MANAGER.instantiate()
 	GameManager.puzzle_after_timeline = false
-	puzzle.connect("puzzles_solved",_on_puzzle_finished)
-	puzzle.connect("puzzles_failed",_on_puzzle_failed)
+	puzzle.connect("puzzles_solved",_on_puzzle_finished.bind(puzzle))
+	puzzle.connect("puzzles_failed",_on_puzzle_failed.bind(puzzle))
 	add_child(puzzle)
+
+func _start_timeline(timeline: String) -> void:
+	if Dialogic.Styles.has_active_layout_node():
+		Dialogic.Styles.get_layout_node().show()
+		Dialogic.call_deferred("start_timeline", timeline)
+	else:
+		Dialogic.call_deferred("start", timeline)
 
 func _on_journal_finished(journal):
 	if GameManager.clear_journal:
@@ -80,19 +91,22 @@ func _on_journal_finished(journal):
 	print(GameManager.timeline_count)
 	_on_timeline_ended()
 
-func _on_puzzle_finished():
+func _on_puzzle_finished(puzzle: Node2D):
 	print('_on_puzzle_finished')
 	if GameManager.tutorial_puzzle:
 		GameManager.tutorial_puzzle = false
 		GameManager.timeline_count = 0
+	await puzzle.tree_exited
 	_on_timeline_ended()
 
-func _on_puzzle_failed():
+func _on_puzzle_failed(puzzle: Node2D):
 	print('failed puzzle :(')
+	await puzzle.tree_exited
 	if GameManager.tutorial_puzzle:
-		Dialogic.start("res://timelines/day_one/FailedPuzzleTutorial.dtl")
-	_on_timeline_ended()
+		_start_timeline("res://timelines/day_one/FailedPuzzleTutorial.dtl")
+	else:
+		_on_timeline_ended()
 
 
 func _on_transition_timer_timeout() -> void:
-	Dialogic.start(timeline_chains[GameManager.current_timeline][GameManager.timeline_count])
+	_start_timeline(timeline_chains[GameManager.current_timeline][GameManager.timeline_count])

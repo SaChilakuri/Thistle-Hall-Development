@@ -1,13 +1,13 @@
 [background arg="res://assets/Unsorted/sleepwoke.png" fade="0.0"]
 set {vig_enabled} = false
 audio ambience "res://assets/MusicAndSFX/the emotional one.wav"
-audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav"
-audio "res://assets/MusicAndSFX/door knock.wav"
+audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav" [volume="6.0"]
+audio "res://assets/MusicAndSFX/door knock.wav" [volume="6.0"]
 [i]You can't really sleep after the fight earlier. You toss and turn in bed, worrying about {Silas.name}. You look at your bedside clock. its around midnight. Suddenly, there's a knock on the door.[/i]
 [i]You don't need to get out of bed.. you know for certain {FoShi.name} is on the other side.[/i]
 - Talk to him
 	label Door Open
-	audio "res://assets/MusicAndSFX/door open.wav"
+	audio "res://assets/MusicAndSFX/door open.wav" [volume="6.0"]
 	[i]Foshi leads you out to the lobby.[/i]
 	[background arg="res://assets/Unsorted/rainy_night_lobbyfirstperson.png" fade="0.0"]
 	set {FoShi.show_foshi} = true
@@ -52,7 +52,7 @@ audio "res://assets/MusicAndSFX/door knock.wav"
 		FoShi: "First, I would like to ask you if you have any questions for me."
 		set {FoShi.foshi_outline} = false
 		- What does your name mean? | [if {FoShi.name} == "Fo'Shi"] [else="disable" alt_text="You don't have this memory..."]
-			audio "res://assets/MusicAndSFX/memory get.wav"
+			audio "res://assets/MusicAndSFX/memory get.wav" [volume="6.0"]
 			set {player_outline} = true
 			Player (Confused): "What does your name mean?"
 			set {player_outline} = false
@@ -115,11 +115,11 @@ audio "res://assets/MusicAndSFX/door knock.wav"
 		set {FoShi.foshi_outline} = true
 		FoShi (Default): "I wish you a good night."
 		set {FoShi.foshi_outline} = false
-		audio "res://assets/MusicAndSFX/door close.wav"
+		audio "res://assets/MusicAndSFX/door close.wav" [volume="6.0"]
 		set {FoShi.show_foshi} = false
 		[i]{FoShi.name} turns and walks away from your room. You close your door and go back to your bed. You fall asleep quite quickly after the conversation.[/i]
 - Don't respond
-	audio "res://assets/MusicAndSFX/door knock.wav"
+	audio "res://assets/MusicAndSFX/door knock.wav" [volume="6.0"]
 	[i]You decide to leave the door closed. You don't feel like talking to him right now. You go back to your bed as he knocks again.[/i]
 	- Talk to him
 		jump Door Open

@@ -12,11 +12,11 @@ label Questions
  [i]{FoShi.name} rubs his chin, recalling the day.[/i]
  set {FoShi.foshi_outline} = true
  FoShi (Default): "I found him shivering in an empty alley of the convenience store."
- FoShi (Default): "It wasn’t cold outside, so I can only imagine he was shaking from fear. However…"
+ FoShi (Default): "It wasn't cold outside, so I can only imagine he was shaking from fear. However…"
  set {FoShi.foshi_outline} = false
  [i]{FoShi.name} sighs.[/i]
  set {FoShi.foshi_outline} = true
- FoShi (Default): "I didn’t see a monster, even after checking the convenience store and the surroundings."
+ FoShi (Default): "I didn't see a monster, even after checking the convenience store and the surroundings."
  set {player_outline} = true
  Player (Default): "Did you hear anything unusual?"
  set {player_outline} = false
@@ -34,7 +34,7 @@ label Questions
  set {player_outline} = true
  Player: "Find anything interesting outside?"
  set {player_outline} = false
- [i]{FoShi.name}’s eyes light up. He grins.[/i]
+ [i]{FoShi.name}'s eyes light up. He grins.[/i]
  set {FoShi.foshi_outline} = true
  FoShi (Happy): "Indeed I did, friend."
  set {FoShi.foshi_outline} = false
@@ -51,7 +51,7 @@ label Questions
  FoShi (Default): "Tonight, I shall drink to frogs in wells, flowers in gardens, and hermits on mountains."
  FoShi (Happy): "Across moonlight, our hearts will beat as one. Do you care to join me, friend?"
  set {player_outline} = true
- Player (Default): "Aren’t monks not supposed to drink..?"
+ Player (Default): "Aren't monks not supposed to drink..?"
  set {FoShi.foshi_outline} = true
  FoShi (Default): "Indeed, alcohol clouds judgement and leads to negative karma acquisition."
  FoShi (Happy): However, all nearby are friends to whom I bear only praise; no malice should arise from goodwill.
@@ -76,7 +76,7 @@ label Questions
   set {FoShi.moonlight_drinking_accepted} = false
  set {Timeline_Managment.foshi_finding_outside2} = true
 set {player_outline} = true
-Player (Default): "Well... I have some things to do. I’ll catch you later."
+Player (Default): "Well... I have some things to do. I'll catch you later."
 set {player_outline} = false
 [i]{FoShi.name} nods, giving you a smile.[/i]
 set {FoShi.foshi_outline} = true

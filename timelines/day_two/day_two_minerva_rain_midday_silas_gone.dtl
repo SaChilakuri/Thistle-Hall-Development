@@ -1,5 +1,5 @@
 [background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
-audio ambient "res://assets/MusicAndSFX/ambience1.wav"
+audio ambient "res://assets/MusicAndSFX/ambience1.wav" [volume="-6.0"]
 set {show_player} = true
 set {Minerva.show_minerva} = true
 if {Timeline_Managment.MinervaInt1_1Leave} > 0.0:
@@ -18,9 +18,9 @@ if {Timeline_Managment.MinervaInt1_1Leave} > 0.0:
 		Minerva (Happy): "Probably just an urban legend, but you can never be too sure, right?"
 		set {Minerva.minerva_outline} = false
 		set {Minerva.show_minerva} = false
-		audio "res://assets/MusicAndSFX/door open.wav"
+		audio "res://assets/MusicAndSFX/door open.wav" [volume="6.0"]
 		[i]{Minerva.name} gives you one last wave before walking out of the door and leaving Thistle Hall.[/i]
-		audio "res://assets/MusicAndSFX/door close.wav"
+		audio "res://assets/MusicAndSFX/door close.wav" [volume="6.0"]
 		[i]You're alone now. It's quiet.[/i]
 		[end_timeline]
 	- "You don't have to leave."

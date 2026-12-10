@@ -1,6 +1,6 @@
 extends Area2D
 signal piece_collected
-@onready var particles: GPUParticles2D = $GPUParticles2D
+@onready var particles: CPUParticles2D = $CPUParticles2D
 @onready var sprite: Sprite2D = $Sprite2D
 @onready var collision: CollisionShape2D = $CollisionShape2D
 @onready var audio: AudioStreamPlayer2D = $AudioStreamPlayer2D

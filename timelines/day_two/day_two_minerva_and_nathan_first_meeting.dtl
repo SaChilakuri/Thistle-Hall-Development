@@ -1,4 +1,4 @@
-audio ambient "res://assets/MusicAndSFX/ambience1.wav"
+audio ambient "res://assets/MusicAndSFX/ambience1.wav" [volume="-6.0"]
 [background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
 set {Minerva.show_minerva} = true
 set {Nathan.show_nathan} = true
@@ -9,15 +9,15 @@ Minerva (Default): "{player_name}, who is this?"
 set {Minerva.minerva_outline} = false
 [i]Before you get a chance to open your mouth, {Nathan.name} speaks.[/i]
 set {Nathan.nathan_outline} = true
-Nathan (Default): "Yo! I’m {Nathan.name}, here to bring a little charm to this dingy place. Which, by the way…"
+Nathan (Default): "Yo! I'm {Nathan.name}, here to bring a little charm to this dingy place. Which, by the way…"
 set {Nathan.nathan_outline} = false
 [i]{Nathan.name} looks {Minerva.name} up and down. He turns to look at you.[/i]
 set {Nathan.nathan_outline} = true
-Nathan (Happy): "Seems like it might be the greatest undertaking of my life. Well, no matter. These babies aren’t just to look pretty!"
+Nathan (Happy): "Seems like it might be the greatest undertaking of my life. Well, no matter. These babies aren't just to look pretty!"
 set {Nathan.nathan_outline} = false
-[i]{Nathan.name} flexes his biceps. There isn’t much to look at. You check {Minerva.name}’s reaction. There’s a hint of a smile on her face, but it’s faint.[/i]
+[i]{Nathan.name} flexes his biceps. There isn't much to look at. You check {Minerva.name}'s reaction. There's a hint of a smile on her face, but it's faint.[/i]
 set {Minerva.minerva_outline} = true
-Minerva (Confused): "… Alright. My name’s {Minerva.name}. I don’t appreciate you saying I have no charm, but I’ll let it slide ‘cause you’re a little funny."
+Minerva (Confused): "… Alright. My name's {Minerva.name}. I don't appreciate you saying I have no charm, but I'll let it slide 'cause you're a little funny."
 set {Minerva.minerva_outline} = false
 [i]{Nathan.name} grins at {Minerva.name}'s comment.[/i]
 set {Nathan.nathan_outline} = true
@@ -72,7 +72,6 @@ set {Nathan.nathan_outline} = false
 	[i]{Nathan.name} walks off with exaggerated sadness, glancing back at {Minerva.name} every so often before slumping down in a chair, overdoing his moping.[/i]
 	set {Minerva.show_minerva} = false
 	[i]{Minerva.name} lets out a small quiet laugh at his behavior before shaking her head and walking away.[/i]
-[i]You feel like leaving to your room to journal...[/i]
+[i]Well that was strange...[/i]
 audio ambient "res://assets/MusicAndSFX/falling asleep.wav"
 [wait time="4.0"]
-[signal arg="journal"]

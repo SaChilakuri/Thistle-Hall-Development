@@ -16,17 +16,17 @@ Silas (Scared): "It was fucking terrifying... it had some human faces that kept 
 set {silas_outline} = false
 [i]{Nathan.name} loudly snorts at {Silas.name}'s claim.[/i]
 set {nathan_outline} = true
-Nathan (Happy): “Monsters? Big dawg, we’re wayyyy past the age where we’d believe that shit. You either found some top-tier LSD or you’re a Stephen King wannabe, and if you are a Stephen King wannabe, you gotta up your game. I mean, come on, a horse-human? That’s a centaur dude!”
+Nathan (Happy): "Monsters? Big dawg, we're wayyyy past the age where we'd believe that shit. You either found some top-tier LSD or you're a Stephen King wannabe, and if you are a Stephen King wannabe, you gotta up your game. I mean, come on, a horse-human? That's a centaur dude!"
 set {nathan_outline} = false
 [i]{Nathan.name} continues to laugh at {Silas.name}, nobody else joins him.[/i]
 set {minerva_outline} = true
 Minerva (Angry): "Why are you being an asshole?! {Silas.name} really does not seem the type to be lying about this. If he's saying this, he's serious."
 set {nathan_outline} = true
-Nathan (Happy): “Like I said, monsters aren’t real. Nobody’s believed that since they were, like, five! Or, wait… don’t tell me…”
+Nathan (Happy): "Like I said, monsters aren't real. Nobody's believed that since they were, like, five! Or, wait… don't tell me…"
 set {nathan_outline} = false
-[i]Nathan’s eyes widen with mock surprise. His hands fly up to cover his mouth as he lets out a gasp.[/i]
+[i]Nathan's eyes widen with mock surprise. His hands fly up to cover his mouth as he lets out a gasp.[/i]
 set {nathan_outline} = true
-Nathan (Happy): “You think monsters are real?”
+Nathan (Happy): "You think monsters are real?"
 set {nathan_outline} = false
 [i]{Minerva.name} walks up to {Nathan.name} and slaps him on the cheek.[/i]
 [i]Everyone goes silent. Nobody speaks for a good ten seconds.[/i]
@@ -34,7 +34,7 @@ set {nathan_outline} = false
 	set {player_outline} = true
 	Player (Angry): "You can't just say stuff like that when he's clearly being serious."
 	set {nathan_outline} = true
-	Nathan (Angry): “Yo, you’re seriously siding with her? She just fucking slapped me for no reason!”
+	Nathan (Angry): "Yo, you're seriously siding with her? She just fucking slapped me for no reason!"
 	set {minerva_outline} = true
 	Minerva (Angry): "You were being an asshole."
 	set {minerva_outline} = false
@@ -50,12 +50,12 @@ set {Minerva.show_minerva} = false
 set {silas_outline} = true
 Silas (Scared): "Guys, you have to believe me! Why would I lie about this? What do I have to gain?"
 set {nathan_outline} = true
-Nathan (Confused): “Yeah, yeah, whatever bro.”
+Nathan (Confused): "Yeah, yeah, whatever bro."
 set {nathan_outline} = false
 set {Minerva.show_minerva} = true
 [i]{Minerva.name} gets back with the first aid and looks over {FoShi.name} and {Silas.name} for any injuries.[/i]
 set {foshi_outline} = true
-FoShi (Happy): “Regardless of the existence of the monster, I am relieved to have found you so soon, Silas. It is better for us all to be united than separated.”
+FoShi (Happy): "Regardless of the existence of the monster, I am relieved to have found you so soon, Silas. It is better for us all to be united than separated."
 set {minerva_outline} = true
 Minerva (Happy): "I'm thankful as well. I'm also glad that neither of you have any injuries."
 set {minerva_outline} = false

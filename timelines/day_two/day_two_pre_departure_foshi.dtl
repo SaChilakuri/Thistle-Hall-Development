@@ -1,7 +1,7 @@
 [background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
-audio ambient "res://assets/MusicAndSFX/the emotional one.wav"
+audio ambient "res://assets/MusicAndSFX/the emotional one.wav" [volume="-6.0"]
 set {show_player} = true
-[i]You knock on the door to {FoShi.name}’s room. {FoShi.name}’s voice comes from inside the room, muffled by the dense wooden door.[/i]
+[i]You knock on the door to {FoShi.name}'s room. {FoShi.name}'s voice comes from inside the room, muffled by the dense wooden door.[/i]
 set {FoShi.foshi_outline} = true
 FoShi (Default): Come on in. The door is unlocked.
 set {FoShi.foshi_outline} = false
@@ -15,7 +15,7 @@ set {player_outline} = false
 set {FoShi.foshi_outline} = true
 FoShi (Default): "Indeed. I must clear my mind and organize my knowledge before I try the outside."
 set {player_outline} = true
-Player (Default): "You’re going out? To search for him?"
+Player (Default): "You're going out? To search for him?"
 set {FoShi.foshi_outline} = true
 FoShi (Angry): "I am. Though I acknowledge that his departure is a result of judgement clouded by emotion, I also acknowledge that I did not do all I could to usher unto him clarity."
 set {FoShi.foshi_outline} = false
@@ -45,12 +45,12 @@ label Questions
 	set {FoShi.foshi_outline} = false
 	[i]{FoShi.name} smiles. It seems he has fondly recalled something.[/i]
 	set {FoShi.foshi_outline} = true
-	FoShi (Happy): "You may find life where it shouldn’t be; squirrels hoarding acorns under bus stops, deer nibbling on front lawns."
+	FoShi (Happy): "You may find life where it shouldn't be; squirrels hoarding acorns under bus stops, deer nibbling on front lawns."
 	FoShi (Happy): "I have even found rabbits on sofas inside buildings."
 	set {FoShi.foshi_outline} = false
 	[i]{FoShi.name} pauses, his eyes taking on a clear quality.[/i]
 	set {FoShi.foshi_outline} = true
-	FoShi (Default): "Indeed, the world is meant for all beings, even if humans have “claimed” areas of land."
+	FoShi (Default): "Indeed, the world is meant for all beings, even if humans have "claimed" areas of land."
 	set {FoShi.foshi_outline} = false
 	[i]{FoShi.name} strokes his chin thoughtfully.[/i]
 	set {FoShi.foshi_outline} = true
@@ -64,6 +64,7 @@ Player: "Good luck."
 set {player_outline} = false
 [i]{FoShi.name} smiles. He regards you warmly.[/i]
 set {FoShi.foshi_outline} = true
+set {memory_option} = true
 FoShi (Happy): "Thank you, friend. Do not worry; I will find and bring back {Silas.name}. My country is very different than here, but I still know that I will find him.
 set {FoShi.foshi_outline} = false
 - "I imagine China is quite different than here, right?" | [if {FoShi.from} == "China"] [else="disable" alt_text="You don't have this memory..."]
@@ -88,10 +89,12 @@ set {FoShi.foshi_outline} = false
 	set {FoShi.foshi_outline} = true
 	FoShi (Confused): "I did tell you yesterday, didn't I? I hail from {FoShi.from}."
 	[signal arg="3001"]
+	audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
 	set {FoShi.foshi_outline} = false
 	[i]{FoShi.name} prepares to return to his meditation.[/i]
+set {memory_option} = false
 [i]You nod, acknowledging his resolve. {FoShi.name} returns to the floor, sitting in his previous posture.[/i]
 set {FoShi.show_foshi} = false
 [i]You exit the room and close the door, leaving {FoShi.name} to his meditation.[/i]
-audio "res://assets/MusicAndSFX/passing time.wav"
+audio ambient "res://assets/MusicAndSFX/passing time.wav"
 [wait time="6.0"]

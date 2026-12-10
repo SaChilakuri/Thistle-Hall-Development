@@ -1,5 +1,5 @@
 [background arg="res://assets/Unsorted/clear_night_lobbyfirstperson.png" fade="0.0"]
-audio ambient "res://assets/MusicAndSFX/spooky1.mp3"
+audio ambient "res://assets/MusicAndSFX/spooky1.mp3" [volume="-6.0" loop="true"]
 set {show_player} = true
 set {Silas.show_silas} = true
 [i]{Silas.name} sits by the door to his room. He keeps looking over in the direction of the front door of the building, scared that something might come in.[/i]
@@ -9,7 +9,7 @@ set {memory_option} = true
 Silas (Scared): "Please tell me that you believe me. I'm not crazy, I know that something was out there! It was stalking me!"
 set {Silas.silas_outline} = false
 - "I know for certain." | [if {LearnOfMonster} == true] [else="disable" alt_text="You don't have this memory..."]
-	audio "res://assets/MusicAndSFX/memory get.wav"
+	audio "res://assets/MusicAndSFX/memory get.wav" [volume="6.0"]
 	[i]His fears are real... you remember a monster...
 	[i]After all... it's one of the only things you can remember...
 	set {player_outline} = true

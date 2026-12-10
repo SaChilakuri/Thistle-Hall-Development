@@ -26,7 +26,7 @@ Minerva (Happy): "Thank goodness {FoShi.name} showed up right in time."
 set {Minerva.minerva_outline} = false
 [i]{Minerva.name} rushes to grab a first aid kid and looks over {FoShi.name} and {Silas.name} for any injuries.[/i]
 set {FoShi.foshi_outline} = true
-FoShi (Happy): “Regardless of the existence of the monster, I am relieved to have found you so soon, Silas. It is better for us all to be united than separated.”
+FoShi (Happy): "Regardless of the existence of the monster, I am relieved to have found you so soon, Silas. It is better for us all to be united than separated."
 set {Minerva.minerva_outline} = true
 Minerva (Happy): "I'm thankful as well. I'm also glad that neither of you have any injuries."
 set {Minerva.minerva_outline} = false

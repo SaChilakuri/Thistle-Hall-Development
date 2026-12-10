@@ -1,6 +1,6 @@
 [background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
-audio ambient "res://assets/MusicAndSFX/ambience1.wav"
-audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav"
+audio ambient "res://assets/MusicAndSFX/ambience1.wav" [volume="-6.0" loop="true"]
+audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav" [volume="6.0" loop="true"]
 set {show_player} = true
 set {Minerva.show_minerva} = true
 [i]You approach {Minerva.name}. After that big conversation earlier between you, her and {FoShi.name}, things seemed to have cooled off a little bit.[/i]
@@ -52,7 +52,7 @@ Minerva: "Kind of random, but do you have any yarn? I've been fresh out of luck 
 set {Minerva.minerva_outline} = false
 - "For your knitting?" | [if {Minerva.hobbies} != "????"] [else="disable" alt_text="You don't have this memory..."]
 	set {player_outline} = true
-	audio "res://assets/MusicAndSFX/memory get.wav"
+	audio "res://assets/MusicAndSFX/memory get.wav" [volume="6.0"]
 	Player (Default): "For your knitting?"
 	set {Minerva.minerva_outline} = true
 	Minerva (Happy): "Yeah! I just want some more so I can knit some more!"

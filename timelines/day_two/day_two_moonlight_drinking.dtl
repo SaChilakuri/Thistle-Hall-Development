@@ -1,4 +1,4 @@
-audio "res://assets/MusicAndSFX/dear friend of mine.wav"
+audio "res://assets/MusicAndSFX/dear friend of mine.wav" [volume="-6.0"]
 [background arg="res://assets/Unsorted/drinking_scene.png" fade="0.0"]
 [i]You exit Thistle Hall. Outside, the full moon shines upon the abandoned skyscrapers and buildings.[/i]
 [i]Moonlight has replaced the neon city lights, reflecting off of streetlamps and unlit signs.[/i]
@@ -16,7 +16,7 @@ FoShi (Happy): "Drink your fill in high delight, and never leave your wine-cup e
 [i]The purple liquid mellowly trickles down your throat, bringing with it a sweetness that bleeds into a tart taste.[/i]
 [i]{FoShi.name} refills your bowl and his. He raises his cup once more.[/i]
 set {FoShi.foshi_outline} = true
-FoShi (Happy): "A thousand miles apart, together sharing the moon’s beauty!"
+FoShi (Happy): "A thousand miles apart, together sharing the moon's beauty!"
 set {FoShi.foshi_outline} = false
 [i]He drinks. You do too. He leans towards you and speaks in a low tone.[/i]
 set {FoShi.foshi_outline} = true
@@ -82,7 +82,7 @@ label Questions
 	[i]He drinks. You do too.[/i]
 	set {Timeline_Managment.foshi_drink_often} = true
 	jump Questions
-[i]{FoShi.name}’s face has taken on a bright red flush. His speech comes out slightly slurred.[/i]
+[i]{FoShi.name}'s face has taken on a bright red flush. His speech comes out slightly slurred.[/i]
 set {FoShi.foshi_outline} = true
 FoShi (Sad): "You know, I really do feel bad for Silas. For him and for all the people like him whose groups I stole from."
 set {FoShi.foshi_outline} = false
@@ -94,7 +94,7 @@ Player (Default): "What do you see in your nightmares?"
 set {player_outline} = false
 [i]{FoShi.name} twists his head, eyeing you for a second. Eventually, he sighs, lowering his gaze.[/i]
 set {FoShi.foshi_outline} = true
-FoShi (Default): "Our leader didn’t listen to his advisors. Called an attack on a group too big to mess with."
+FoShi (Default): "Our leader didn't listen to his advisors. Called an attack on a group too big to mess with."
 FoShi (Default): "We went in, got the lights shone on us, and then chaos broke out. I managed to escape, but… not with clean hands."
 set {player_outline} = true
 Player (Sad): "That sounds… horrible."

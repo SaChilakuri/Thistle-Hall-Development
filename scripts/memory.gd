@@ -1,5 +1,5 @@
 class_name memory
-extends Node
+extends RefCounted
 ## Class meant to make the management of the memory mechanic easier
 ## Replaces the arrays in memory log, way easier to use the memory log
 ## outside of the game_manager.gd
@@ -16,7 +16,7 @@ var learnt: bool = false;
 ## Name of the dialogic variable to be written to
 var dialogic_var_name = "";
 
-func _init(Description: String, Value: String, Dialogic_Var_Name: String) -> void:
+func _init(Description: String = "", Value: String = "", Dialogic_Var_Name: String = "") -> void:
 	description = Description
 	value = Value
 	dialogic_var_name = Dialogic_Var_Name

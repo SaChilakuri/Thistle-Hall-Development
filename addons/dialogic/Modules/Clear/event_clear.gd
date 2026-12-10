@@ -31,8 +31,8 @@ func _execute() -> void:
 
 	if clear_textbox and dialogic.has_subsystem("Text") and dialogic.Text.is_textbox_visible():
 		dialogic.Text.update_dialog_text("", true)
-		if step_by_step:
-			await dialogic.Text.hide_textbox(final_time == 0)
+		if step_by_step and final_time > 0.0:
+			await dialogic.Text.hide_textbox(false)
 		else:
 			dialogic.Text.hide_textbox(final_time == 0)
 		dialogic.current_state = dialogic.States.IDLE
@@ -42,17 +42,17 @@ func _execute() -> void:
 			dialogic.Portraits.leave_all_characters("Instant", final_time, step_by_step)
 		else:
 			dialogic.Portraits.leave_all_characters("", final_time, step_by_step)
-		if step_by_step: await dialogic.get_tree().create_timer(final_time).timeout
+		if step_by_step and final_time > 0.0: await dialogic.get_tree().create_timer(final_time).timeout
 
 	if clear_background and dialogic.has_subsystem('Backgrounds') and dialogic.Backgrounds.has_background():
 		dialogic.Backgrounds.update_background("", "", final_time)
-		if step_by_step: await dialogic.get_tree().create_timer(final_time).timeout
+		if step_by_step and final_time > 0.0: await dialogic.get_tree().create_timer(final_time).timeout
 
 	if clear_music and dialogic.has_subsystem("Audio"):
 		dialogic.Audio.stop_all_one_shot_sounds()
 		if dialogic.Audio.is_any_channel_playing():
 			dialogic.Audio.stop_all_channels(final_time)
-			if step_by_step: await dialogic.get_tree().create_timer(final_time).timeout
+			if step_by_step and final_time > 0.0: await dialogic.get_tree().create_timer(final_time).timeout
 
 	if clear_style and dialogic.has_subsystem("Styles"):
 		if auto_avoid_style_change and Dialogic.current_event_idx == Dialogic.current_timeline_events.size()-1:
@@ -63,7 +63,7 @@ func _execute() -> void:
 	#if clear_portrait_positions and dialogic.has_subsystem("Portraits"):
 		#dialogic.PortraitContainers.reset_all_containers()
 
-	if not step_by_step:
+	if not step_by_step and final_time > 0.0:
 		await dialogic.get_tree().create_timer(final_time).timeout
 
 	finish()
