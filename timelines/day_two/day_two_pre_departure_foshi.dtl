@@ -66,7 +66,7 @@ set {player_outline} = false
 set {FoShi.foshi_outline} = true
 FoShi (Happy): "Thank you, friend. Do not worry; I will find and bring back {Silas.name}. My country is very different than here, but I still know that I will find him.
 set {FoShi.foshi_outline} = false
-- "I imagine China is quite different than here, right?" | [if {FoShi.from} != "?????"] [else="disable" alt_text="You don't have this memory..."]
+- "I imagine China is quite different than here, right?" | [if {FoShi.from} == "China"] [else="disable" alt_text="You don't have this memory..."]
 	set {player_outline} = true
 	Player (Default): "I imagine China is quite different than here, right?"
 	set {player_outline} = false
@@ -87,6 +87,7 @@ set {FoShi.foshi_outline} = false
 	[i]{FoShi.name} looks at you strangely.[/i]
 	set {FoShi.foshi_outline} = true
 	FoShi (Confused): "I did tell you yesterday, didn't I? I hail from {FoShi.from}."
+	[signal arg="3001"]
 	set {FoShi.foshi_outline} = false
 	[i]{FoShi.name} prepares to return to his meditation.[/i]
 [i]You nod, acknowledging his resolve. {FoShi.name} returns to the floor, sitting in his previous posture.[/i]
