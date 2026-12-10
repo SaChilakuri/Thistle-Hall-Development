@@ -36,15 +36,15 @@ offset_bottom = 288.0
 theme_override_fonts/font = ExtResource("3_y8nor")
 theme_override_font_sizes/font_size = 24
 theme_override_styles/normal = ExtResource("5_g618n")
-text = "Alex Smith - Project Lead, UI Design/Art, Programmer
-Evan May - Story Lead
-Saroj Chilakuri - Programmer
-Hosa Omoo - Art Lead, Character Design
-Khanh Nguyen - Writer
-Charles Loeber - Music & SFX Lead (soundcloud.com/snowdaycs)
-Nefertari Moor - Background Art
-Makenzie Shimon - Background Art
-Maryam Jama - Background Design"
+text = "Alex - Project Lead, UI Design/Art, Programmer
+Hosa - Art Lead, Character Design, Background Art
+Evan - Story Lead
+Saroj - Programmer
+Khanh - Writer
+Charles - Music & SFX Lead (soundcloud.com/snowdaycs)
+Nefertari  - Background Art
+Makenzie - Background Art
+Maryam - Background Design"
 
 [node name="Dev Team" type="Label" parent="." unique_id=1481680770]
 offset_left = 16.0
@@ -87,8 +87,8 @@ offset_bottom = 508.0
 theme_override_fonts/font = ExtResource("3_y8nor")
 theme_override_font_sizes/font_size = 24
 theme_override_styles/normal = ExtResource("5_g618n")
-text = "Mok Leigh
-Nicholas Corbett"
+text = "Leigh
+Nicholas"
 
 [node name="Dev Team2" type="Label" parent="." unique_id=1208815924]
 offset_left = 16.0
@@ -110,7 +110,7 @@ theme_override_colors/font_color = Color(1, 0.83137256, 0.6392157, 1)
 theme_override_fonts/font = ExtResource("2_gw1d4")
 theme_override_font_sizes/font_size = 32
 theme_override_styles/normal = ExtResource("5_g618n")
-text = "Extra special thanks to VDGC @ Uni. of Minnesota <3"
+text = "Extra special thanks to VDGC @ UMN<3"
 vertical_alignment = 2
 
 [node name="Back" type="Button" parent="." unique_id=2040914443]

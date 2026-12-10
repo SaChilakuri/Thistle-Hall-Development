@@ -98,8 +98,8 @@ label inital_convo
 	set {FoShi.foshi_outline} = true
 	FoShi (Happy): "Spiritually, I come from the stream of rebirth-old energy in a new body; and biologically, I come from my parents."
 	FoShi (Default): "However, I see that none of these are the answers that you seek. I understand. You wish to know my home, yes?"
-	FoShi (Default): "Well, I have traveled far and wide these lonesome lands, seen all that humanity has become-dictators, cruelty masquerading as kindness, exclusivity of others…"
-	FoShi (Default): "In recent times, I have not called a place home; rather, the world has become my home.”
+	FoShi (Default): "Well, I have traveled far and wide these lonesome lands, seen all that humanity has become-dictators, cruelty masquerading as kindness, exclusivity of others..."
+	FoShi (Default): "In recent times, I have not called a place home; rather, the world has become my home."
 	set {player_outline} = true
 	Player (Confused): "You, you do talk a lot, don't you...?"
 	set {FoShi.foshi_outline} = true
@@ -118,7 +118,7 @@ label inital_convo
 	set {player_outline} = true
 	Player (Confused): "No thanks... but why a bald cap? Why not just go... bald?"
 	set {FoShi.foshi_outline} = true
-	FoShi (Default): "A barber is hard to find in these apocalyptic times. One must make do with what he can find. Are you sure you don’t want a bald cap? They are quite warm."
+	FoShi (Default): "A barber is hard to find in these apocalyptic times. One must make do with what he can find. Are you sure you don't want a bald cap? They are quite warm."
 	set {player_outline} = true
 	Player (Default): "I'm sure... thanks..."
 	set {Timeline_Managment.foshi_bald1_1} = 1.0

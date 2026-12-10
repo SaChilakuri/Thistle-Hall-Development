@@ -60,6 +60,7 @@ theme_override_font_sizes/font_size = 48
 text = "Credits"
 
 [node name="Quit" type="Button" parent="ButtonManager" unique_id=1890633331]
+visible = false
 layout_mode = 0
 offset_left = 58.0
 offset_top = 495.0
