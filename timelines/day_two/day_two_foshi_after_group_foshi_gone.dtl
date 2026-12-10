@@ -1,3 +1,4 @@
+[background arg="res://assets/Unsorted/clear_night_lobbyfirstperson.png" fade="0.0"]
 audio ambient "res://assets/MusicAndSFX/the emotional one.wav"
 set {show_player} = true
 set {FoShi.show_foshi} = true
