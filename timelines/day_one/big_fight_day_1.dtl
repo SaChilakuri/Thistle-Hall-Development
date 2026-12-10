@@ -146,3 +146,5 @@ set {Minerva.minerva_outline} = false
  Minerva (Angry): "And you! Why did you make {FoShi.name} leave? We could've figured something out!"
  set {Minerva.minerva_outline} = false
  [i]{Minerva.name} goes into her room and shuts the door, leaving you alone. You decide to turn in for the night.,[/i]
+audio SFX "res://assets/MusicAndSFX/passing time.wav"
+[wait time="6.0"]

@@ -66,8 +66,7 @@ label inital_convo
 	set {FoShi.foshi_outline} = true
 	FoShi (Default): “A monk is all I am and all I aspire to be, for a monk is he who seeks peace in the turbulence of life, and peace can never be fully attained."
 	FoShi (Default): "Indeed, though I know peace, I also know that I do not know peace; after all, there is an infinite distance between peace and life."
-	FoShi (Default): "This distance is never able to be crossed in a lifetime alone..."
-	FoShi (Default): "Unless one transcends the dimension on which life, death, and the body exists; in other words-enlightenment."
+	FoShi (Default): "This distance is never able to be crossed in a lifetime alone unless one transcends the dimension on which life, death, and the body exists; in other words—enlightenment."
 	set {player_outline} = true
 	Player (Confused): "I was kinda just asking for your name..."
 	set {FoShi.foshi_outline} = true
@@ -114,8 +113,7 @@ label inital_convo
 	set {player_outline} = true
 	Player (Confused): "Is that a bald cap on your head?"
 	set {FoShi.foshi_outline} = true
-	FoShi (Happy): "Indeed. Hair is a detriment to the enlightenment of the soul."
-	Player (Happy): "To wear baldness is to forsake pride, ego, and vanity. If you wish to begin your journey toward nirvana, I will lend you baldness."
+	FoShi (Happy): “Indeed. Hair is a detriment to the enlightenment of the soul. To wear baldness is to forsake pride, ego, and vanity. If you wish to begin your journey toward nirvana, I will lend you baldness.”
 	set {player_outline} = true
 	Player (Confused): “No thanks... but why a bald cap? Why not just go... bald?”
 	set {FoShi.foshi_outline} = true
@@ -197,7 +195,7 @@ elif {Timeline_Managment.MinervaInt1_1_MemCodesLearnt} == 3.0:
 	set {player_outline} = true
 	Player (Default): "How long do you think you're going to stay for?"
 	set {Minerva.minerva_outline} = true
-	Minerva (Default): "I'm not too sure. I haven't really had somewhere to stay at all for the past couple of months, so if you'd be willing, I'd like to stay here for a good while."
+	Minerva (Default): "I'm not too sure. I haven't really had somewhere to stay at all for the past couple of months, so if you'd be willing, id like to stay here for a good while."
 	- "I'd love to have you here! You can stay as long as you want!"
 		set {player_outline} = true
 		Player (Happy): "I'd love to have you here! You can stay as long as you want!"
@@ -239,13 +237,15 @@ set {player_outline} = false
 if {Timeline_Managment.MinervaInt1_1Who} == 1.0:
 	[i]{Minerva.name} heads off to her room... you have a sudden urge to journal...
 	audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
+	[signal arg="journal"]
 elif {Timeline_Managment.MinervaInt1_1WhereFrom} == 1.0:
 	[i]{Minerva.name} heads off to her room... you have a sudden urge to journal...
 	audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
+	[signal arg="journal"]
 elif {Timeline_Managment.MinervaInt1_1Hobbies} == 1.0:
 	[i]{Minerva.name} heads off to her room... you have a sudden urge to journal...
 	audio "res://assets/MusicAndSFX/curious.wav" [volume="6.0"]
+	[signal arg="journal"]
 set {Minerva.show_minerva} = false
 audio "res://assets/MusicAndSFX/curious.wav"
 [wait time="4.0"]
-[signal arg="journal"]

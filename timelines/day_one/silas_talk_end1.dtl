@@ -134,8 +134,6 @@ audio "res://assets/MusicAndSFX/door knock.wav"
 		[background arg="res://assets/Unsorted/sleep-export.png" fade="0.0"]
 		set {vig_enabled} = true
 		[i]You close the door to your room and go back to bed. You're actually able to fall asleep now...[/i]
-		audio SFX "res://assets/MusicAndSFX/passing time.wav"
-		[wait time="6.0"]
 - Ignore him
 	audio "res://assets/MusicAndSFX/door knock.wav"
 	[i]You decide to leave the door closed. You don't feel like talking to him right now. You go back to your bed as he knocks again.[/i]
@@ -143,5 +141,5 @@ audio "res://assets/MusicAndSFX/door knock.wav"
 		jump Door Open
 	- Still ignore him
 		[i]He stops knocking. You eventually fall asleep.[/i]
-		audio SFX "res://assets/MusicAndSFX/passing time.wav"
-		[wait time="6.0"]
+audio SFX "res://assets/MusicAndSFX/passing time.wav"
+[wait time="6.0"]
