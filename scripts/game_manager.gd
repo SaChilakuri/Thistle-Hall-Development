@@ -26,7 +26,7 @@ var memory_log : Dictionary[int, Memory]= {
 	1001 : Memory.new("Where the girl is from", "a suburb of Seattle", "Minerva.from"),
 	1002 : Memory.new("The girl's hobbies", "knitting and crocheting", "Minerva.hobbies"),
 	2000 : Memory.new("The guy with glasses' name", "Silas", "Silas.name"),
-	2001 : Memory.new("Where the guy with glasses is from", "Rural Wisconsin", "Silas.from"),
+	2001 : Memory.new("Where glasses guy is from", "Rural Wisconsin", "Silas.from"),
 	2002 : Memory.new("Glasses guy's hobbies", "Hiking and camping", "Silas.hobbies"),
 	3000 : Memory.new("The monk's name", "Fo'Shi", "FoShi.name"),
 	3001 : Memory.new("Where the monk's from", "China", "FoShi.from"),

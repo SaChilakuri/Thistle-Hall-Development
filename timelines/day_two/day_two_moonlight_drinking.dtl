@@ -1,9 +1,8 @@
 audio ambient "res://assets/MusicAndSFX/the emotional one.wav"
-set {show_player} = true
+[background arg="res://assets/Unsorted/drinking_scene.png" fade="0.0"]
 [i]You exit Thistle Hall. Outside, the full moon shines upon the abandoned skyscrapers and buildings.[/i]
 [i]Moonlight has replaced the neon city lights, reflecting off of streetlamps and unlit signs.[/i]
 [i]Faint traces of moss peek out from cracks in between the sidewalk. The sound of critters scuttling occasionally vibrate through the night.[/i]
-set {FoShi.show_foshi} = true
 [i]In front of Thistle Hall, {FoShi.name} sits on a large, flat rock, with two wooden bowls and the bottle of mulberry wine beside him.[/i]
 [i]A welcome sign is propped up against the rock.[/i]
 set {FoShi.foshi_outline} = true

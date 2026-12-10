@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://cif3l7ue2lhfy"]
 
 [ext_resource type="Texture2D" uid="uid://cqwjoxnhy3n2k" path="res://assets/Unsorted/open_journal1.png" id="1_vpaqt"]
-[ext_resource type="Texture2D" uid="uid://c42ytymluldgn" path="res://assets/Puzzle/NewPuzzlePlayer.png" id="2_kjwye"]
+[ext_resource type="Texture2D" uid="uid://bsflelo4x2kqg" path="res://assets/puzzle/player_move/stand_front.png" id="2_kjwye"]
 [ext_resource type="FontFile" uid="uid://cwo5ru6lpnykf" path="res://assets/font/monogram-extended-italic.ttf" id="3_c6gxt"]
 [ext_resource type="FontFile" uid="uid://dc17sxwwesuaq" path="res://assets/font/monogram.ttf" id="4_xdv4q"]
-[ext_resource type="Texture2D" uid="uid://djlb4xyvawvj4" path="res://assets/Puzzle/NewPuzzlePiece.png" id="5_2cpxs"]
-[ext_resource type="Texture2D" uid="uid://crxjrriad8j2a" path="res://assets/Puzzle/new_puzzle_board.png" id="6_gaic1"]
+[ext_resource type="Texture2D" uid="uid://bn6qs2ttk8v1t" path="res://assets/puzzle/player_move/new_puzzle_piece.png" id="5_c6gxt"]
+[ext_resource type="Texture2D" uid="uid://crxjrriad8j2a" path="res://assets/puzzle/new_puzzle_board.png" id="6_gaic1"]
 
 [node name="CanvasLayer" type="CanvasLayer" unique_id=240355596]
 
@@ -16,15 +16,15 @@ scale = Vector2(2, 2)
 texture = ExtResource("1_vpaqt")
 
 [node name="Player" type="Sprite2D" parent="." unique_id=1561171809]
-position = Vector2(240, 152.00002)
+position = Vector2(258, 175)
 scale = Vector2(1.3843749, 1.3843749)
 texture = ExtResource("2_kjwye")
 
 [node name="You" type="Label" parent="." unique_id=165772390]
-offset_left = 288.0
-offset_top = 104.0
-offset_right = 432.0
-offset_bottom = 159.0
+offset_left = 320.0
+offset_top = 121.0
+offset_right = 464.0
+offset_bottom = 176.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("3_c6gxt")
 theme_override_font_sizes/font_size = 32
@@ -33,9 +33,9 @@ text = "This is you!
 
 [node name="Movement" type="Label" parent="." unique_id=1270674298]
 offset_left = 200.0
-offset_top = 192.0
+offset_top = 249.0
 offset_right = 416.0
-offset_bottom = 276.0
+offset_bottom = 333.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("4_xdv4q")
 theme_override_font_sizes/font_size = 32
@@ -45,9 +45,9 @@ to move!
 
 [node name="OnlyMove" type="Label" parent="." unique_id=690828233]
 offset_left = 200.0
-offset_top = 248.0
+offset_top = 305.0
 offset_right = 464.0
-offset_bottom = 280.0
+offset_bottom = 348.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("3_c6gxt")
 theme_override_font_sizes/font_size = 24
@@ -55,15 +55,15 @@ text = "(You can only move when you're not already moving!)"
 autowrap_mode = 2
 
 [node name="PuzzlePiece" type="Sprite2D" parent="." unique_id=1352386802]
-position = Vector2(427, 396)
+position = Vector2(453, 447)
 scale = Vector2(1.0890621, 1.0890621)
-texture = ExtResource("5_2cpxs")
+texture = ExtResource("5_c6gxt")
 
 [node name="PuzzlePieces" type="Label" parent="." unique_id=1131679966]
 offset_left = 200.0
-offset_top = 294.0
+offset_top = 351.0
 offset_right = 504.0
-offset_bottom = 378.0
+offset_bottom = 435.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("4_xdv4q")
 theme_override_font_sizes/font_size = 32
@@ -114,7 +114,7 @@ scale = Vector2(0.27912277, 0.27912277)
 texture = ExtResource("2_kjwye")
 
 [node name="Player3" type="Sprite2D" parent="." unique_id=1567859526]
-position = Vector2(669.99994, 336)
+position = Vector2(669, 335)
 scale = Vector2(0.27912277, 0.27912277)
 texture = ExtResource("2_kjwye")
 

@@ -2,8 +2,8 @@
 
 [ext_resource type="Script" uid="uid://dcnsw2h6ajec8" path="res://scripts/MainMenu.gd" id="1_0mvxc"]
 [ext_resource type="PackedScene" uid="uid://dnskuwq2vuqea" path="res://FadeInOutMenu.tscn" id="1_5vi7r"]
-[ext_resource type="Texture2D" uid="uid://cmafjr51qswkr" path="res://assets/Unsorted/sleep-export.png" id="2_0mvxc"]
 [ext_resource type="FontFile" uid="uid://cwqe1phvaq8s1" path="res://assets/font/Pixelta.ttf" id="3_bchx1"]
+[ext_resource type="Texture2D" uid="uid://78xksi3bfk2j" path="res://assets/Unsorted/drinking_scene.png" id="3_qhst6"]
 [ext_resource type="Theme" uid="uid://dq2h44y5m5fxq" path="res://assets/DialougeGUI/Dialouge Options and Input/DialougeOptionButtonTheme.tres" id="4_lts8m"]
 [ext_resource type="AudioStream" uid="uid://dsfmv401ttdj4" path="res://assets/MusicAndSFX/morning.wav" id="5_1lpsa"]
 
@@ -18,13 +18,13 @@ z_index = 1
 wait_time = 1.1
 
 [node name="ClearNightLobbyfirstperson" type="Sprite2D" parent="." unique_id=244934249]
-position = Vector2(730, 322)
+position = Vector2(709, 322)
 scale = Vector2(4.2933335, 4.293333)
-texture = ExtResource("2_0mvxc")
+texture = ExtResource("3_qhst6")
 
 [node name="Label" type="Label" parent="." unique_id=440619346]
-offset_left = 62.0
-offset_right = 1141.0
+offset_left = 1.0
+offset_right = 1152.0
 offset_bottom = 144.0
 theme_override_fonts/font = ExtResource("3_bchx1")
 theme_override_font_sizes/font_size = 128
@@ -74,9 +74,9 @@ stream = ExtResource("5_1lpsa")
 
 [node name="Label2" type="Label" parent="." unique_id=664156840]
 offset_left = 636.0
-offset_top = 76.0
+offset_top = 521.0
 offset_right = 1137.0
-offset_bottom = 220.0
+offset_bottom = 665.0
 theme_override_fonts/font = ExtResource("3_bchx1")
 theme_override_font_sizes/font_size = 64
 text = "Thank you for playing!"

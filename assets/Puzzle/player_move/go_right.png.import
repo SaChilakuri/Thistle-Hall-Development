@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://pfknrdltxg0n"
-path="res://.godot/imported/go_right.png-3c99f5960fc5e24825f904813a02d972.ctex"
+path="res://.godot/imported/go_right.png-987afde114b0bac42a9bcf31c9c4153b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Puzzle/player_move/go_right.png"
-dest_files=["res://.godot/imported/go_right.png-3c99f5960fc5e24825f904813a02d972.ctex"]
+source_file="res://assets/puzzle/player_move/go_right.png"
+dest_files=["res://.godot/imported/go_right.png-987afde114b0bac42a9bcf31c9c4153b.ctex"]
 
 [params]
 

@@ -1,10 +1,12 @@
+[background arg="res://assets/Unsorted/sleepwoke.png" fade="0.0"]
 audio ambient "res://assets/MusicAndSFX/ambience1.wav"
 audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav"
-set {show_player} = true
 [i]You wake up from a deep sleep. There is faint chatter coming from the lobby, and you can smell pancakes.[/i]
 audio "res://assets/MusicAndSFX/door open.wav"
+[background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
 set {Minerva.show_minerva} = true
-set {Silas.show_silas} = false
+set {show_player} = true
+set {Silas.show_silas} = true
 [i]You make your way out of your room to see {Minerva.name} and {Silas.name} sitting at the big table in the room. They are eating pancakes. {Minerva.name} turns to you as you enter.[/i]
 set {Minerva.minerva_outline} = true
 Minerva (Happy): "Good morning! I found some pancake mix lying around and used that, I hope you don't mind."
@@ -24,7 +26,7 @@ set {Minerva.minerva_outline} = false
 set {Minerva.minerva_outline} = false
 Minerva (Default): "So {Silas.name} is going to be going out to look for {FoShi.name} after the rain lets up."
 set {Silas.silas_outline} = true
-Silas (Happy): “I kinda know the surroundings. I have a few spots in mind where {Fo'Shi.name} might be.”
+Silas (Happy): "I kinda know the surroundings. I have a few spots in mind where {FoShi.name} might be."
 set {Silas.silas_outline} = false
 [i]Nobody speaks for a little bit. The sound of rain tapping on the windows fills the room quietly. {Minerva.name} lets out a sigh and turns to you.[/i]
 set {Minerva.minerva_outline} = true

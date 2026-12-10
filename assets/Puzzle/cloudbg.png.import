@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://du0ciou6kqeqp"
-path="res://.godot/imported/cloudbg.png-ca06c2acce3300dc2fbb1edd9757f995.ctex"
+path="res://.godot/imported/cloudbg.png-14665c16863c5880dc5a888133ca7514.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Puzzle/cloudbg.png"
-dest_files=["res://.godot/imported/cloudbg.png-ca06c2acce3300dc2fbb1edd9757f995.ctex"]
+source_file="res://assets/puzzle/cloudbg.png"
+dest_files=["res://.godot/imported/cloudbg.png-14665c16863c5880dc5a888133ca7514.ctex"]
 
 [params]
 

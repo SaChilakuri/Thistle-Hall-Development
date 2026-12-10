@@ -1,3 +1,4 @@
+[background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
 audio ambient "res://assets/MusicAndSFX/spooky1.mp3"
 set {show_player} = true
 [i]There is a frantic knocking on the front door just after the sun lowers over the horizon. You look outside to see {Silas.name} and {FoShi.name} standing just outside. You let them in.[/i]
@@ -12,7 +13,8 @@ FoShi (Happy): “My friends. Brother {Silas.name} has informed me my presence i
 set {Silas.silas_outline} = true
 Silas (Shock): "I found him in a nearby grocery store. He was really scared when I found him, I think he wants to tell you why."
 set {FoShi.foshi_outline} = true
-FoShi (Scared): “My friends, there is a monster out there. From my sightings, it was tall—around 8 feet tall—and pale as the moon. It was shaped like a horse but without hair and with human-like features.”
+FoShi (Scared): “My friends, there is a monster out there.
+FoShi (Scared): "From my sightings, it was tall-around 8 feet tall-and pale as the moon. It was shaped like a horse but without hair and with human-like features.”
 set {FoShi.foshi_outline} = false
 [i]{Minerva.name} gasps.[/i]
 set {Minerva.minerva_outline} = true
