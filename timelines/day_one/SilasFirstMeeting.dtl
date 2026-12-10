@@ -140,5 +140,5 @@ label Silas Convo
 	[i]You have chores to get done. You'd better get going.[/i]
 [i]You leave to your room, with more questions than answers...[/i]
 [i]Why are so many people showing up...? What's going on outside?[/i]
-audio "res://assets/MusicAndSFX/passing time.wav"
+audio ambient "res://assets/MusicAndSFX/passing time.wav"
 [wait time="6.0"]
