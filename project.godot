@@ -26,6 +26,7 @@ Dialogic="*uid://ds2q0uclmolvu"
 GameManager="*uid://cosvkj6pnmx3f"
 Memory="*uid://c6t63bhvluv75"
 TitleMusic="*uid://g5khbgv7o52v"
+DearFriendOfMine="*uid://cjlde0ky0qb1i"
 
 [dialogic]
 
@@ -91,6 +92,7 @@ variables={
 "name": "??????",
 "show_foshi": false
 },
+"LearnOfMonster": false,
 "Minerva": {
 "from": "???????",
 "hobbies": "????",

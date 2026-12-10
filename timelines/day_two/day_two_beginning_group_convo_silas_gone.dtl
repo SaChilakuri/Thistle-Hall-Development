@@ -1,5 +1,5 @@
 [background arg="res://assets/Unsorted/sleepwoke.png" fade="0.0"]
-audio ambient "res://assets/MusicAndSFX/ambience1.wav"
+audio ambient "res://assets/MusicAndSFX/Waking up.mp3"
 audio SFX "res://assets/MusicAndSFX/rain loop indoor.wav"
 [background arg="res://assets/Unsorted/sleepwoke.png" fade="0.0"]
 [i]You wake up from a deep sleep. There is faint chatter coming from the lobby, and you can smell pancakes.[/i]

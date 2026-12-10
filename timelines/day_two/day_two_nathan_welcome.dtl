@@ -2,16 +2,11 @@
 audio ambient "res://assets/MusicAndSFX/ambience1.wav"
 audio "res://assets/MusicAndSFX/door knock.wav"
 set {show_player} = true
-<<<<<<< Updated upstream
 [i]A knocking comes at the front door, quick and without pause. You look through the peephole.[/i]
-=======
 [i]A knock comes at the front door, quick and without pause. You look through the peephole.[/i]
 set {show_player} = false
 [background arg="res://assets/Characters/Nathan/nathan_portraits/nathan_peephole.png" fade="0.0"]
->>>>>>> Stashed changes
 [i]Outside stands a man with blonde hair, his posture slant and a smirk on his face.[/i]
-[i]You sigh and open the door. You can always turn him down, but you probably should at least hear him out.[/i]
-set {Nathan.show_nathan} = true
 set {Nathan.nathan_outline} = true
 Nathan (Default): "Yo!"
 set {Nathan.nathan_outline} = false
@@ -45,8 +40,12 @@ label Invite Choice
 	Player (Default): "Sure, come on in."
 	set {Nathan.nathan_outline} = true
 	Nathan (Default): "Much obliged, big dawg."
-	set {Nathan.nathan_outline} = false
+	audio "res://assets/MusicAndSFX/door open.wav"
+	[background arg="res://assets/Unsorted/rainy_day_lobbyfirstperson.png" fade="0.0"]
+	set {Nathan.show_nathan} = true
+	set {show_player} = true
 	[i]The man enters the lobby, nodding to himself as he takes in the room.[/i]
+	audio "res://assets/MusicAndSFX/door close.wav"
 	set {Nathan.nathan_outline} = true
 	Nathan (Default): "Not bad, not bad. I suppose it’s suitable for me."
 	set {Nathan.nathan_outline} = false
@@ -221,21 +220,41 @@ if {Timeline_Managment.left_day_1} == "Silas":
 	if {Timeline_Managment.minerva_day_2_leave} == false:
 		if {Timeline_Managment.nathan_day_2_let_in} == true:
 			[signal arg="BMN"]
+			[i]You feel like leaving to your room to journal...
+			audio ambient "res://assets/MusicAndSFX/falling asleep.wav"
+			[signal arg="journal"]
+			[wait time="4.0"]
 		else:
 			[signal arg="BMG"]
 	else:
 		if {Timeline_Managment.nathan_day_2_let_in} == true:
+			[i]You feel like leaving to your room to journal...
+			audio ambient "res://assets/MusicAndSFX/falling asleep.wav"
+			[signal arg="journal"]
 			[signal arg="BGN"]
+			[wait time="4.0"]
 		else:
 			[signal arg="BGG"]
 else:
 	if {Timeline_Managment.minerva_day_2_leave} == false:
 		if {Timeline_Managment.nathan_day_2_let_in} == true:
+			[i]You feel like leaving to your room to journal...
+			audio ambient "res://assets/MusicAndSFX/falling asleep.wav"
 			[signal arg="CMN"]
+			[signal arg="journal"]
+			[wait time="4.0"]
 		else:
 			[signal arg="CMG"]
+			[i]You feel like leaving to your room to journal...
+			audio ambient "res://assets/MusicAndSFX/falling asleep.wav"
+			[signal arg="journal"]
+			[wait time="4.0"]
 	else:
 		if {Timeline_Managment.nathan_day_2_let_in} == true:
+			[i]You feel like leaving to your room to journal...
+			audio ambient "res://assets/MusicAndSFX/falling asleep.wav"
+			[signal arg="journal"]
 			[signal arg="CGN"]
+			[wait time="4.0"]
 		else:
 			[signal arg="CGG"]

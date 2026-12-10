@@ -24,7 +24,8 @@ label Questions
 	FoShi (Default): "I don’t know why, but I decided to stay at the convenience store. However, I couldn’t sleep."
 	FoShi (Default): "I spent the whole night awake, watching the windows. When dawn came…"
 	set {FoShi.foshi_outline} = false
-	[i]{FoShi.name} scratches his cheek awkwardly. He reaches inside his robes and pulls out a handful of cardboard tubes, each roughly the size of a finger joint. There is a small black fuse poking out the tops of the tubes.[/i]
+	[i]{FoShi.name} scratches his cheek awkwardly. He reaches inside his robes and pulls out a handful of cardboard tubes, each roughly the size of a finger joint.
+	[i]There is a small black fuse poking out the tops of the tubes.
 	set {FoShi.foshi_outline} = true
 	FoShi (Happy): "I was occupied with making firecrackers out of cereal boxes. Have a look; I added patterns."
 	set {FoShi.foshi_outline} = false
@@ -93,7 +94,9 @@ label Questions
 		FoShi (Happy): Perfect! I shall prepare a bowl for you, my friend.
 		set {FoShi.foshi_outline} = false
 		set {FoShi.moonlight_drinking_accepted} = true
+		[signal arg="MLD"]
 	- "Nah, I don't drink."
+		[signal arg="END_GAME"]
 		set {player_outline} = true
 		Player: "Nah, I don't drink."
 		set {FoShi.foshi_outline} = true

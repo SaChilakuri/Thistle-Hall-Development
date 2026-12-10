@@ -6,7 +6,7 @@
 [ext_resource type="FontFile" uid="uid://dc17sxwwesuaq" path="res://assets/font/monogram.ttf" id="4_ih0ao"]
 [ext_resource type="Texture2D" uid="uid://cb2f6pligln6n" path="res://assets/Unsorted/wood.png" id="5_l4kfj"]
 [ext_resource type="AudioStream" uid="uid://d0eo2vypr6ovu" path="res://assets/MusicAndSFX/memory get.wav" id="6_l4kfj"]
-[ext_resource type="PackedScene" uid="uid://dnskuwq2vuqea" path="res://FadeInOutMenu.tscn" id="7_hlfw0"]
+[ext_resource type="PackedScene" uid="uid://dnskuwq2vuqea" path="res://scenes/FadeInOutMenu.tscn" id="7_hlfw0"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l4kfj"]
 bg_color = Color(0.32941177, 0.30588236, 0.40784314, 1)

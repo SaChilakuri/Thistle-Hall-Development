@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://dbuu2ncihl8hm" path="res://scripts/puzzle scripts/puzzle_manager.gd" id="1_4lwn6"]
 [ext_resource type="PackedScene" uid="uid://cif3l7ue2lhfy" path="res://scenes/puzzle scenes/Puzzle_Tutorial.tscn" id="2_l5xug"]
 [ext_resource type="FontFile" uid="uid://dc17sxwwesuaq" path="res://assets/font/monogram.ttf" id="2_rwxtj"]
-[ext_resource type="PackedScene" uid="uid://dnskuwq2vuqea" path="res://FadeInOutMenu.tscn" id="4_smif5"]
+[ext_resource type="PackedScene" uid="uid://dnskuwq2vuqea" path="res://scenes/FadeInOutMenu.tscn" id="4_smif5"]
 [ext_resource type="Texture2D" uid="uid://bl1vei7vwtgt5" path="res://assets/Puzzle/cloudbgg.png" id="5_dn3bx"]
 [ext_resource type="AudioStream" uid="uid://cje4503eyo8om" path="res://assets/MusicAndSFX/ambience2.wav" id="6_dn3bx"]
 [ext_resource type="FontFile" uid="uid://cwo5ru6lpnykf" path="res://assets/font/monogram-extended-italic.ttf" id="7_fnpq2"]

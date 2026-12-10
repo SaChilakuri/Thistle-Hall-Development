@@ -71,6 +71,7 @@ set {Minerva.minerva_outline} = false
 	set {player_outline} = true
 	Player (Sad): "Sorry, I guess I forgot..."
 	set {player_outline} = false
+	[signal arg="1002"]
 - "Not that I can recall."
 	set {player_outline} = true
 	Player (Sad): "I don't think I keep any yarn here, unfortunately."

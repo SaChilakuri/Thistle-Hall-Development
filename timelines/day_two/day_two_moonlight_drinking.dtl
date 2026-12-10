@@ -1,4 +1,4 @@
-audio ambient "res://assets/MusicAndSFX/the emotional one.wav"
+audio "res://assets/MusicAndSFX/dear friend of mine.wav"
 [background arg="res://assets/Unsorted/drinking_scene.png" fade="0.0"]
 [i]You exit Thistle Hall. Outside, the full moon shines upon the abandoned skyscrapers and buildings.[/i]
 [i]Moonlight has replaced the neon city lights, reflecting off of streetlamps and unlit signs.[/i]

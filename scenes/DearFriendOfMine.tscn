@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cjlde0ky0qb1i"]
+
+[ext_resource type="AudioStream" uid="uid://cxgcq88xuktt6" path="res://assets/MusicAndSFX/dear friend of mine.wav" id="1_le6eg"]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" unique_id=373135896]
+stream = ExtResource("1_le6eg")

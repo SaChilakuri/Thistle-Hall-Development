@@ -6,7 +6,7 @@
 [ext_resource type="StyleBox" uid="uid://b1kga31dj1yj5" path="res://scenes/TextCoverCredits.tres" id="5_g618n"]
 [ext_resource type="Theme" uid="uid://dq2h44y5m5fxq" path="res://assets/DialougeGUI/Dialouge Options and Input/DialougeOptionButtonTheme.tres" id="5_tlwrt"]
 [ext_resource type="Texture2D" uid="uid://cmafjr51qswkr" path="res://assets/Unsorted/sleep-export.png" id="6_g618n"]
-[ext_resource type="PackedScene" uid="uid://dnskuwq2vuqea" path="res://FadeInOutMenu.tscn" id="6_tlwrt"]
+[ext_resource type="PackedScene" uid="uid://dnskuwq2vuqea" path="res://scenes/FadeInOutMenu.tscn" id="6_tlwrt"]
 
 [node name="Node2D" type="Node2D" unique_id=1487593432]
 script = ExtResource("1_al82v")

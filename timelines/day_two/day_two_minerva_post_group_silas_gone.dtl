@@ -67,6 +67,7 @@ set {Minerva.minerva_outline} = false
 	set {player_outline} = true
 	Player (Shock): "Yarn? What for?"
 	set {Minerva.minerva_outline} = true
+	[signal arg="1002"]
 	Minerva (Sad): "Didn't I tell you yesterday? I like {Minerva.hobbies}.
 	set {player_outline} = true
 	Player (Sad): "Sorry, I guess I forgot..."
