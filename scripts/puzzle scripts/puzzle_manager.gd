@@ -37,9 +37,8 @@ func _process(_delta: float) -> void:
 		timer_label.text = "Time Remaining: " + str(time)
 		count_label.text = "Puzzles: " + str(num_puzzles) + "/" + str(total_puzzles)
 
-		# If player jumps, remove 5 seconds from the timer
-		if Input.is_action_just_pressed("click") and time >= 6:
-			time -= 6
+		if Input.is_action_just_pressed("click"):
+			time -= 8
 
 func _next_puzzle():
 	# Purpose:
@@ -94,7 +93,11 @@ func _on_timer_timeout() -> void:
 	# None
 	if time > 0:
 		time -= 1
+		if time < 0:
+			time = 0
 	else:
+		time = 0
+		timer.stop()
 		display_message("Puzzles failed...")
 		await get_tree().create_timer(3).timeout
 		$Fade/ColorRect/AnimationPlayer.play("fade_in")

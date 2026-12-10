@@ -5,7 +5,9 @@
 [ext_resource type="FontFile" uid="uid://cwo5ru6lpnykf" path="res://assets/font/monogram-extended-italic.ttf" id="3_c6gxt"]
 [ext_resource type="FontFile" uid="uid://dc17sxwwesuaq" path="res://assets/font/monogram.ttf" id="4_xdv4q"]
 [ext_resource type="Texture2D" uid="uid://bn6qs2ttk8v1t" path="res://assets/puzzle/player_move/new_puzzle_piece.png" id="5_c6gxt"]
-[ext_resource type="Texture2D" uid="uid://crxjrriad8j2a" path="res://assets/puzzle/new_puzzle_board.png" id="6_gaic1"]
+[ext_resource type="Texture2D" uid="uid://blqccgroh7fjq" path="res://assets/puzzle/new_puzzle_hwall.png" id="7_xdv4q"]
+[ext_resource type="Texture2D" uid="uid://bi4yw7atiq05d" path="res://assets/puzzle/new_puzzle_vwall.png" id="8_2cpxs"]
+[ext_resource type="Texture2D" uid="uid://32uq2ig2yhwo" path="res://assets/puzzle/boardexample.png" id="8_xdv4q"]
 
 [node name="CanvasLayer" type="CanvasLayer" unique_id=240355596]
 
@@ -55,32 +57,27 @@ text = "(You can only move when you're not already moving!)"
 autowrap_mode = 2
 
 [node name="PuzzlePiece" type="Sprite2D" parent="." unique_id=1352386802]
-position = Vector2(453, 447)
+position = Vector2(453, 458)
 scale = Vector2(1.0890621, 1.0890621)
 texture = ExtResource("5_c6gxt")
 
 [node name="PuzzlePieces" type="Label" parent="." unique_id=1131679966]
 offset_left = 200.0
-offset_top = 351.0
+offset_top = 367.0
 offset_right = 504.0
-offset_bottom = 435.0
+offset_bottom = 451.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("4_xdv4q")
 theme_override_font_sizes/font_size = 32
-text = "Collect 5 Puzzle Pieces
-Across 5 Boards in the time limit!"
+text = "Collect 5 puzzle pieces
+across 5 boards in the time limit!"
 autowrap_mode = 2
-
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1767254876]
-position = Vector2(681.99994, 328)
-scale = Vector2(0.31673607, 0.31673607)
-texture = ExtResource("6_gaic1")
 
 [node name="Jump" type="Label" parent="." unique_id=1438193185]
 offset_left = 536.0
-offset_top = 104.0
+offset_top = 208.0
 offset_right = 832.0
-offset_bottom = 168.0
+offset_bottom = 272.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("4_xdv4q")
 theme_override_font_sizes/font_size = 32
@@ -89,9 +86,9 @@ autowrap_mode = 2
 
 [node name="Continue" type="Label" parent="." unique_id=398437230]
 offset_left = 539.0
-offset_top = 456.0
+offset_top = 472.0
 offset_right = 827.0
-offset_bottom = 482.0
+offset_bottom = 498.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("4_xdv4q")
 theme_override_font_sizes/font_size = 32
@@ -99,34 +96,57 @@ text = "Click anywhere to start!"
 
 [node name="Jump2" type="Label" parent="." unique_id=1067023024]
 offset_left = 536.0
-offset_top = 160.0
+offset_top = 273.0
 offset_right = 832.0
-offset_bottom = 224.0
+offset_bottom = 337.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("4_xdv4q")
 theme_override_font_sizes/font_size = 24
-text = "Be careful! Every jump costs 6 seconds of time!"
+text = "Be careful! Every jump costs 8 seconds of time!"
 autowrap_mode = 2
 
 [node name="Player2" type="Sprite2D" parent="." unique_id=1117174033]
-position = Vector2(594, 285)
-scale = Vector2(0.27912277, 0.27912277)
-texture = ExtResource("2_kjwye")
-
-[node name="Player3" type="Sprite2D" parent="." unique_id=1567859526]
-position = Vector2(669, 335)
+position = Vector2(640, 429)
 scale = Vector2(0.27912277, 0.27912277)
 texture = ExtResource("2_kjwye")
 
 [node name="Movement2" type="Label" parent="." unique_id=89853737]
-offset_left = 615.0
-offset_top = 279.0
-offset_right = 679.0
-offset_bottom = 311.0
-rotation = 0.5742133
+offset_left = 636.0
+offset_top = 352.99997
+offset_right = 700.0
+offset_bottom = 384.99997
+rotation = 1.2455729
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("4_xdv4q")
 theme_override_font_sizes/font_size = 32
-text = "---->"
+text = "--->"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="NewPuzzleHwall" type="Sprite2D" parent="." unique_id=1238867242]
+position = Vector2(584, 125)
+texture = ExtResource("7_xdv4q")
+
+[node name="NewPuzzleVwall" type="Sprite2D" parent="." unique_id=2114750040]
+position = Vector2(780, 168)
+texture = ExtResource("8_2cpxs")
+
+[node name="Jump3" type="Label" parent="." unique_id=1085845782]
+offset_left = 536.0
+offset_top = 139.0
+offset_right = 832.0
+offset_bottom = 203.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_xdv4q")
+theme_override_font_sizes/font_size = 32
+text = "Walls on the board
+will stop movement!"
+autowrap_mode = 2
+
+[node name="Boardexample" type="Sprite2D" parent="." unique_id=2022562202]
+z_index = -1
+position = Vector2(679, 396.00003)
+scale = Vector2(0.3245921, 0.32459205)
+texture = ExtResource("8_xdv4q")
+region_enabled = true
+region_rect = Rect2(0, 1, 739, 429)
