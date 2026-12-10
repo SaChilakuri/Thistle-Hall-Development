@@ -36,7 +36,7 @@ var memory_log : Dictionary[int, Memory]= {
 
 var journal_after_timeline = false
 var puzzle_after_timeline = false
-var current_timeline = 'BMN'
+var current_timeline = 'aaa'
 var timeline_count = 0
 var tutorial_puzzle = true
 var new_timeline = false

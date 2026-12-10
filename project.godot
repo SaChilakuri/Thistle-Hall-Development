@@ -12,7 +12,7 @@ config_version=5
 
 config/name="Thistle Hall"
 config/description="THE GAME"
-run/main_scene="res://scenes/main.tscn"
+run/main_scene="uid://dx3aibk1sitvj"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="uid://or1tc5q836bf"
 
@@ -42,7 +42,7 @@ directories/dtl_directory={
 "SilasFirstMeeting": "res://timelines/day_one/SilasFirstMeeting.dtl",
 "after_puzzle_tutorial_complete": "res://timelines/day_one/after_puzzle_tutorial_complete.dtl",
 "arrival-post-group-convo-glue": "res://timelines/day_two/arrival-post-group-convo-glue.dtl",
-"big_fight_day_1": "res://timelines/day_one/big_fight_day_1.dtl",
+"day_one/big_fight_day_1": "res://timelines/day_one/big_fight_day_1.dtl",
 "day_two_beginning_group_convo_foshi_gone": "res://timelines/day_two/day_two_beginning_group_convo_foshi_gone.dtl",
 "day_two_beginning_group_convo_silas_gone": "res://timelines/day_two/day_two_beginning_group_convo_silas_gone.dtl",
 "day_two_foshi_after_group_foshi_gone": "res://timelines/day_two/day_two_foshi_after_group_foshi_gone.dtl",
