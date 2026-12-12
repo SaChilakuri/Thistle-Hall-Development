@@ -1,4 +1,4 @@
-audio "res://assets/MusicAndSFX/dear friend of mine.wav" [volume="-6.0"]
+audio ambient "res://assets/MusicAndSFX/dear friend of mine.wav" [volume="0.0" loop="true"]
 [background arg="res://assets/Unsorted/drinking_scene.png" fade="0.0"]
 [i]You exit Thistle Hall. Outside, the full moon shines upon the abandoned skyscrapers and buildings.[/i]
 [i]Moonlight has replaced the neon city lights, reflecting off of streetlamps and unlit signs.[/i]

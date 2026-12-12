@@ -27,7 +27,7 @@ set {Minerva.minerva_outline} = false
 set {Minerva.minerva_outline} = true
 Minerva: "So {FoShi.name} is going to be going out to look for {Silas.name} after the rain lets up."
 set {FoShi.foshi_outline} = true
-FoShi (Happy): "I am decently acquainted with our surroundings. I have in mind a few locations where Silas might have gone."
+FoShi (Happy): "I am decently acquainted with our surroundings. I have in mind a few locations where {Silas.name} might have gone."
 set {FoShi.foshi_outline} = false
 [i]Nobody speaks for a little bit. The sound of rain tapping on the windows fills the room quietly. {FoShi.name} lets out a sigh.[/i]
 set {FoShi.foshi_outline} = true

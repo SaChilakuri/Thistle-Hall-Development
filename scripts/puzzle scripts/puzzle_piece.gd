@@ -7,7 +7,6 @@ signal piece_collected
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.name == 'player':
-		particles.restart()
 		emit_signal("piece_collected")
 		sprite.visible = false
 		collision.set_deferred("disabled", true)

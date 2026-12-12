@@ -44,7 +44,9 @@ func _physics_process(_delta: float) -> void:
 			var mouse_pos = puzzle_scene.to_local(get_global_mouse_position())
 			var target_position: Vector2 = _get_closest_tile(mouse_pos, board_spots)
 			position = target_position
+			$AudioStreamPlayer2D.play()
 			velocity = Vector2.ZERO
+			
 			moving = false
 	elif velocity.x == 0 and velocity.y == 0:
 		moving = false

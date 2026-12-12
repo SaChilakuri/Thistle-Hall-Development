@@ -1,11 +1,12 @@
 [gd_scene format=3 uid="uid://debf07nuvr4ll"]
 
 [ext_resource type="Script" uid="uid://b36fcfrkogmwe" path="res://scripts/puzzle scripts/player_puzzle.gd" id="1_hgwrv"]
-[ext_resource type="Texture2D" uid="uid://cuhq7h40jfi1k" path="res://assets/Puzzle/player_move/front_walk.png" id="3_cqu00"]
-[ext_resource type="Texture2D" uid="uid://dl51xsb5mx6bw" path="res://assets/Puzzle/player_move/back_walk.png" id="3_d7u2f"]
-[ext_resource type="Texture2D" uid="uid://bsflelo4x2kqg" path="res://assets/Puzzle/player_move/stand_front.png" id="4_cqu00"]
-[ext_resource type="Texture2D" uid="uid://ckl8pwq08nedi" path="res://assets/Puzzle/player_move/go_left.png" id="5_cmra1"]
-[ext_resource type="Texture2D" uid="uid://pfknrdltxg0n" path="res://assets/Puzzle/player_move/go_right.png" id="6_dxmyg"]
+[ext_resource type="Texture2D" uid="uid://cuhq7h40jfi1k" path="res://assets/puzzle/player_move/front_walk.png" id="3_cqu00"]
+[ext_resource type="Texture2D" uid="uid://dl51xsb5mx6bw" path="res://assets/puzzle/player_move/back_walk.png" id="3_d7u2f"]
+[ext_resource type="Texture2D" uid="uid://bsflelo4x2kqg" path="res://assets/puzzle/player_move/stand_front.png" id="4_cqu00"]
+[ext_resource type="Texture2D" uid="uid://ckl8pwq08nedi" path="res://assets/puzzle/player_move/go_left.png" id="5_cmra1"]
+[ext_resource type="Texture2D" uid="uid://pfknrdltxg0n" path="res://assets/puzzle/player_move/go_right.png" id="6_dxmyg"]
+[ext_resource type="AudioStream" uid="uid://cojih6aemp2ri" path="res://assets/MusicAndSFX/menu down.wav" id="7_cqu00"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kgjkr"]
 size = Vector2(42, 42)
@@ -65,3 +66,7 @@ position = Vector2(9.536743e-07, -15)
 scale = Vector2(0.73999995, 0.73999995)
 sprite_frames = SubResource("SpriteFrames_xadyu")
 animation = &"Forward"
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=340265099]
+stream = ExtResource("7_cqu00")
+volume_db = 2.0

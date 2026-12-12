@@ -32,6 +32,7 @@ func _process(_delta: float) -> void:
 	if Input.is_action_just_pressed("click") and puzzle_switch:
 			tutorial.visible = false
 			puzzle_switch = false
+			time = 240
 			_next_puzzle()
 	elif not puzzle_switch:
 		timer_label.text = "Time Remaining: " + str(time)

@@ -9,7 +9,7 @@ Premise here:
 	Mainly Visual Novel with a fun memory management mechanic
 
 Credits:
-	Alex Smith - (Project Lead, Programmer, UI Designer, Game Designer, VFX)
+	Alex Smith - (Project Lead, Programmer, UI Designer, Game Designer)
 	Evan May - (Story Lead, Writer)
 	Saroj Chilakuri - (Programmer)
 	Hosa Amoo - (Character Design Lead, Character Artwork)

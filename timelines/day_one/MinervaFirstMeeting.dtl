@@ -114,7 +114,7 @@ label inital_convo
 	Player (Confused): "Is that a bald cap on your head?"
 	set {FoShi.foshi_outline} = true
 	FoShi (Happy): "Indeed. Hair is a detriment to the enlightenment of the soul.
-	"To wear baldness is to forsake pride, ego, and vanity. If you wish to begin your journey toward nirvana, I will lend you baldness."
+	FoShi (Happy): "To wear baldness is to forsake pride, ego, and vanity. If you wish to begin your journey toward nirvana, I will lend you baldness."
 	set {player_outline} = true
 	Player (Confused): "No thanks... but why a bald cap? Why not just go... bald?"
 	set {FoShi.foshi_outline} = true
